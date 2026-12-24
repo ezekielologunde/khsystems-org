@@ -1,5 +1,6 @@
 import { Resend } from "resend";
 import { company } from "@/lib/content/company";
+import { FORMS_ENABLED } from "@/lib/content/site-options";
 
 export type SendResult = { delivered: boolean };
 
@@ -22,6 +23,8 @@ export async function sendFormNotification({
   replyTo?: string;
   attachments?: Attachment[];
 }): Promise<SendResult> {
+  if (!FORMS_ENABLED) return { delivered: false };
+
   const apiKey = process.env.RESEND_API_KEY;
 
   if (!apiKey) {

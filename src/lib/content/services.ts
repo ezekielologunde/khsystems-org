@@ -81,7 +81,7 @@ const IN_PERSON_OR_TELEHEALTH = "In person or by telehealth";
 
 const REACH_OUT = {
   title: "Reach out",
-  text: `Call ${company.phone} or request an appointment online. We confirm your Maryland Medicaid coverage with you.`,
+  text: `Call ${company.phone} to set up an appointment. We confirm your Maryland Medicaid coverage with you.`,
 };
 const TALK = {
   title: "Talk with a clinician",
@@ -449,7 +449,7 @@ export const services: ServicePageContent[] = [
       COST,
     ],
     steps: [
-      { title: "Get a clinician referral", text: "Ask the mental health clinician who treats you to complete the PRP referral form and send the supporting clinical information." },
+      { title: "Get a clinician referral", text: "Ask the mental health clinician who treats you to make a PRP referral and provide the supporting clinical information." },
       { title: "We review the referral", text: "We look at your Medicaid eligibility, your clinical need, and the authorization PRP requires." },
       { title: "Start your visits", text: "Once PRP is authorized, you and your Rehabilitation Counselor work on the goals in your plan, one visit at a time." },
     ],
@@ -479,7 +479,7 @@ export const services: ServicePageContent[] = [
       },
       {
         question: "How do I join PRP?",
-        answer: `A clinician referral is required. Ask your treating mental health clinician, someone who already has an established clinical relationship with you, to complete the PRP referral form. We review eligibility, clinical need, and authorization as part of the referral. Questions? Call ${company.phone}.`,
+        answer: `A clinician referral is required. Ask your treating mental health clinician, someone who already has an established clinical relationship with you, to make the referral. We review eligibility, clinical need, and authorization as part of the referral. Questions? Call ${company.phone}.`,
       },
       INSURANCE,
       NO_MEDICAID,

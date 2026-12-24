@@ -4,13 +4,15 @@ import { PageHero } from "@/components/sections/page-hero";
 import { FadeIn } from "@/components/sections/fade-in";
 import { Button } from "@/components/ui/button";
 import { indeedJobsUrl } from "@/lib/content/company";
+import { CallInstead } from "@/components/sections/call-instead";
+import { FORMS_ENABLED } from "@/lib/content/site-options";
 import { CareersForm } from "@/components/forms/careers-form";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/careers" },
   title: "Careers",
   description:
-    "Join the King Health Systems, Inc. team - explore open positions and submit your application.",
+    "Join the King Health Systems, Inc. team - explore open positions and apply.",
 };
 
 export default function CareersPage() {
@@ -42,7 +44,13 @@ export default function CareersPage() {
               View Current Openings on Indeed
             </Button>
           </div>
-          <CareersForm />
+          {FORMS_ENABLED ? (
+            <CareersForm />
+          ) : (
+            <CallInstead title="Questions about working here?">
+              <p>Apply through Indeed above, or call us with questions about a position.</p>
+            </CallInstead>
+          )}
         </FadeIn>
       </Section>
     </>

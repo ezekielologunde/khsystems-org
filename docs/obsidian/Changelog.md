@@ -14,7 +14,13 @@ Reconstructed from `git log`. The repository currently has a single commit —
 this appears to be a fresh/squashed history rather than the full development
 record.
 
-## 2026-12-23 — PRP ad page (`/start/prp`, not yet published)
+## 2026-12-24 — Phone-only site (not yet published)
+
+- All online forms are off behind `FORMS_ENABLED` in `src/lib/content/site-options.ts`. Referral, appointment, contact, careers and survey pages show phone numbers instead; the newsletter sign-up is hidden; `email.ts` refuses to send while forms are off.
+- Site text no longer promises online forms, and stays correct if they return.
+- Before turning forms back on: `RESEND_API_KEY`, and HIPAA agreements with the email and hosting companies.
+
+## 2026-12-23 — PRP ad page (`/start/prp`, `45cfc51`)
 
 - Landing page for PRP ads: call button, what PRP helps with, offices, accepted plans as text (no logos). `noindex` and not in the menu or sitemap.
 - A two-question guide (Medicaid, current clinician) shows the right next step, because PRP needs a clinician's referral. Answers stay in the browser and must never be stored, sent or logged.

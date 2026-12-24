@@ -25,8 +25,8 @@ function getNextStep(medicaid: Medicaid | null, clinician: Clinician | null): Ne
   if (clinician === "yes") {
     return {
       title: "Ask your clinician for a PRP referral",
-      text: `The clinician who treats you completes our referral form. We then review your eligibility and the authorization PRP needs. Call us if you or your clinician have questions.${check}`,
-      link: { label: "Open the referral page", href: "/referrals" },
+      text: `The clinician who treats you makes the referral. We then review your eligibility and the authorization PRP needs. Call us if you or your clinician have questions.${check}`,
+      link: { label: "See how referrals work", href: "/referrals" },
     };
   }
   return {

@@ -4,6 +4,8 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Section } from "@/components/layout/section";
 import { PageHero } from "@/components/sections/page-hero";
 import { FadeIn } from "@/components/sections/fade-in";
+import { CallInstead } from "@/components/sections/call-instead";
+import { FORMS_ENABLED } from "@/lib/content/site-options";
 import { ContactForm } from "@/components/forms/contact-form";
 import { company, offices } from "@/lib/content/company";
 
@@ -11,7 +13,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/contact" },
   title: "Contact Us",
   description:
-    "Get in touch with King Health Systems, Inc. - call, email, or send us a message online.",
+    "Get in touch with King Health Systems, Inc. - phone numbers, email, and our three Maryland offices.",
 };
 
 export default function ContactPage() {
@@ -73,7 +75,16 @@ export default function ContactPage() {
             </Card>
           </FadeIn>
           <FadeIn delay={0.1} className="lg:col-span-2">
-            <ContactForm />
+            {FORMS_ENABLED ? (
+              <ContactForm />
+            ) : (
+              <CallInstead title="Call us">
+                <p>
+                  We are happy to answer questions about our services, coverage, and referrals. Please do
+                  not send health information by email.
+                </p>
+              </CallInstead>
+            )}
           </FadeIn>
         </div>
       </Section>

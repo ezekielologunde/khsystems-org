@@ -11,12 +11,12 @@ export const faqCategories: FaqCategory[] = [
       {
         question: "How do I become a client?",
         answer:
-          `For outpatient mental health care, you can refer yourself or have someone make a referral on your behalf. Call ${company.phone}, or use our Set an Appointment or Referrals form. The Psychiatric Rehabilitation Program (PRP) requires a clinician referral: ask your treating mental health clinician to complete the PRP referral form. We review eligibility, clinical need, and authorization as part of that referral.`,
+          `For outpatient mental health care, you can refer yourself or have someone make a referral on your behalf. Call ${company.phone} to get started. The Psychiatric Rehabilitation Program (PRP) requires a clinician referral: ask your treating mental health clinician to make the referral. We review eligibility, clinical need, and authorization as part of that referral.`,
       },
       {
-        question: "What's the difference between the Referrals form and the Appointment form?",
+        question: "What's the difference between a referral and an appointment request?",
         answer:
-          "Use Set an Appointment if you're the client (or a family member) requesting care directly. Use Referrals to refer someone else for outpatient care, or if you are a licensed clinician referring your own client to PRP.",
+          "Request an appointment if you're the client (or a family member) asking for care directly. Make a referral to refer someone else for outpatient care, or if you are a licensed clinician referring your own client to PRP.",
       },
       {
         question: "Do I need a referral from my doctor to be seen?",

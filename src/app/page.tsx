@@ -83,7 +83,7 @@ const QUICK_LINKS = [
 const STEPS = [
   {
     title: "You reach out",
-    body: "For outpatient care, call or request an appointment online. Psychiatric rehabilitation (PRP) starts with a referral from your mental health clinician. We confirm your Maryland Medicaid coverage with you.",
+    body: "For outpatient care, call us to set up an appointment. Psychiatric rehabilitation (PRP) starts with a referral from your mental health clinician. We confirm your Maryland Medicaid coverage with you.",
     image: "/images/stock/stock-video.jpg",
     alt: "A laptop on a glass table showing a video call",
   },

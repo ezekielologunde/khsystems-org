@@ -50,12 +50,12 @@ const faqs = [
   },
   {
     question: "How do I start outpatient care (OMHC)?",
-    answer: `You may refer yourself for outpatient mental health services or have someone make a referral on your behalf. Call ${company.phone}, request an appointment, or use our Referrals form. We review your needs and Medicaid eligibility with you.`,
+    answer: `You may refer yourself for outpatient mental health services or have someone make a referral on your behalf. Call ${company.phone} to get started. We review your needs and Medicaid eligibility with you.`,
   },
   {
     question: "How do I start psychiatric rehabilitation (PRP)?",
     answer:
-      "A clinician referral is required. Ask your treating mental health clinician to complete the PRP referral form and provide the supporting clinical information. We review eligibility, clinical need, and required authorization as part of the referral.",
+      "A clinician referral is required. Ask your treating mental health clinician to make the referral and provide the supporting clinical information. We review eligibility, clinical need, and required authorization as part of the referral.",
   },
 ];
 

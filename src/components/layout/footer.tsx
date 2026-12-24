@@ -4,6 +4,7 @@ import { CalendarCheck, Mail, MapPin, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/layout/container";
 import { LogoMark } from "@/components/layout/logo-mark";
+import { FORMS_ENABLED } from "@/lib/content/site-options";
 import { NewsletterSignup } from "@/components/forms/newsletter-signup";
 import {
   accreditation,
@@ -145,14 +146,16 @@ export async function Footer() {
               <Mail className="size-4 shrink-0 text-accent-yellow" aria-hidden />
               {company.email}
             </a>
-            <div className="mt-6 max-w-sm">
-              <NewsletterSignup
-                label={t("newsletterLabel")}
-                placeholder={t("newsletterPlaceholder")}
-                buttonLabel={t("newsletterButton")}
-                successMessage={t("newsletterSuccess")}
-              />
-            </div>
+            {FORMS_ENABLED ? (
+              <div className="mt-6 max-w-sm">
+                <NewsletterSignup
+                  label={t("newsletterLabel")}
+                  placeholder={t("newsletterPlaceholder")}
+                  buttonLabel={t("newsletterButton")}
+                  successMessage={t("newsletterSuccess")}
+                />
+              </div>
+            ) : null}
           </div>
 
           <ul className="grid gap-4 sm:grid-cols-3">

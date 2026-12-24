@@ -3,6 +3,8 @@ import Link from "next/link";
 import { Section } from "@/components/layout/section";
 import { PageHero } from "@/components/sections/page-hero";
 import { FadeIn } from "@/components/sections/fade-in";
+import { CallInstead } from "@/components/sections/call-instead";
+import { FORMS_ENABLED } from "@/lib/content/site-options";
 import { ReferralForm } from "@/components/forms/referral-form";
 import { company } from "@/lib/content/company";
 
@@ -23,7 +25,7 @@ export default function ReferralsPage() {
         imageAlt="Two friends sitting on the grass in a park, talking"
         eyebrow="Refer a Client"
         title="Referrals"
-        description="Your recommendations are welcome at King Health Systems, Inc. Please submit the information below and our intake team will follow up."
+        description="Your recommendations are welcome at King Health Systems, Inc. Refer yourself or someone else for outpatient care, or refer your own client to PRP."
       />
       <Section>
         <FadeIn className="mx-auto max-w-2xl">
@@ -56,7 +58,7 @@ export default function ReferralsPage() {
               </li>
               <li>
                 Include the most current psychosocial assessment and any applicable custody orders
-                with the referral. This form cannot take files, so call{" "}
+                with the referral. Call{" "}
                 <a href={company.phoneHref} className={LINK}>
                   {company.phone}
                 </a>{" "}
@@ -69,7 +71,7 @@ export default function ReferralsPage() {
             </p>
           </div>
           <p className="mb-8">
-            Before submitting a referral, please review our{" "}
+            Before making a referral, please review our{" "}
             <Link href="/eligibility-and-payment" className={LINK}>
               Eligibility &amp; Payment information
             </Link>
@@ -79,7 +81,16 @@ export default function ReferralsPage() {
             </Link>
             . King Health Systems accepts Medicaid only.
           </p>
-          <ReferralForm />
+          {FORMS_ENABLED ? (
+            <ReferralForm />
+          ) : (
+            <CallInstead title="Call to make a referral">
+              <p>
+                Clinicians: have the information above ready. We will tell you how to send clinical
+                documents. Please do not email them.
+              </p>
+            </CallInstead>
+          )}
         </FadeIn>
       </Section>
     </>
