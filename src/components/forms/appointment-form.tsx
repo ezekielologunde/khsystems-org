@@ -112,6 +112,7 @@ export function AppointmentForm() {
                 <SelectContent>
                   <SelectItem value="baltimore">Baltimore</SelectItem>
                   <SelectItem value="laurel">Laurel</SelectItem>
+                  <SelectItem value="cockeysville">Cockeysville</SelectItem>
                 </SelectContent>
               </Select>
             )}

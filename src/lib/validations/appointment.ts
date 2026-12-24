@@ -4,7 +4,7 @@ export const appointmentSchema = z.object({
   name: z.string().min(2, "Please enter your full name"),
   email: z.string().email("Please enter a valid email address"),
   phone: z.string().min(7, "Please enter a valid phone number"),
-  office: z.enum(["baltimore", "laurel"]),
+  office: z.enum(["baltimore", "laurel", "cockeysville"]),
   preferredDate: z.string().min(1, "Please choose a preferred date"),
   preferredTime: z.enum(["morning", "afternoon"]),
   reason: z.enum([
