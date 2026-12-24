@@ -14,6 +14,12 @@ Reconstructed from `git log`. The repository currently has a single commit —
 this appears to be a fresh/squashed history rather than the full development
 record.
 
+## 2026-12-23 — Facts and content matched to the live site (`8b0dd3c`, `041b72e`)
+
+- Medicaid only (no self-pay); PRP needs a treating clinician's referral; each office has its own phone; clinicians match the live team page (20).
+- Added the 27 adult PRP priority population diagnoses and a messaging terms page; privacy policy and resources replaced with the live text.
+- Open: medication PDFs are still linked from the old site's `/wp-content/` and will break when the domain moves; medication side-effect summaries need clinical review; KHS to confirm how PRP assessments should be sent.
+
 ## 2026-12-23 — Facts matched to the live site (branch `feat/individual-therapy-page`, not yet published)
 
 - Payment: Medicaid only. Self-pay and private insurance are not accepted; the cash, check and money order wording is gone.
