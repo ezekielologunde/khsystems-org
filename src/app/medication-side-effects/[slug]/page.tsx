@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { LicensedFactSheet, MedicationPage } from "@/components/medications/medication-page";
+import { DrugLabelPage } from "@/components/medications/drug-label-page";
+import { getDrugLabel } from "@/lib/content/medication-labels";
 import { getMedication, medications, medlinePlusSearchUrl } from "@/lib/content/medications";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -18,6 +20,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     alternates: { canonical: `/medication-side-effects/${m.slug}` },
     title: `${m.genericName} (${m.brandName}) Side Effects`,
+    // Drafts stay out of search results until clinical staff approve them.
+    robots: m.licensedSheet ? undefined : { index: false },
     description: `General information about possible side effects of ${m.genericName} (${m.brandName}).`,
   };
 }
@@ -27,6 +31,7 @@ export default async function MedicationSideEffectPage({ params }: Props) {
   const m = getMedication(slug);
   if (!m) notFound();
   const licensed = m.licensedSheet;
+  const label = getDrugLabel(m.slug);
 
   return (
     <MedicationPage title={`${m.genericName} (${m.brandName})`} subtitle={m.drugClass}>
@@ -47,22 +52,9 @@ export default async function MedicationSideEffectPage({ params }: Props) {
           </p>
           <LicensedFactSheet sheet={licensed.sheet} />
         </>
-      ) : (
+      ) : label ? (
         <>
-          <section aria-labelledby="effects">
-            <h2 id="effects" className="font-heading text-2xl font-semibold">
-              Common side effects and things to know
-            </h2>
-            <ul className="mt-4 list-disc space-y-2 pl-5 text-lg leading-relaxed">
-              {m.commonSideEffects.map((effect) => (
-                <li key={effect}>{effect}</li>
-              ))}
-            </ul>
-          </section>
-          <p className="text-lg leading-relaxed">
-            This is general information, not a complete list of side effects. Ask your provider about
-            the side effects of your medication.
-          </p>
+          <DrugLabelPage label={label} />
           <p>
             <a
               href={medlinePlusSearchUrl(m)}
@@ -74,7 +66,7 @@ export default async function MedicationSideEffectPage({ params }: Props) {
             </a>
           </p>
         </>
-      )}
+      ) : null}
     </MedicationPage>
   );
 }

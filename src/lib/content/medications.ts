@@ -1,5 +1,6 @@
 import { atomoxetineSheet, escitalopramSheet, type LicensedSheet } from "@/lib/content/medication-sheets";
 
+// The full label pages are in medication-labels.json; the short lists below appear on the index page.
 // IMPORTANT: The summaries below were authored independently for this rebuild and
 // are NOT sourced from any printed information sheet. They are general,
 // publicly-known side-effect information only.

@@ -14,7 +14,15 @@ Reconstructed from `git log`. The repository currently has a single commit —
 this appears to be a fresh/squashed history rather than the full development
 record.
 
-## 2026-12-23 — Medication pages replace the PDFs (branch `feat/individual-therapy-page`, not yet published)
+## 2026-12-23 — FDA label pages and launch fixes (branch `feat/individual-therapy-page`, not yet published)
+
+- The 27 medication pages without a licensed sheet now show a plain-English reading of the current FDA label: boxed warning, urgent signs, common effects, other warnings, who should not take it, and what to tell the provider. Text, label date and DailyMed set ID are in `src/lib/content/medication-labels.json`.
+- These pages say "Draft: not yet reviewed by our clinical staff", are `noindex` and are left out of the sitemap. After clinical approval, remove the note in `drug-label-page.tsx`, the `robots` rule in the page and the filter in `sitemap.ts`.
+- Old WordPress addresses redirect to the new pages (`next.config.ts`).
+- Forms that could not be delivered say so and keep what was typed; failed Resend sends are no longer reported as delivered; submissions are no longer written to the server log.
+- Open before the domain move: Resend key, HIPAA agreements for referral form email and hosting, DNS access.
+
+## 2026-12-23 — Medication pages replace the PDFs (`8b06d04`, `2355bd1`)
 
 - Each of the 29 medications has a web page at `/medication-side-effects/<slug>`, plus one for the Quick Medication Fact Sheet. The site no longer links to any medication PDF, so the old `/wp-content/` files are not needed for the domain move.
 - Word for word: the KHS Quick Medication Fact Sheet, and the AAPP/NAMI sheets for atomoxetine and escitalopram (CC BY-ND 4.0, complete and with attribution). Text is in `src/lib/content/medication-sheets.ts`.

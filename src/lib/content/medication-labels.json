@@ -1,0 +1,2039 @@
+{
+  "alprazolam": {
+    "labelName": "XANAX (alprazolam)",
+    "labelDate": "2024-04-15",
+    "setId": "bb5cf72e-3a41-41a8-9a38-80f974eca33f",
+    "boxedWarning": [
+      {
+        "title": "Danger when taken with opioid medicines",
+        "text": "Taking this medicine with an opioid can cause severe sleepiness, slowed or stopped breathing, coma, and death. Opioids include some pain and cough medicines. Get emergency help right away for slow or shallow breathing, stopped breathing, or extreme sleepiness."
+      },
+      {
+        "title": "Abuse, misuse, and addiction",
+        "text": "This medicine can be abused or misused and can cause addiction, even when taken as prescribed. This can lead to overdose or death. The risk of serious harm is higher when it is used with other medicines, alcohol, or street drugs. Take it exactly as prescribed and never share it."
+      },
+      {
+        "title": "Physical dependence and withdrawal",
+        "text": "Your body can become dependent on this medicine with continued use. The risk goes up with higher doses and longer use. Stopping it suddenly or lowering the dose too fast can cause withdrawal that can be life-threatening, including seizures. Do not stop or cut back on your own. Your provider can plan a slow taper."
+      }
+    ],
+    "getHelpNow": [
+      "Slow or shallow breathing, trouble breathing, or breathing that stops",
+      "Extreme sleepiness",
+      "Seizures, including a seizure that does not stop",
+      "Sudden and severe changes in thinking, mood, or the nervous system",
+      "Unusual movements, responses, or expressions",
+      "Seeing or hearing things that others do not, or losing touch with reality",
+      "A big increase in activity or talking",
+      "New or worse depression, or thoughts or actions of suicide",
+      "Confusion with severe agitation (delirium) or paranoia (feeling that others are out to get you)",
+      "Swelling of the face, lips, tongue, or throat, or other signs of a serious allergic reaction",
+      "Taking too much: call your provider or Poison Control (1-800-222-1222) or go to the nearest emergency room right away; it can cause confusion, slowed breathing, and coma, and it can be deadly when mixed with alcohol, opioids, or other medicines that cause sleepiness"
+    ],
+    "common": [
+      "Sleepiness",
+      "Problems with coordination",
+      "Low blood pressure",
+      "Trouble saying words clearly",
+      "Changes in sex drive"
+    ],
+    "otherWarnings": [
+      "It can make you sleepy or dizzy and slow your thinking and movement, so do not drive or use heavy machines while taking it.",
+      "Do not drink alcohol while taking it, and do not take other medicines or drugs that cause sleepiness unless your provider says it is okay; together they can cause severe sleepiness, slowed breathing, coma, and death.",
+      "Some withdrawal symptoms can last from several weeks to more than 12 months, such as anxiety, depression, memory or sleep problems, weakness, shaking, muscle twitching, a crawling or burning feeling in the skin, or ringing in the ears.",
+      "Some people with panic disorder have anxiety return early in the morning or between doses, so tell your provider if this happens.",
+      "Depression may get worse, so call your provider right away about worse mood or thoughts of suicide.",
+      "People with depression may have unusual increases in energy and talking (mania or hypomania).",
+      "Use late in pregnancy can cause a newborn to have breathing problems, sluggishness, weak muscle tone, or feeding problems, or withdrawal symptoms such as shaking, restlessness, or crying that will not stop, so the baby needs to be watched closely.",
+      "Deaths have been reported soon after starting treatment in people with severe lung disease.",
+      "Some other medicines can raise the level of this medicine in your body and cause more side effects.",
+      "Rarely, people have had agitation, rage, aggression, hallucinations, or sleep problems, so call your provider right away if this happens.",
+      "Older adults are more likely to have side effects and may need a lower dose.",
+      "Get medical help if you notice signs of addiction, such as a strong desire for the medicine, trouble controlling how much you use, or using it even though it causes harm.",
+      "Do not take more than prescribed or take it for longer than prescribed, and keep it in a safe place away from children and others.",
+      "It is not known if it is safe and effective in children."
+    ],
+    "doNotTakeIf": [
+      "You are allergic to alprazolam, other benzodiazepines, or any ingredient in the tablet",
+      "You take certain strong medicines that block its breakdown, such as the antifungals ketoconazole or itraconazole, or the antibiotic clarithromycin (ritonavir is an exception, but your provider must adjust your dose)"
+    ],
+    "tellProvider": [
+      "If you have or have had depression, mood problems, or suicidal thoughts or behavior",
+      "If you have liver or kidney problems",
+      "If you have lung disease or breathing problems",
+      "If you have abused or been dependent on alcohol, prescription medicines, or street drugs",
+      "If you are pregnant, plan to become pregnant, or become pregnant during treatment (there is a pregnancy registry you can ask about)",
+      "If you are breastfeeding or plan to; breastfeeding is not recommended because the medicine passes into breast milk and can cause sleepiness, poor feeding, poor weight gain, or withdrawal symptoms in the baby",
+      "All prescription and over-the-counter medicines, vitamins, and herbal supplements you take; do not start or stop any other medicine without asking first",
+      "Especially opioids, other medicines that cause sleepiness, seizure medicines, antihistamines, and other mental health medicines",
+      "Also digoxin, ritonavir, ketoconazole, itraconazole, clarithromycin, erythromycin, nefazodone, fluvoxamine, cimetidine, carbamazepine, or phenytoin",
+      "How much alcohol you drink and any street drugs you use"
+    ]
+  },
+  "aripiprazole": {
+    "labelName": "ABILIFY (aripiprazole)",
+    "labelDate": "2025-01-29",
+    "setId": "c040bd1d-45b7-49f2-93ea-aed7220b30ac",
+    "boxedWarning": [
+      {
+        "title": "Higher risk of death in older adults with dementia",
+        "text": "Older people with psychosis (losing touch with reality) caused by dementia have a higher risk of death when they take antipsychotic medicines like this one. This medicine is not approved to treat psychosis related to dementia."
+      },
+      {
+        "title": "Suicidal thoughts and actions",
+        "text": "Antidepressant medicines raised the risk of suicidal thoughts and actions in children, teenagers, and young adults in short-term studies. People of all ages who start antidepressant treatment need close watching for worse symptoms or new suicidal thoughts and behavior. Family and caregivers should watch closely and talk with the prescriber."
+      }
+    ],
+    "getHelpNow": [
+      "Thoughts about suicide or dying, or a suicide attempt",
+      "New or worse depression, anxiety, panic attacks, irritability, or trouble sleeping",
+      "Feeling very agitated or restless",
+      "Acting aggressive, angry, or violent, or acting on dangerous impulses",
+      "A big increase in activity and talking (mania), or other unusual changes in behavior or mood",
+      "High fever, stiff muscles, confusion, sweating, or changes in pulse, heart rate, or blood pressure",
+      "Signs of very high blood sugar: great thirst, urinating more, great hunger, weakness or tiredness, upset stomach, confusion, or fruity-smelling breath",
+      "Hives, itching with swelling, trouble breathing, or other signs of a serious allergic reaction",
+      "Seizures",
+      "Fever or other signs of infection, especially if you have had a low white blood cell count",
+      "Taking too much: call your provider or Poison Control (1-800-222-1222) right away, or go to the nearest emergency room"
+    ],
+    "common": [
+      "Adults: nausea, vomiting, constipation",
+      "Adults: headache, dizziness, blurred vision",
+      "Adults: cold-like illness (upper respiratory infection)",
+      "Adults: anxiety, trouble sleeping, restlessness or a feeling that you need to keep moving",
+      "Children: sleepiness, tiredness, headache",
+      "Children: vomiting, nausea, more or less appetite, weight gain",
+      "Children: more saliva or drooling, stuffy nose, trouble sleeping",
+      "Children: uncontrolled movements such as restlessness or tremor, and muscle stiffness"
+    ],
+    "otherWarnings": [
+      "Older people with dementia-related psychosis have had strokes and mini-strokes, some leading to death.",
+      "A rare reaction called neuroleptic malignant syndrome can cause death, so call your provider right away for high fever, stiff muscles, confusion, sweating, or heart and blood pressure changes.",
+      "It can cause movements you cannot control in the face, tongue, or body (tardive dyskinesia), which may not go away and can even start after the medicine is stopped.",
+      "It can cause high blood sugar and diabetes, and very high blood sugar can lead to coma or death.",
+      "It can raise cholesterol and triglycerides (fats in the blood).",
+      "It can cause weight gain, so your weight should be checked regularly, including against normal growth in children.",
+      "Some people get strong urges they cannot control, such as gambling, binge eating, shopping, or sexual urges, so tell your provider if you notice them.",
+      "Blood pressure can drop when you stand up, causing lightheadedness or fainting.",
+      "Sleepiness, dizziness, and low blood pressure can lead to falls, broken bones, or other injuries.",
+      "It can lower white blood cell counts, including a severe drop.",
+      "It can cause seizures, especially in people with a history of seizures or a higher seizure risk.",
+      "It can affect judgment, thinking, and movement, so do not drive or use machines until you know how it affects you.",
+      "It can make it hard for your body to cool down, so drink plenty of water, stay cool in hot weather, and do not over-exercise.",
+      "Suicide attempts are a risk with schizophrenia, bipolar disorder, and major depression, so high-risk patients need close supervision.",
+      "It can cause trouble swallowing, which can let food or liquid get into the lungs and cause pneumonia.",
+      "Do not change your dose or stop taking it without talking with your provider first; stopping an antidepressant suddenly can cause other symptoms.",
+      "Mood and behavior can change suddenly, especially when you start this medicine or your dose goes up or down, so you and your family should watch for changes every day and report them right away.",
+      "It has not been shown to be safe and effective in children with major depression, or in young children with the other conditions it treats."
+    ],
+    "doNotTakeIf": [
+      "You are allergic to aripiprazole or any ingredient in the tablet"
+    ],
+    "tellProvider": [
+      "If you or a family member has had diabetes or high blood sugar",
+      "If you have or had seizures",
+      "If you have low or high blood pressure, heart problems, or have had a stroke",
+      "If you have had a low white blood cell count",
+      "If you or a family member has had bipolar disorder, depression, or suicidal thoughts or actions",
+      "If you are pregnant, plan to be, or become pregnant during treatment; it is not known if it will harm the baby, and do not stop it on your own (there is a pregnancy registry)",
+      "If you will take it late in pregnancy; newborns may have withdrawal or movement symptoms, such as agitation, stiff or floppy muscles, tremor, sleepiness, breathing trouble, or feeding problems, and some have needed a long hospital stay",
+      "If you are breastfeeding or plan to; it passes into breast milk, it may lower or stop your milk supply, and the baby should be watched for dehydration and poor weight gain",
+      "If you have ever misused medicines or drugs, because your provider should watch for signs of misuse",
+      "All prescription and over-the-counter medicines, vitamins, and herbal supplements you take; do not start or stop any other medicine without asking first",
+      "Especially itraconazole, clarithromycin, quinidine, fluoxetine, paroxetine, carbamazepine, rifampin, blood pressure medicines, or benzodiazepines such as lorazepam"
+    ]
+  },
+  "bupropion-xr": {
+    "labelName": "WELLBUTRIN XL (bupropion hydrochloride extended-release)",
+    "labelDate": "2026-02-10",
+    "setId": "a435da9d-f6e8-4ddc-897d-8cd2bf777b21",
+    "boxedWarning": [
+      {
+        "title": "Suicidal thoughts and actions",
+        "text": "Antidepressants raised the risk of suicidal thoughts and actions in children, teenagers, and young adults in short-term studies. People of all ages who start an antidepressant need close watching for worse symptoms or new suicidal thoughts and behavior. Family and caregivers should watch closely and talk with the prescriber."
+      }
+    ],
+    "getHelpNow": [
+      "Thoughts about suicide or dying, or a suicide attempt",
+      "New or worse depression, anxiety, panic attacks, irritability, or trouble sleeping",
+      "Feeling very agitated or restless",
+      "Acting aggressive, angry, or violent, or acting on dangerous impulses",
+      "A big increase in activity and talking (mania), or other unusual changes in behavior or mood",
+      "A seizure: stop taking the tablets, call your provider right away, and do not take this medicine again",
+      "Rash, itching, hives, fever, swollen glands, painful sores in the mouth or around the eyes, swelling of the lips or tongue, chest pain, or trouble breathing: stop taking it and call your provider right away",
+      "While quitting smoking: changes in behavior or thinking, aggression, hostility, agitation, panic, depression, seeing or hearing things, thoughts of hurting others, or suicidal thoughts: stop taking it and call your provider right away",
+      "Eye pain, changes in vision, or swelling or redness in or around the eye",
+      "Taking too much: call your local emergency room or Poison Control (1-800-222-1222) right away; an overdose can cause seizures, heart problems, and death"
+    ],
+    "common": [
+      "Trouble sleeping",
+      "Stuffy nose",
+      "Dry mouth",
+      "Dizziness",
+      "Feeling anxious",
+      "Nausea",
+      "Constipation",
+      "Joint aches"
+    ],
+    "otherWarnings": [
+      "It can cause seizures, and the risk is higher with higher doses, certain health problems, and certain medicines.",
+      "It can raise blood pressure, sometimes severely, especially if you also use nicotine replacement such as a patch.",
+      "It can cause mania, such as much more energy, severe trouble sleeping, racing thoughts, reckless behavior, or talking much more than usual, so call your provider if this happens.",
+      "It can cause false beliefs, seeing or hearing things that are not there, paranoia, confusion, or trouble concentrating, so call your provider if this happens.",
+      "People who take it while quitting smoking have had serious mental health changes, including thoughts of harming others, suicidal thoughts, and suicide; these can start weeks later or after stopping it, and it is not approved to help people quit smoking.",
+      "It can trigger a sudden eye problem (angle-closure glaucoma) in some people, with eye pain, vision changes, or swelling or redness in or around the eye.",
+      "It can cause severe allergic reactions and serious skin reactions.",
+      "It can affect judgment and movement, so do not drive or use heavy machines until you know how it affects you.",
+      "It can cause a false positive for amphetamines on a urine drug test, so tell the tester you take it.",
+      "Swallow the tablets whole and do not chew, cut, or crush them, because this can raise the chance of side effects, including seizures; tell your provider if you cannot swallow tablets.",
+      "Never snort or inject it; seizures and deaths have been reported.",
+      "Take your doses at least 24 hours apart, and do not take an extra dose to make up for a missed one, because too much can cause seizures.",
+      "Do not change your dose or stop taking it without talking with your provider first.",
+      "Alcohol may affect you more than usual while you take it.",
+      "Mood and behavior can change suddenly, especially when you start this medicine or your dose goes up or down, so you and your family should watch for changes every day and report them right away.",
+      "It is not known if it is safe and effective in children under 18."
+    ],
+    "doNotTakeIf": [
+      "You have or had a seizure disorder or epilepsy",
+      "You have a condition that raises seizure risk, such as a severe head injury, a brain or spine tumor or infection, a severe stroke, or abnormal blood vessels in the brain",
+      "You have or had an eating disorder such as anorexia or bulimia",
+      "You take any other medicine that contains bupropion, such as Wellbutrin, Wellbutrin SR, Aplenzin, Zyban, or Forfivo XL",
+      "You are suddenly stopping heavy drinking, benzodiazepines, other sedatives (barbiturates), or seizure medicines",
+      "You take an MAOI (a type of medicine often used for depression), or have stopped one in the last 14 days, including linezolid or intravenous methylene blue; also do not start an MAOI within 14 days after stopping this medicine",
+      "You are allergic to bupropion or any ingredient in the tablet"
+    ],
+    "tellProvider": [
+      "If you have ever had depression, bipolar disorder, suicidal thoughts or actions, or other mental health problems, or if family members have",
+      "If you have liver problems, especially cirrhosis, or kidney problems",
+      "If you had mood or behavior symptoms when you tried to quit smoking before, with or without bupropion",
+      "If you have had a head injury, seizure, or tumor in the brain or spine",
+      "If you have had a heart attack, heart problems, or high blood pressure",
+      "If you have diabetes and take insulin or other blood sugar medicines",
+      "If you have low blood sugar or low sodium",
+      "If you drink alcohol; limit or avoid it, and talk to your provider before suddenly stopping heavy drinking",
+      "If you misuse prescription medicines or use street drugs",
+      "If you are pregnant, plan to be, or become pregnant during treatment, so you can talk about the risk to your baby; do not stop it on your own (there is a pregnancy registry you can ask about)",
+      "If you are breastfeeding or plan to; it passes into breast milk, and seizures have been reported in breastfed babies, though it is not clear if the medicine caused them",
+      "All prescription and over-the-counter medicines, vitamins, and herbal supplements you take, and ask before taking any new one",
+      "Especially other antidepressants, antipsychotics, beta-blockers, heart rhythm medicines, steroids, theophylline, stimulants, diet pills, sedatives or sleep medicines, opioids, nicotine patches, tamoxifen, levodopa, amantadine, clopidogrel, ticlopidine, ritonavir, efavirenz, or seizure medicines"
+    ]
+  },
+  "buspirone": {
+    "labelName": "Buspirone hydrochloride",
+    "labelDate": "2026-12-03",
+    "setId": "e80d83a6-7c2a-478e-bdf1-c481824fc301",
+    "boxedWarning": [],
+    "getHelpNow": [
+      "Signs of serotonin syndrome, which can be life-threatening: agitation, seeing or hearing things that are not there, severe confusion, or coma",
+      "Serotonin syndrome signs also include fast heartbeat, changing blood pressure, dizziness, sweating, flushing, or high body temperature",
+      "Serotonin syndrome signs also include shaking, stiff muscles, muscle jerks, overactive reflexes, or loss of coordination",
+      "Seizures",
+      "Serotonin syndrome can also cause nausea, vomiting, or diarrhea",
+      "Swelling of the face, lips, tongue, or throat, hives, or other signs of a serious allergic reaction",
+      "Taking too much: get medical help right away; signs can include nausea, vomiting, dizziness, sleepiness, very small pupils, or stomach upset, and deaths have been reported when it was taken with other drugs or alcohol"
+    ],
+    "common": [
+      "Dizziness",
+      "Nausea",
+      "Headache",
+      "Nervousness",
+      "Lightheadedness",
+      "Excitement"
+    ],
+    "otherWarnings": [
+      "Taking it with an MAOI can raise blood pressure and can be dangerous.",
+      "It can cause serotonin syndrome, a life-threatening reaction, even on its own but especially with other medicines that raise serotonin or with antipsychotics.",
+      "It does not treat psychosis and should not replace an antipsychotic medicine.",
+      "Its effects vary from person to person, so do not drive or use dangerous machines until you know how it affects you.",
+      "It will not prevent withdrawal from sedatives or anxiety medicines such as benzodiazepines, which can include seizures, so your provider may need to lower those slowly first.",
+      "A small number of people have felt restless soon after starting it.",
+      "It is not recommended for people with severe liver or kidney disease.",
+      "Avoid drinking large amounts of grapefruit juice, because it can raise the level of this medicine a lot.",
+      "Take it the same way each time, either always with food or always without.",
+      "In studies of children and teens with anxiety, it did not work better than a placebo (a pill with no medicine), and its long-term safety in them is not known."
+    ],
+    "doNotTakeIf": [
+      "You are allergic to buspirone hydrochloride",
+      "You take an MAOI (a type of medicine often used for depression), have stopped one in the last 14 days, or will start one within 14 days after stopping buspirone",
+      "You are being treated with linezolid or intravenous methylene blue"
+    ],
+    "tellProvider": [
+      "If you have liver or kidney problems",
+      "If you are pregnant, plan to be, or become pregnant while taking it; the label says to use it in pregnancy only if clearly needed",
+      "If you are breastfeeding; it is not known how much passes into breast milk, and the label says to avoid it while nursing if possible",
+      "All prescription and over-the-counter medicines and drugs you take or plan to take",
+      "Especially triptans, antidepressants, antipsychotics such as haloperidol, tryptophan, warfarin, diltiazem, verapamil, erythromycin, itraconazole, ketoconazole, ritonavir, nefazodone, trazodone, rifampin, dexamethasone, cimetidine, or seizure medicines",
+      "If you have been taking sedatives, sleep medicines, or anxiety medicines",
+      "If you have ever misused medicines or drugs, because your provider should watch for signs of misuse",
+      "If you drink alcohol; it is best to avoid it",
+      "If you are having a urine test for catecholamines, since this medicine can cause a false result"
+    ]
+  },
+  "carbamazepine": {
+    "labelName": "Tegretol and Tegretol XR (carbamazepine)",
+    "labelDate": "2026-08-20",
+    "setId": "8d409411-aa9f-4f3a-a52c-fbcb0c3ec053",
+    "boxedWarning": [
+      {
+        "title": "Serious and sometimes deadly skin reactions",
+        "text": "This medicine can cause severe skin reactions, called SJS and TEN, that can lead to death. The risk is much higher in people with a gene called HLA-B*1502, found almost only in people with Asian ancestry. People from at-risk groups should have a blood test for this gene before starting. Those who test positive should not take it unless the benefit clearly outweighs the risk."
+      },
+      {
+        "title": "Serious blood problems",
+        "text": "This medicine can cause aplastic anemia and agranulocytosis, which mean the body stops making enough blood cells. These are rare but much more likely than in people who do not take it. Blood tests should be done before starting, and low counts need close watching."
+      }
+    ],
+    "getHelpNow": [
+      "Skin rash, hives, blisters, peeling skin, or sores in the mouth or around the eyes",
+      "Round or oval red, dark, itchy, or blistering patches, especially in the same spot as before",
+      "Swelling of the face, eyes, lips, or tongue, or trouble swallowing or breathing: get emergency help, and stop taking it until you have talked with your provider",
+      "Fever, sore throat, swollen glands, or infections that come back or do not go away",
+      "Unusual bruising or bleeding, red or purple spots, bleeding gums, or nosebleeds",
+      "Severe tiredness, weakness, or muscle pain",
+      "Yellow skin or eyes, dark urine, pain on the right side of the belly, loss of appetite, nausea, or vomiting",
+      "Fast, slow, or pounding heartbeat, shortness of breath, lightheadedness, or fainting",
+      "Thoughts about suicide or dying, or a suicide attempt",
+      "New or worse depression, anxiety, panic attacks, irritability, agitation, or trouble sleeping",
+      "Acting aggressive, angry, or violent, acting on dangerous impulses, mania, or other unusual changes in mood or behavior",
+      "Seizures that are new, happen more often, or do not stop",
+      "Taking too much: call your provider or Poison Control right away; an overdose can cause seizures, trouble breathing, heart problems, coma, and death"
+    ],
+    "common": [
+      "Dizziness",
+      "Sleepiness",
+      "Unsteadiness and problems with walking and coordination",
+      "Nausea",
+      "Vomiting"
+    ],
+    "otherWarnings": [
+      "Most severe skin reactions happen in the first few months, but they can happen later and in people of any background.",
+      "Report any sign of a skin, blood, allergic, or liver problem right away, even if it is mild or you have taken this medicine for a long time.",
+      "Some people with a gene called HLA-A*3101 have a higher risk of allergic and skin reactions.",
+      "A reaction called DRESS can harm the liver, kidneys, heart, blood, or muscles, can be life-threatening or fatal, and may start with fever or swollen glands without a rash.",
+      "It can cause severe allergic reactions, including throat swelling that can be fatal, and people who have this should not take it again.",
+      "If you had an allergic reaction to another seizure medicine, you may react to this one, and about 1 in 3 people who react to this one also react to oxcarbazepine.",
+      "Like other seizure medicines, it can cause suicidal thoughts or actions in a very small number of people, about 1 in 500.",
+      "Stopping it suddenly can cause serious problems, including seizures that will not stop, so do not stop it without talking with your provider.",
+      "It can lower sodium in the blood, causing headache, confusion, weakness, memory problems, falls, or more seizures, especially in older adults or people on water pills.",
+      "It can affect the heart's rhythm, including heart block.",
+      "It can harm the liver and bile ducts, rarely leading to liver failure, and the harm may get worse even after the medicine is stopped.",
+      "It can raise eye pressure.",
+      "It may bring out hidden psychosis, or cause confusion or agitation in older adults.",
+      "People with hepatic porphyria, a rare blood disorder, should avoid it because it can set off attacks.",
+      "It may make some types of seizures happen more often in people with mixed seizure disorders.",
+      "It can slow thinking and movement and make you sleepy or dizzy, so do not drive or use heavy machines until you know how it affects you.",
+      "Do not drink alcohol or take other drugs that make you sleepy or dizzy until you talk with your provider, because they can make these effects worse.",
+      "The liquid form contains propylene glycol, which can be toxic, especially in children under 5 and most of all in babies under 4 weeks old.",
+      "The liquid form contains sorbitol, so people with a rare inherited problem called fructose intolerance should not take the liquid.",
+      "It can harm an unborn baby; use in pregnancy has been linked to birth defects, including spina bifida and heart and face defects, and to delays in development.",
+      "Some newborns have had seizures, breathing problems, vomiting, diarrhea, or poor feeding after the mother took it during pregnancy.",
+      "Take it with food, and swallow XR tablets whole without crushing, chewing, or breaking them; tell your provider if you cannot swallow them whole.",
+      "Do not take the liquid form at the same time as other liquid medicines.",
+      "Do not change your dose without talking with your provider."
+    ],
+    "doNotTakeIf": [
+      "You have a history of bone marrow depression (the bone marrow not making enough blood cells)",
+      "You are allergic to carbamazepine, any ingredient in it, or tricyclic antidepressants such as amitriptyline or nortriptyline",
+      "You have taken an MAOI (a type of medicine often used for depression) in the last 14 days",
+      "You take nefazodone"
+    ],
+    "tellProvider": [
+      "If you have Asian ancestry, so you can be tested before starting",
+      "If you have or had suicidal thoughts, depression, or mood problems",
+      "If you have or had heart, blood, liver, or kidney problems, or high eye pressure",
+      "If you have taken carbamazepine before, had a skin reaction to it, or had allergic reactions to any medicine, including other seizure medicines",
+      "If you have porphyria (a rare blood disorder) or fructose intolerance",
+      "If you use birth control; this medicine may make it fail, so ask about a backup method and report changes in your periods",
+      "If you are pregnant or plan to be; tell your provider right away if you become pregnant, but do not stop it suddenly, because this can cause life-threatening seizures (there is a pregnancy registry)",
+      "If you are breastfeeding or plan to; it passes into breast milk, and you should not both breastfeed and take it",
+      "All prescription and over-the-counter medicines, vitamins, and herbal supplements you take, because it interacts with many; do not start or stop any other medicine without asking first",
+      "Especially blood thinners, hormonal birth control, lithium, other seizure medicines, MAOIs, nefazodone, antidepressants, antipsychotics, antifungals, antibiotics such as erythromycin or clarithromycin, HIV medicines, or heart medicines such as diltiazem or verapamil",
+      "If you eat grapefruit or drink grapefruit juice",
+      "If you drink alcohol or take anything that makes you sleepy or dizzy",
+      "If you will use the liquid form and have liver or kidney problems, or take other medicines that contain propylene glycol"
+    ]
+  },
+  "citalopram": {
+    "labelName": "Celexa (citalopram)",
+    "labelDate": "2023-10-09",
+    "setId": "4259d9b1-de34-43a4-85a8-41dd214e9177",
+    "boxedWarning": [
+      {
+        "title": "Suicidal thoughts and actions",
+        "text": "Antidepressants raised the risk of suicidal thoughts and behaviors in children, teenagers, and young adults in short-term studies. Everyone treated with an antidepressant needs close watching for worse symptoms or new suicidal thoughts and behaviors. This medicine is not approved for use in children."
+      }
+    ],
+    "getHelpNow": [
+      "Thoughts about suicide or dying, or a suicide attempt",
+      "New or worse depression, anxiety, panic attacks, irritability, or trouble sleeping",
+      "Feeling very agitated or restless",
+      "Acting aggressive, angry, or violent, or acting on dangerous impulses",
+      "A big increase in activity or talking (mania), or other unusual changes in behavior or mood",
+      "Feeling faint, passing out, or a fast, pounding, or irregular heartbeat",
+      "Signs of serotonin syndrome: agitation, confusion, seeing or hearing things that are not real, or coma",
+      "Serotonin syndrome signs also include fast heartbeat, blood pressure changes, dizziness, flushing, sweating, or high body temperature",
+      "Serotonin syndrome signs also include shaking, stiff muscles, muscle twitching, loss of coordination, seizures, nausea, vomiting, or diarrhea",
+      "Unusual bleeding or bruising",
+      "Signs of low sodium: headache, memory changes, weakness, unsteadiness, trouble concentrating, confusion, hallucinations, fainting, seizures, stopped breathing, or coma",
+      "Eye pain or changes in vision",
+      "Swelling of the face, lips, or throat, trouble breathing, or other signs of a serious allergic reaction",
+      "Taking too much: call your provider or Poison Control (1-800-222-1222), or go to the nearest emergency room right away; seizures and dangerous heart rhythm problems can start later, so do not wait for symptoms"
+    ],
+    "common": [
+      "Delayed ejaculation",
+      "Nausea, diarrhea, or indigestion",
+      "Dry mouth",
+      "Sleepiness",
+      "Trouble sleeping",
+      "Sweating more than usual",
+      "Shaking (tremor)",
+      "Cold-like symptoms"
+    ],
+    "otherWarnings": [
+      "It can change the heart's rhythm (QT prolongation), which can cause a dangerous fast or irregular heartbeat and sudden death.",
+      "It can cause serotonin syndrome, a life-threatening reaction, especially with certain other medicines.",
+      "It raises the risk of bleeding, including serious bleeding, especially with aspirin, pain relievers called NSAIDs, or blood thinners.",
+      "It can set off a manic episode, especially in people with bipolar disorder.",
+      "Stopping it suddenly can cause nausea, mood changes, irritability, dizziness, electric shock feelings, anxiety, confusion, headache, tiredness, sleep problems, ringing in the ears, or seizures, so your provider may lower the dose slowly.",
+      "It can cause seizures.",
+      "It can trigger a sudden eye problem (angle-closure glaucoma).",
+      "It can lower sodium in the blood, which can be serious or cause death, and older adults may be at greater risk.",
+      "It can cause sexual problems, such as lower sex drive, trouble with erection or ejaculation, or delayed or absent orgasm.",
+      "It may harm an unborn baby, and newborns exposed late in pregnancy may have serious breathing problems, including high blood pressure in the lungs, seizures, or feeding problems; some have needed a long hospital stay, breathing support, or tube feeding.",
+      "Use in the month before delivery may raise the risk of heavy bleeding after birth.",
+      "Do not change your dose or stop taking it without talking with your provider first.",
+      "Mood and behavior can change suddenly, especially when you start this medicine or your dose goes up or down, so you and your family should watch for changes every day and report them right away."
+    ],
+    "doNotTakeIf": [
+      "You take an MAOI (a type of medicine often used for depression), have stopped one in the last 14 days, or will start one within 14 days after stopping this medicine",
+      "You are being treated with linezolid or intravenous methylene blue",
+      "You take pimozide",
+      "You are allergic to citalopram or any ingredient in the tablet"
+    ],
+    "tellProvider": [
+      "If you or a family member has had suicide, depression, bipolar disorder, mania, or hypomania",
+      "If you have or had heart problems, a heart attack, heart failure, a slow or abnormal heart rhythm, or long QT syndrome",
+      "If you have low potassium, magnesium, or sodium",
+      "If you have or had bleeding problems or seizures",
+      "If you have glaucoma or high eye pressure",
+      "If you have or had kidney or liver problems",
+      "If you are over age 60, because your top dose is lower",
+      "If you are pregnant or plan to be; tell your provider right away if you become pregnant or think you may be, and do not stop it on your own (there is a pregnancy registry)",
+      "If you are breastfeeding or plan to; it passes into breast milk, so call right away if your baby is sleepy, fussy, restless, losing weight, or not feeding or gaining weight well",
+      "If you have ever misused medicines or drugs, because your provider should watch for signs of misuse",
+      "All prescription and over-the-counter medicines, vitamins, and herbal supplements you take; do not start or stop any other medicine without asking first",
+      "Especially triptans, other antidepressants, lithium, opioids, tryptophan, buspirone, amphetamines, St. John's Wort, aspirin, NSAIDs, warfarin or other blood thinners, water pills, heart rhythm medicines, antipsychotics, certain antibiotics (gatifloxacin, moxifloxacin), methadone, or cimetidine"
+    ]
+  },
+  "clonazepam": {
+    "labelName": "Klonopin (clonazepam)",
+    "labelDate": "2026-12-03",
+    "setId": "cfa0d79a-843c-4b88-95a1-e9511d649ca1",
+    "boxedWarning": [
+      {
+        "title": "Danger when taken with opioid medicines",
+        "text": "Taking this medicine with an opioid can cause severe sleepiness, slowed or stopped breathing, coma, and death. Opioids include some pain and cough medicines. Get emergency help right away for slow or shallow breathing, stopped breathing, or extreme sleepiness."
+      },
+      {
+        "title": "Abuse, misuse, and addiction",
+        "text": "This medicine can be abused or misused and can cause addiction, even when taken as prescribed. This can lead to overdose or death. Serious harm is more likely when it is used with other medicines, alcohol, or street drugs. Take it exactly as prescribed and never share it."
+      },
+      {
+        "title": "Physical dependence and withdrawal",
+        "text": "Your body can become dependent on this medicine with continued use. The risk goes up with higher doses and longer use. Stopping it suddenly or lowering the dose too fast can cause withdrawal that can be life-threatening, including seizures. Do not stop or cut back on your own. Your provider can plan a slow taper."
+      }
+    ],
+    "getHelpNow": [
+      "Slow or shallow breathing, trouble breathing, or breathing that stops",
+      "Extreme sleepiness",
+      "Seizures, including a seizure that does not stop",
+      "Seizures that get worse or happen more often",
+      "Sudden and severe changes in thinking, mood, or the nervous system",
+      "Unusual movements, responses, or expressions",
+      "Seeing or hearing things that others do not, or losing touch with reality",
+      "Confusion with severe agitation (delirium) or paranoia (feeling that others are out to get you)",
+      "Thoughts about suicide or dying, or a suicide attempt",
+      "New or worse depression, anxiety, panic attacks, irritability, agitation, or trouble sleeping",
+      "Acting aggressive, angry, or violent, or acting on dangerous impulses",
+      "A big increase in activity and talking (mania), or other unusual changes in behavior or mood",
+      "Taking too much: call your provider or Poison Control (1-800-222-1222) or go to the nearest emergency room right away; it can cause confusion, slowed breathing, and coma, and it can be deadly when mixed with alcohol, opioids, or other medicines that cause sleepiness"
+    ],
+    "common": [
+      "Sleepiness",
+      "Problems with walking and coordination",
+      "Dizziness",
+      "Depression",
+      "Tiredness",
+      "Memory problems"
+    ],
+    "otherWarnings": [
+      "It can make you sleepy or dizzy and slow thinking and movement, so do not drive or use machines until you know how it affects you.",
+      "Do not drink alcohol while taking it, and do not take other medicines or drugs that cause sleepiness unless your provider says it is okay; together they can cause severe sleepiness, slowed breathing, coma, and death.",
+      "Some withdrawal symptoms can last from several weeks to more than 12 months, such as anxiety, depression, memory or sleep problems, weakness, shaking, muscle twitching, a crawling or burning feeling in the skin, or ringing in the ears.",
+      "Like other seizure medicines, it may cause suicidal thoughts or actions in a very small number of people, about 1 in 500.",
+      "Use late in pregnancy can cause a newborn to have breathing problems, sluggishness, weak muscle tone, or feeding problems, or withdrawal symptoms such as shaking, restlessness, or crying that will not stop, so the baby needs to be watched closely.",
+      "In people with more than one type of seizure, it may increase or bring on grand mal seizures.",
+      "Taking it with valproic acid may cause ongoing absence seizures.",
+      "It may stop working as well against seizures over time.",
+      "It can cause opposite reactions such as agitation, aggression, anxiety, nightmares, hallucinations, or psychosis, especially in children and older adults, so call your provider right away.",
+      "It can slow breathing, especially in people with lung disease or sleep apnea.",
+      "It can increase saliva, which matters if you have trouble handling it.",
+      "It should be used with care in people with porphyria, a rare blood disorder.",
+      "For children with seizures, possible effects of long-term use on physical or mental growth may not show up for many years. It is not known if it is safe or effective for panic disorder in people under 18.",
+      "Older adults may become confused or too sleepy, so they are usually started on a low dose and watched closely.",
+      "If you take it for a long time, your provider may order regular blood counts and liver tests.",
+      "Get medical help if you notice signs of addiction, such as a strong desire for the medicine, trouble controlling how much you use, or using it even though it causes harm.",
+      "Do not take more than prescribed or take it for longer than prescribed, and keep it in a safe place away from children and others."
+    ],
+    "doNotTakeIf": [
+      "You are allergic or sensitive to benzodiazepines",
+      "You have significant liver disease",
+      "You have acute narrow-angle glaucoma, an eye disease"
+    ],
+    "tellProvider": [
+      "If you have liver or kidney problems",
+      "If you have lung or breathing problems, including sleep apnea",
+      "If you have or had depression, mood problems, or suicidal thoughts or behavior",
+      "If you have ever abused or been dependent on alcohol, prescription medicines, or street drugs",
+      "If you have porphyria, glaucoma, or any other medical problem",
+      "If you are pregnant or plan to be; tell your provider right away if you become pregnant (there is a pregnancy registry)",
+      "If you are breastfeeding or plan to; it can pass into breast milk, so watch the baby and get medical help for too much sleepiness, feeding problems, or poor weight gain",
+      "All prescription and over-the-counter medicines, vitamins, and herbal supplements you take; do not start or stop any other medicine without asking first",
+      "Especially opioids, sleep or anxiety medicines, antipsychotics, antidepressants including MAOIs, seizure medicines such as valproic acid, phenytoin, carbamazepine, lamotrigine, or phenobarbital, and antifungals such as fluconazole",
+      "If you drink alcohol; you should avoid it"
+    ]
+  },
+  "clozapine": {
+    "labelName": "Clozaril (clozapine) tablets",
+    "labelDate": "2025-06-06",
+    "setId": "90876802-0e3a-44c9-9ff7-1754dfbe736a",
+    "boxedWarning": [
+      {
+        "title": "Very low white blood cells (severe neutropenia)",
+        "text": "Clozapine can cause a severe drop in the white blood cells that fight infection. This can lead to serious infections and death. You need a blood test before you start. Tests are weekly for the first 6 months, and then as often as your provider decides. Tell your provider right away if you have a fever, chills, flu-like feelings, sores, or any other sign of infection."
+      },
+      {
+        "title": "Low blood pressure, slow heart rate, and fainting",
+        "text": "Clozapine can cause a drop in blood pressure when you stand up, a slow heart rate, fainting, and cardiac arrest. These can lead to death. The risk is highest while the dose is first being raised. It can happen with the very first dose, even a small one, or when you restart after even a short break. Stand up slowly. Tell your provider right away if you feel dizzy or pass out. If you miss 1 day or more, call your provider right away before you take it again."
+      },
+      {
+        "title": "Seizures",
+        "text": "Clozapine can cause seizures. The risk goes up with the dose. Tell your provider if you have ever had a seizure, a head injury, a brain condition, or problems with alcohol. Do not drive, swim, climb, or do anything where passing out could hurt you or others until you know how this medicine affects you."
+      },
+      {
+        "title": "Heart muscle and heart lining disease",
+        "text": "Clozapine can cause swelling of the heart muscle or the lining around the heart, and weakness of the heart muscle. These can lead to death. Get medical help right away for chest pain, a fast or pounding heartbeat, shortness of breath, fever, flu-like feelings, feeling tired or faint, or swollen legs, ankles, or feet."
+      },
+      {
+        "title": "Higher risk of death in older adults with dementia",
+        "text": "Medicines like clozapine can raise the risk of death in elderly people who have psychosis related to dementia. Clozapine is not approved to treat them."
+      }
+    ],
+    "getHelpNow": [
+      "Fever, chills, flu-like feelings, sores in your mouth, on your skin, or around your rectum, burning when you pee, unusual vaginal discharge or itching, or any other sign of infection",
+      "Feeling extremely tired or weak, or wounds that are slow to heal",
+      "Fainting, feeling like you will pass out, or bad dizziness",
+      "A slow, fast, pounding, or uneven heartbeat, or skipped beats",
+      "Chest pain, shortness of breath, or swollen legs, ankles, or feet",
+      "A seizure",
+      "Constipation, bowel movements less often than normal, hard stools, trouble passing gas, a swollen or painful belly, nausea, or vomiting",
+      "High fever with stiff muscles, confusion, heavy sweating, or changes in breathing, heartbeat, or blood pressure",
+      "Sudden shortness of breath or chest pain, or a leg, ankle, or foot that is swollen, painful, warm, pale, or blue",
+      "Yellow skin or eyes, pain on the right side of your belly, loss of appetite, nausea, vomiting, or unusual tiredness",
+      "Rash, swelling, night sweats, coughing or wheezing, joint pain, diarrhea, or trouble swallowing",
+      "Very high thirst or hunger, peeing much more than usual, confusion, or fruity-smelling breath",
+      "Signs of a stroke, especially in older adults with dementia",
+      "If you take too much: call Poison Help at 1-800-222-1222 or go to the nearest emergency room right away. Signs include heavy sleepiness, confusion, a lot of saliva, a fast or uneven heartbeat, shallow or difficult breathing, seizures, and coma. An overdose can cause death."
+    ],
+    "common": [
+      "Sleepiness or drowsiness",
+      "Dizziness",
+      "Headache",
+      "Shaking (tremor)",
+      "Heart and blood vessel problems",
+      "Low blood pressure",
+      "Fast heartbeat",
+      "Fainting (get medical help, see above)",
+      "A lot of saliva or drooling",
+      "Dry mouth",
+      "Increased sweating",
+      "Constipation (tell your provider, it can become serious)",
+      "Nausea",
+      "Vision problems",
+      "Fever (always tell your provider)"
+    ],
+    "otherWarnings": [
+      "Falls: sleepiness, dizziness, low blood pressure, and unsteadiness can cause falls, broken bones, and other injuries.",
+      "Severe constipation and blocked bowels: this can lead to hospital stays, surgery, and death, and you may not feel that you are constipated. Drinking enough fluids, being active, and eating fiber can help prevent it, but tell your provider about any bowel change right away.",
+      "High levels of a type of white blood cell (eosinophilia): this can come with serious damage to the heart, pancreas, liver, bowel, or kidneys, most often in the first month.",
+      "Heart rhythm problem (QT prolongation): this can cause sudden death. Do not take clozapine with other medicines that cause this problem. Tell anyone who prescribes you a new medicine that you take clozapine.",
+      "A leaky heart valve (the mitral valve) has been reported in people who had heart muscle disease while taking clozapine.",
+      "High blood sugar and diabetes: very high blood sugar can lead to coma or death.",
+      "Higher cholesterol and triglycerides (fats in the blood) can happen, so your blood should be checked.",
+      "Weight gain can be large, so your weight should be checked regularly.",
+      "Neuroleptic malignant syndrome: a rare but deadly reaction with high fever and stiff muscles that must be treated in a hospital.",
+      "Liver damage: this can be severe and can cause death.",
+      "Fever: it often happens in the first few weeks, but it must be checked for infection, low white blood cells, or a dangerous reaction.",
+      "Blood clots in the lungs or legs have happened.",
+      "Anticholinergic effects: dry mouth, fast pulse, sweating changes, constipation, and trouble peeing can become dangerous.",
+      "Clozapine can make you sleepy and slow your thinking and movement, so do not drive or use machines until you know how it affects you.",
+      "Tardive dyskinesia: uncontrolled movements of the face, tongue, or body that may not go away, even after the medicine is stopped. They can also start after you stop. Older adults, especially older women, seem to get this most often.",
+      "Stroke and mini-stroke, including deadly ones, have happened in older adults with dementia treated with similar medicines.",
+      "Stopping suddenly can bring back psychosis and cause sweating, headache, nausea, vomiting, and diarrhea, so do not stop unless your provider tells you to.",
+      "Older adults may be more likely to have low blood pressure when standing, a fast heartbeat, constipation, and trouble peeing.",
+      "It is not known if clozapine is safe or works in children."
+    ],
+    "doNotTakeIf": [
+      "You have had a serious allergic reaction to clozapine or any ingredient in it, such as a sun-sensitivity reaction, inflamed blood vessels (vasculitis), erythema multiforme, or Stevens-Johnson syndrome (serious skin reactions)."
+    ],
+    "tellProvider": [
+      "Heart problems, heart attack, heart failure, abnormal heart rhythm, long QT syndrome, or stroke, in you or your family",
+      "Low or high blood pressure, or if you are dehydrated",
+      "Kidney or liver problems",
+      "Seizures, a head injury, or a brain condition",
+      "Stomach or bowel problems, including constipation or diarrhea",
+      "Low potassium or magnesium",
+      "Diabetes or high blood sugar, in you or your family",
+      "High cholesterol or triglycerides",
+      "Glaucoma (high eye pressure), an enlarged prostate, or trouble peeing",
+      "Uncontrolled movements of your face, tongue, mouth, or jaw",
+      "If you smoke, or plan to stop or start smoking, since this changes clozapine levels",
+      "How much caffeine you use and whether you drink alcohol (you should not drink alcohol with this medicine)",
+      "If you are pregnant, plan to be, or become pregnant. Babies exposed late in pregnancy may be born with shaking, stiff or floppy muscles, sleepiness, trouble breathing, or trouble feeding, and some need a long hospital stay. There is a pregnancy registry at 1-866-961-2388.",
+      "If you are breastfeeding or plan to. Clozapine passes into breast milk and may harm your baby. Get medical care if the baby is too sleepy. The baby also needs to be checked for low white blood cells.",
+      "All prescription and over-the-counter medicines, vitamins, and herbal products",
+      "Especially fluvoxamine, ciprofloxacin, enoxacin, cimetidine, erythromycin, terbinafine, antidepressants, other antipsychotics, carbamazepine, phenytoin, rifampin, St. John's wort, birth control pills, heart rhythm medicines, blood pressure medicines, medicines that can lower your white blood cells, and allergy, bladder, or muscle relaxant medicines that can cause constipation",
+      "Do not start or stop any medicine without talking to your provider first"
+    ]
+  },
+  "desvenlafaxine": {
+    "labelName": "Pristiq (desvenlafaxine) extended-release tablets",
+    "labelDate": "2026-04-28",
+    "setId": "0f43610c-f290-46ea-d186-4f998ed99fce",
+    "boxedWarning": [
+      {
+        "title": "Suicidal thoughts and actions",
+        "text": "Antidepressants raised the risk of suicidal thoughts and behavior in children, teens, and young adults up to age 24 in short-term studies. People of all ages who start an antidepressant must be watched closely for worse depression and for new suicidal thoughts or behavior. This is most important in the first few months and when the dose changes. Family and caregivers should watch every day and tell the provider about changes right away. This medicine is not approved for children."
+      }
+    ],
+    "getHelpNow": [
+      "Thoughts about suicide or dying, or a suicide attempt",
+      "New or worse depression, anxiety, panic attacks, restlessness, trouble sleeping, or irritability",
+      "Acting aggressive, angry, or violent, or acting on dangerous impulses",
+      "A big increase in activity and talking (mania), or other unusual changes in mood or behavior",
+      "Signs of serotonin syndrome: agitation, confusion, seeing or hearing things that are not there, fast heartbeat, blood pressure changes, dizziness, sweating, flushing, high body temperature, shaking, stiff or twitching muscles, loss of coordination, seizures, coma, nausea, vomiting, or diarrhea",
+      "Signs of an allergic reaction, such as rash, hives, swelling, or trouble breathing",
+      "Unusual bleeding or bruising",
+      "Eye pain or changes in your vision",
+      "Trouble breathing, cough, or chest discomfort",
+      "A seizure",
+      "Signs of low sodium: headache, trouble concentrating, memory changes, confusion, weakness, unsteadiness or falls, fainting, hallucinations, seizures, or coma",
+      "Very high blood pressure",
+      "If you take too much: call Poison Help at 1-800-222-1222 or go to the nearest emergency room right away. An overdose may cause a fast or uneven heartbeat, extreme sleepiness, vomiting, seizures, coma, or death."
+    ],
+    "common": [
+      "Nausea",
+      "Trouble sleeping",
+      "Constipation",
+      "Less appetite",
+      "Sexual problems",
+      "Dizziness",
+      "Sweating",
+      "Feeling sleepy",
+      "Anxiety"
+    ],
+    "otherWarnings": [
+      "Serotonin syndrome: a life-threatening reaction that is more likely with certain other medicines but can also happen with this medicine alone.",
+      "High blood pressure: it can start or get worse, so your blood pressure should be checked before and during treatment.",
+      "Bleeding: the risk goes up, especially with aspirin, anti-inflammatory pain medicines, or blood thinners, and bleeding can be life-threatening.",
+      "Angle-closure glaucoma: a sudden eye pressure problem can happen in people with narrow angles in the eye.",
+      "Mania or hypomania: it can trigger an unusually high or agitated mood, especially if you or your family have bipolar disorder.",
+      "Discontinuation symptoms: stopping or lowering the dose, especially suddenly, can cause serious and long-lasting symptoms, so only lower it with your provider's help. These include suicidal thoughts, severe aggression, seizures, mood changes, confusion, dizziness, nausea, sweating, electric shock feelings, vision problems, and higher blood pressure.",
+      "Seizures can happen.",
+      "Low sodium in the blood: this can be serious or deadly, and older adults and people on water pills are at higher risk.",
+      "Lung disease: rare lung problems have been reported with a closely related medicine (venlafaxine).",
+      "Sexual problems: it can lower sex drive, delay or block orgasm or ejaculation, or cause erection problems.",
+      "Do not drive or use heavy machines until you know how this medicine affects you.",
+      "Older adults may be more likely to have a drop in blood pressure when they stand up.",
+      "Swallow the tablet whole. Do not divide, crush, chew, or dissolve it."
+    ],
+    "doNotTakeIf": [
+      "You are allergic to desvenlafaxine, venlafaxine, or any ingredient in this medicine",
+      "You take an MAOI (a type of medicine often used for depression), or have stopped one in the last 14 days",
+      "You are being treated with the antibiotic linezolid or with intravenous methylene blue",
+      "Also, do not start an MAOI until at least 7 days after you stop this medicine"
+    ],
+    "tellProvider": [
+      "Depression, suicidal thoughts, or suicidal behavior, now or in the past",
+      "Bipolar disorder, mania, or hypomania, in you or your family",
+      "High blood pressure, heart problems, stroke, or other blood vessel problems in the brain",
+      "Bleeding problems",
+      "High cholesterol or triglycerides",
+      "Kidney or liver problems",
+      "Seizures",
+      "Low sodium levels",
+      "Glaucoma or eye problems",
+      "If you are pregnant, plan to be, or become pregnant. Use in mid to late pregnancy may raise your risk of preeclampsia (dangerous high blood pressure in pregnancy). Use in the month before birth may raise the risk of heavy bleeding after birth. Babies exposed late in pregnancy may need a long hospital stay, help with breathing, and tube feeding. Stopping treatment can also bring depression back, so talk with your provider first. There is a pregnancy registry at 1-866-961-2388.",
+      "If you are breastfeeding or plan to. This medicine can pass into breast milk.",
+      "If you drink alcohol (you should not drink while taking this medicine)",
+      "All prescription and over-the-counter medicines, vitamins, and herbal products",
+      "Especially MAOIs, triptans for migraine, tricyclic antidepressants, other antidepressants, medicines for anxiety, psychosis, or thought disorders, lithium, buspirone, amphetamines, tryptophan, St. John's wort, tramadol, fentanyl, meperidine, methadone or other opioids, aspirin, NSAIDs, warfarin or other blood thinners, water pills, and anything else with venlafaxine or desvenlafaxine",
+      "Do not start or stop any medicine without talking to your provider first"
+    ]
+  },
+  "divalproex-sodium": {
+    "labelName": "Depakote ER (divalproex sodium) extended-release tablets",
+    "labelDate": "2026-03-31",
+    "setId": "0dc024ce-efc8-4690-7cb5-639c728fccac",
+    "boxedWarning": [
+      {
+        "title": "Liver damage",
+        "text": "This medicine can cause liver failure that can lead to death, usually in the first 6 months. Children under 2 years old and people with mitochondrial disorders (inherited problems with how cells make energy) are at much higher risk. Warning signs include weakness, tiredness, feeling unwell, face swelling, not feeling hungry, vomiting, and, in people with epilepsy, seizures coming back. You need liver blood tests before you start and often after that."
+      },
+      {
+        "title": "Harm to an unborn baby",
+        "text": "This medicine can cause serious birth defects, especially of the brain and spine such as spina bifida. These can start in the first month, before you know you are pregnant. It can also lower a child's IQ and may raise the risk of autism or attention deficit/hyperactivity disorder. It should not be used by people who are pregnant, plan to become pregnant, or could become pregnant (including girls from the start of puberty) unless other medicines have not worked or cannot be used. If you could become pregnant and take it, use effective birth control. It must not be used to prevent migraine during pregnancy or in people who could become pregnant and are not using effective birth control."
+      },
+      {
+        "title": "Pancreas inflammation (pancreatitis)",
+        "text": "This medicine can cause pancreatitis that can lead to death in children and adults. It can happen soon after starting or after years of use. Get medical care right away for belly pain, nausea, vomiting, or loss of appetite."
+      }
+    ],
+    "getHelpNow": [
+      "Severe stomach pain that may spread to your back",
+      "Nausea or vomiting that does not go away, or not feeling hungry",
+      "Yellow skin or eyes, dark urine, pain on the right side of your belly, diarrhea, face swelling, or feeling very weak, tired, or unwell",
+      "Seizures that come back or get worse",
+      "Thoughts about suicide or dying, or a suicide attempt",
+      "New or worse depression, anxiety, panic attacks, restlessness, trouble sleeping, irritability, aggression, dangerous impulses, mania, or other unusual changes in mood or behavior",
+      "Skin rash, hives, blistering or peeling skin, mouth sores, or swollen glands. Stop taking it and get medical help right away",
+      "Fever with swollen glands or face swelling, even without a rash. Get checked right away",
+      "Swelling of your face, eyes, lips, tongue, or throat, or trouble swallowing or breathing. Stop taking it and get medical help right away",
+      "Unusual bruising, red or purple spots, bleeding from the mouth or nose, vomit with blood or that looks like coffee grounds, black or bloody stools, coughing up blood, or painful swollen joints",
+      "Unexplained sleepiness, confusion, or changes in thinking with or without vomiting (possible high ammonia)",
+      "Low body temperature: shivering, tiredness, drowsiness, confusion, memory loss, or coma",
+      "If you take too much: call your provider or Poison Control right away. An overdose can cause extreme sleepiness, heart problems, deep coma, and death."
+    ],
+    "common": [
+      "Headache",
+      "Nausea",
+      "Vomiting",
+      "Stomach pain, or burning, fullness, or bloating after eating",
+      "Diarrhea",
+      "Sleepiness",
+      "Dizziness",
+      "Weakness",
+      "Shaking (tremor)",
+      "Trouble falling or staying asleep",
+      "Double vision",
+      "Hair loss",
+      "Infection",
+      "Low platelet count (platelets help blood clot)"
+    ],
+    "otherWarnings": [
+      "Urea cycle disorders: people with these inherited conditions can get dangerous and sometimes deadly high ammonia.",
+      "Suicidal thoughts or actions: seizure medicines, including this one, can raise the risk in a small number of people, as early as one week after starting.",
+      "Bleeding and blood cell problems: it can lower platelets and other blood cells and affect clotting, so you need blood tests, including before surgery and during pregnancy.",
+      "High ammonia in the blood: it can affect your thinking and alertness, even when liver tests are normal.",
+      "High ammonia with topiramate: taking the two together can cause high ammonia and brain effects.",
+      "Taking it with lamotrigine raises lamotrigine levels, and serious skin reactions have been reported with the two together.",
+      "Low body temperature can happen, with or without high ammonia.",
+      "DRESS (a multi-organ allergic reaction): it can start with fever, rash, swollen glands, or face swelling and can cause death.",
+      "Serious skin reactions, such as Stevens-Johnson syndrome, can be fatal.",
+      "Angioedema: sudden swelling of the face, mouth, or airway needs care right away.",
+      "Carbapenem antibiotics (such as meropenem) can sharply lower the medicine level and cause seizures to return.",
+      "Sleepiness in older adults: it can lead to eating and drinking too little, dehydration, and weight loss.",
+      "It can make you sleepy, slow your thinking and movement, and affect your vision, especially with alcohol or other medicines that cause sleepiness. Do not drive or use machines until you know how it affects you.",
+      "Drug levels may need blood tests, especially early on, because other medicines can change them.",
+      "It can affect urine ketone tests and thyroid tests.",
+      "Lab studies suggest it may make HIV or CMV viruses multiply, though the effect in people is not known.",
+      "Rarely, leftover medicine shows up in the stool, so tell your provider if you see it.",
+      "Stopping suddenly can cause serious problems, including seizures that will not stop, so talk to your provider before stopping. If you have epilepsy and become pregnant, call your provider right away but do not stop suddenly, because this can be life-threatening for you and your baby.",
+      "Liver damage may keep getting worse in some people even after the medicine is stopped.",
+      "Other harm to an unborn baby: it can also cause defects of the heart, head and face (such as cleft lip or palate), arms, legs, and the opening where urine comes out of the penis. It can cause hearing loss and may raise the risk of intellectual disability. Newborns have had low blood sugar, and some have died from liver failure or bleeding.",
+      "Swallow the tablets whole. Do not crush or chew them. Tell your provider if you cannot swallow them whole."
+    ],
+    "doNotTakeIf": [
+      "You have liver disease or serious liver problems",
+      "You have a mitochondrial disorder caused by POLG gene changes, such as Alpers-Huttenlocher syndrome",
+      "The patient is a child under 2 who may have this kind of disorder",
+      "You are allergic to divalproex sodium, valproic acid, sodium valproate, or any ingredient",
+      "You have a urea cycle disorder",
+      "You take it to prevent migraine and are pregnant, or could become pregnant and are not using effective birth control"
+    ],
+    "tellProvider": [
+      "Liver problems, now or in the past",
+      "A mitochondrial disorder or urea cycle disorder, in you or your family",
+      "Depression, suicidal thoughts or behavior, mood changes, or thoughts of self-harm",
+      "If you drink alcohol (do not drink alcohol while taking this medicine)",
+      "HIV or CMV infection",
+      "If you are pregnant, may become pregnant, or plan to. Tell your provider right away if you become pregnant, and ask about folic acid. There is a pregnancy registry at 1-888-233-2334.",
+      "If you are breastfeeding. This medicine passes into breast milk and may harm the baby. Watch the baby for yellow skin or eyes and unusual bruising or bleeding, which can be signs of liver damage or bleeding problems.",
+      "If you are a man who plans to father a child. It may cause fertility problems.",
+      "All prescription and over-the-counter medicines, vitamins, and herbal products",
+      "Especially aspirin, warfarin, carbapenem antibiotics, birth control with estrogen, methotrexate, topiramate, cannabidiol, lamotrigine, phenytoin, carbamazepine, felbamate, phenobarbital, primidone, rifampin, ritonavir, ethosuximide, rufinamide, clonazepam, diazepam, amitriptyline or nortriptyline, zidovudine, and propofol (an anesthesia medicine)",
+      "Any planned surgery",
+      "Do not start or stop any medicine, or change your dose, without talking to your provider"
+    ]
+  },
+  "duloxetine": {
+    "labelName": "Duloxetine delayed-release capsules",
+    "labelDate": "2026-12-09",
+    "setId": "ac903bda-76af-4aba-9c8a-ebf7066e05ee",
+    "boxedWarning": [
+      {
+        "title": "Suicidal thoughts and actions",
+        "text": "Antidepressants raised the risk of suicidal thoughts and behavior in children, teens, and young adults up to age 24 in short-term studies. People of all ages who start an antidepressant must be watched closely for worse depression and for new suicidal thoughts or behavior. This is most important in the first few months and when the dose goes up or down. Family and caregivers should watch every day and tell the provider about changes right away."
+      }
+    ],
+    "getHelpNow": [
+      "Thoughts about suicide or dying, or a suicide attempt. In an emergency, call 911",
+      "New or worse depression, anxiety, panic attacks, restlessness, trouble sleeping, or irritability",
+      "Acting aggressive, angry, or violent, or acting on dangerous impulses",
+      "Mania: much more energy, severe trouble sleeping, racing thoughts, reckless behavior, unusually grand ideas, extreme happiness or irritability, or talking more or faster than usual",
+      "Any other sudden or unusual change in mood or behavior",
+      "Signs of serotonin syndrome: agitation, severe confusion, hallucinations, coma, muscle twitching or stiffness, poor coordination, shaking, racing heart, high or low blood pressure, sweating, fever, flushing, dizziness, seizures, nausea, vomiting, or diarrhea",
+      "Signs of liver damage: itching, pain in the upper right belly, dark urine, or yellow skin or eyes",
+      "Skin blisters, peeling rash, sores in the mouth, hives, swelling, or any other allergic reaction. Call your provider right away or get emergency help",
+      "Unusual bleeding or bruising",
+      "Fainting, dizziness when you stand up, or a fall",
+      "Eye pain, changes in vision, or swelling or redness in or around the eye",
+      "A seizure",
+      "Signs of low sodium: headache, weakness, unsteadiness, confusion, trouble concentrating, memory problems, hallucinations, fainting, seizures, coma, or breathing that stops",
+      "Weak urine flow, or not being able to pee at all",
+      "If you take too much: call your provider or Poison Control at 1-800-222-1222 right away, or get emergency care. An overdose can be deadly. Signs include extreme sleepiness, coma, seizures, fainting, fast heartbeat, high or low blood pressure, and vomiting"
+    ],
+    "common": [
+      "Nausea",
+      "Dry mouth",
+      "Sleepiness",
+      "Tiredness",
+      "Constipation",
+      "Loss of appetite",
+      "Increased sweating",
+      "Dizziness",
+      "Headache",
+      "Trouble sleeping",
+      "Diarrhea",
+      "In children and teens: weight loss, less appetite, nausea, vomiting, tiredness, diarrhea, and dizziness (height and weight should be checked regularly)"
+    ],
+    "otherWarnings": [
+      "Liver damage: liver failure, sometimes fatal, has happened. People who drink a lot of alcohol or have long-term liver disease should not be given this medicine. Avoid heavy drinking while you take it. If you get yellow skin or eyes or other signs of serious liver trouble, this medicine should be stopped and not restarted unless another cause is found.",
+      "Low blood pressure when standing, fainting, and falls: these happen most in the first week or after a dose increase but can happen at any time. The risk can be higher if you take blood pressure medicine or a higher dose. The risk of falls goes up with age, and falls have caused broken bones and hospital stays.",
+      "Serotonin syndrome: a life-threatening reaction that is more likely with certain other medicines but can also happen with this medicine alone. If it happens, get medical care right away. Duloxetine and any other medicines that affect serotonin should be stopped right away.",
+      "Bleeding: the risk goes up, especially with aspirin, anti-inflammatory pain medicines, or blood thinners, and bleeding can be life-threatening.",
+      "Severe skin reactions, including Stevens-Johnson syndrome: these can be life-threatening and may need hospital care. At the first sign of blisters, a peeling rash, mouth sores, or an allergic reaction, call your provider right away or get emergency help. The medicine should be stopped unless another cause is found.",
+      "Stopping: do not stop or change your dose without talking to your provider. Stopping can cause symptoms that are sometimes severe, such as dizziness, nausea, headache, anxiety, irritability, trouble sleeping, electric shock feelings, confusion, or seizures. The dose should be lowered slowly whenever possible.",
+      "Mania or hypomania: it can trigger an unusually high or agitated mood, especially if you have had mania or bipolar disorder. It is not approved to treat bipolar depression.",
+      "Angle-closure glaucoma: a sudden eye pressure problem can happen in people with narrow angles in the eye. Ask if you need an eye exam to check your risk.",
+      "Seizures can happen, and it should be used with care if you have had seizures.",
+      "High blood pressure: your blood pressure can go up, so it should be checked before and during treatment.",
+      "Thioridazine must not be taken with duloxetine. Together they can cause serious heart rhythm problems or sudden death.",
+      "Do not take duloxetine with any other medicine that contains duloxetine.",
+      "Other medicines: some, such as fluvoxamine, ciprofloxacin, enoxacin, cimetidine, paroxetine, fluoxetine, and quinidine, can raise the level of duloxetine in your body. Medicines that raise it a lot, such as fluvoxamine, should be avoided. Duloxetine can also raise the level of some medicines, such as tricyclic antidepressants, and may do so with some heart rhythm medicines. Use care with other medicines that act on the brain.",
+      "Low sodium in the blood: this can be serious or deadly, and older adults and people who take water pills or are dehydrated may be at higher risk.",
+      "Liver and kidney disease: it should be avoided if you have long-term liver disease, cirrhosis, or severe kidney disease.",
+      "Blood sugar can be harder to control in some people with diabetes.",
+      "Trouble urinating: it can slow or block urine flow, and some people have needed hospital care or a catheter.",
+      "Sexual problems: it can lower sex drive, delay or block orgasm or ejaculation, or cause erection problems. Tell your provider about any changes, because there may be treatments that help.",
+      "Children and teens: it is not approved to treat depression in people under 18.",
+      "Driving and machines: it can make you sleepy or dizzy, or affect your judgment, thinking, and reaction time. Do not drive or use machines until you know how it affects you.",
+      "Swallow capsules whole. Do not chew, crush, or open them. If you miss a dose, do not take two doses at the same time."
+    ],
+    "doNotTakeIf": [
+      "You take an MAOI (a type of medicine used for depression and other mental health conditions), or have stopped one in the last 14 days. Ask your provider or pharmacist if you are not sure",
+      "You are being treated with the antibiotic linezolid or with intravenous methylene blue",
+      "Also, do not start an MAOI until at least 5 days after you stop duloxetine"
+    ],
+    "tellProvider": [
+      "Depression, suicidal thoughts, or suicidal behavior, now or in the past, in you or your family",
+      "Bipolar disorder or mania, in you or your family",
+      "Heart problems, a recent heart attack, or high blood pressure",
+      "Diabetes",
+      "Liver or kidney problems",
+      "How much alcohol you drink",
+      "Any history of drug misuse",
+      "Glaucoma",
+      "Seizures, now or in the past",
+      "Low sodium levels",
+      "Slow stomach emptying",
+      "Bleeding problems, now or in the past",
+      "If you are pregnant or plan to be. This medicine may harm your unborn baby. Use in the month before delivery may raise your risk of heavy bleeding after birth. Newborns exposed late in pregnancy have had problems right after birth, such as trouble breathing and seizures. Some needed long hospital stays, breathing help, and tube feeding. Stopping an antidepressant can also bring depression back, so talk to your provider first. There is a pregnancy registry at 1-866-961-2388.",
+      "If you become pregnant or think you are pregnant during treatment. Tell your provider right away.",
+      "If you are breastfeeding or plan to. This medicine passes into breast milk and may harm your baby. Get medical care if your baby is very sleepy, feeds poorly, or does not gain enough weight.",
+      "All prescription and over-the-counter medicines, vitamins, and herbal products",
+      "Especially MAOIs, triptans for migraine, tricyclic and other antidepressants, lithium, buspirone, medicines for anxiety or psychosis, tramadol, fentanyl, meperidine, methadone or other opioids, amphetamines, tryptophan, St. John's wort, cimetidine, ciprofloxacin, enoxacin, heart rhythm medicines (such as propafenone, flecainide, or quinidine), theophylline, thioridazine, warfarin or other blood thinners, aspirin, NSAIDs like ibuprofen or naproxen, blood pressure medicines, and water pills"
+    ]
+  },
+  "fluoxetine": {
+    "labelName": "Prozac (fluoxetine) capsules",
+    "labelDate": "2026-01-08",
+    "setId": "c88f33ed-6dfb-4c5e-bc01-d8e36dd97299",
+    "boxedWarning": [
+      {
+        "title": "Suicidal thoughts and actions",
+        "text": "Antidepressants raised the risk of suicidal thoughts and behavior in children, teens, and young adults up to age 24 in short-term studies. People of all ages who start an antidepressant must be watched closely for worse depression and for new suicidal thoughts or behavior. This is most important in the first few months and when the dose changes. Family and caregivers should watch closely every day and tell the provider about changes right away. Prozac is not approved for children under 7. If you take it with olanzapine, also read the boxed warning for that combination (Symbyax)."
+      }
+    ],
+    "getHelpNow": [
+      "Thoughts about suicide or dying, or a suicide attempt. In an emergency, call 911",
+      "New or worse depression, anxiety, panic attacks, agitation, restlessness, anger, irritability, or trouble sleeping",
+      "Acting aggressive or violent, or acting on dangerous impulses",
+      "Mania: much more energy, severe trouble sleeping, racing thoughts, reckless behavior, unusually grand ideas, extreme happiness or irritability, or talking more or faster than usual",
+      "Signs of serotonin syndrome: agitation, hallucinations, coma, muscle twitching or poor coordination, racing heart, high or low blood pressure, sweating, fever, flushing, stiff muscles, shaking, dizziness, seizures, nausea, vomiting, or diarrhea",
+      "Signs of an allergic reaction: trouble breathing, swelling of the face, tongue, eyes, or mouth, rash, hives, or blisters, with or without fever or joint pain",
+      "A fast, slow, or irregular heartbeat, shortness of breath, dizziness, or fainting",
+      "Unusual bleeding or bruising",
+      "Eye pain, changes in vision, or swelling or redness in or around the eye",
+      "A seizure",
+      "Signs of low sodium: headache, weakness, unsteadiness, confusion, trouble concentrating, memory problems, hallucinations, fainting, seizures, or coma",
+      "If you take too much: call your provider or Poison Control right away, or get emergency care. An overdose can cause seizures, coma, and dangerous heart problems, and seizures and heart problems may not show up right away."
+    ],
+    "common": [
+      "Trouble sleeping or other sleep changes",
+      "Unusual dreams",
+      "Feeling anxious or nervous",
+      "Sexual problems",
+      "Loss of appetite",
+      "Nausea or vomiting",
+      "Diarrhea",
+      "Indigestion",
+      "Dry mouth",
+      "Weakness or tiredness",
+      "Shaking (tremor)",
+      "Sweating or hot flashes",
+      "Yawning",
+      "Flu symptoms, sinus infection, or sore throat",
+      "Rash (tell your provider right away)",
+      "In children and teens also: thirst, more urination, nosebleeds, heavy periods, extra movement or agitation, and possibly slower growth"
+    ],
+    "otherWarnings": [
+      "Serotonin syndrome: a life-threatening reaction that is more likely with certain other medicines but can also happen with this medicine alone.",
+      "Rash and allergic reactions: these can be serious, affect the lungs, kidneys, or liver, and have led to death.",
+      "Mania or hypomania: it can trigger an unusually high or agitated mood, especially if you or your family have bipolar disorder.",
+      "Seizures: use with care if you have had seizures.",
+      "Appetite and weight: it can cause significant weight loss, especially in people who are already underweight.",
+      "Bleeding: the risk goes up, especially with aspirin, anti-inflammatory pain medicines, or blood thinners, and bleeding can be life-threatening.",
+      "Angle-closure glaucoma: a sudden eye pressure problem can happen in people with narrow angles in the eye.",
+      "Low sodium in the blood: this can be serious or deadly, and older adults and people on water pills are at higher risk.",
+      "Anxiety and trouble sleeping are common.",
+      "Heart rhythm problems (QT prolongation): these can be life-threatening.",
+      "Other illnesses: it needs extra care with heart disease, liver problems, or diabetes, where it can cause low blood sugar and, after stopping, high blood sugar.",
+      "It can affect judgment, thinking, and movement, so do not drive or use machines until you know how it affects you.",
+      "It stays in your body for weeks, so dose changes take time to work fully and drug interactions can happen even after you stop.",
+      "Discontinuation symptoms: stopping too quickly can cause symptoms that are sometimes serious, such as anxiety, irritability, high or low mood, restlessness, sleep changes, headache, sweating, nausea, dizziness, electric shock feelings, shaking, and confusion. Do not stop without talking to your provider.",
+      "Taking it with olanzapine adds the warnings for that combination.",
+      "Sexual problems: it can lower sex drive, delay or block orgasm or ejaculation, or cause erection problems.",
+      "Children and teens: it may slow growth and weight gain, so height and weight should be checked regularly. They should also be watched for mania. Long-term effects on growth and development are not well known."
+    ],
+    "doNotTakeIf": [
+      "You are allergic to fluoxetine or any ingredient in this medicine",
+      "You take an MAOI (a type of medicine often used for depression), or have stopped one in the last 14 days",
+      "You are being treated with the antibiotic linezolid or with intravenous methylene blue",
+      "You take pimozide, because the two together can cause serious heart problems",
+      "You take thioridazine, because the two together can cause serious heart rhythm problems or sudden death",
+      "Also, do not start an MAOI or thioridazine until at least 5 weeks after you stop fluoxetine"
+    ],
+    "tellProvider": [
+      "Depression, suicidal thoughts, or suicidal behavior, now or in the past",
+      "Bipolar disorder or mania, in you or your family",
+      "Heart problems, long QT syndrome, or sudden heart death in your family",
+      "Low potassium or magnesium",
+      "High blood pressure or a past stroke",
+      "Diabetes",
+      "Liver or kidney problems",
+      "Seizures",
+      "Low sodium levels",
+      "Bleeding problems",
+      "Glaucoma or eye problems",
+      "If you are getting electroconvulsive therapy (ECT)",
+      "If you are pregnant, plan to be, or become pregnant. Babies exposed late in pregnancy may need a long hospital stay, help with breathing, and tube feeding. They may also have a higher risk of a serious lung and blood flow problem called persistent pulmonary hypertension. Use in the month before birth may raise your risk of heavy bleeding after birth. Stopping treatment can also bring depression back, so talk with your provider first. There is a pregnancy registry at 1-844-405-6185.",
+      "If you are breastfeeding or plan to. Fluoxetine may pass into breast milk. Watch the baby for agitation, irritability, poor feeding, and poor weight gain, and get medical care if you see these.",
+      "If you drink alcohol (do not drink alcohol while taking this medicine)",
+      "All prescription and over-the-counter medicines, vitamins, and herbal products",
+      "Especially MAOIs, pimozide, thioridazine, triptans for migraine, tricyclic and other antidepressants, antipsychotics, lithium, buspirone, phenytoin, carbamazepine, alprazolam, diazepam, amphetamines, tramadol, fentanyl, meperidine, methadone or other opioids, tryptophan, St. John's wort, warfarin, aspirin, NSAIDs, heart rhythm medicines, some antibiotics, water pills, diabetes medicines, and other medicines with fluoxetine (such as Symbyax or Sarafem)",
+      "A history of drug abuse",
+      "Do not start or stop any medicine without talking to your provider first"
+    ]
+  },
+  "gabapentin": {
+    "labelName": "Neurontin (gabapentin) capsules, tablets, and oral solution",
+    "labelDate": "2026-11-15",
+    "setId": "97935fd9-1d4a-43b6-a5d9-de994591187b",
+    "boxedWarning": [],
+    "getHelpNow": [
+      "Signs of a severe allergic reaction: trouble breathing, or swelling of your face, lips, throat, or tongue. Stop taking it and get medical care right away",
+      "Fainting or very low blood pressure with an allergic reaction. Stop taking it and get emergency care",
+      "Skin rash, hives, fever, swollen glands that do not go away, yellow skin or eyes, unusual bruising or bleeding, severe tiredness or weakness, unexpected muscle pain, or frequent infections. These can be the first signs of a serious reaction, even without a rash",
+      "Shortness of breath, slower breathing than normal, extreme tiredness, confusion, dizziness, or headache that may mean a breathing problem. Make sure family or caregivers know these signs, because you may not be able to get help yourself",
+      "Thoughts about suicide or dying, or a suicide attempt",
+      "New or worse depression, anxiety, panic attacks, restlessness, trouble sleeping, irritability, aggression, dangerous impulses, mania, or other unusual changes in mood or behavior",
+      "Seizures that are new, worse, or will not stop",
+      "If you take too much: get medical help or call Poison Help at 1-800-222-1222 right away. Signs include heavy sleepiness, confusion, slurred speech, double vision, shaking, dizziness, and diarrhea. An overdose can slow your breathing and cause death."
+    ],
+    "common": [
+      "Dizziness",
+      "Feeling drowsy or tired",
+      "Problems with coordination",
+      "Trouble speaking",
+      "Shaking (tremor) or jerky movements",
+      "Double vision or unusual eye movements",
+      "Swelling, usually of the legs and feet",
+      "Nausea and vomiting",
+      "Viral infection",
+      "Fever (tell your provider, since fever can also be a sign of a serious reaction)"
+    ],
+    "otherWarnings": [
+      "DRESS (a multi-organ allergic reaction): it can affect the liver, kidneys, blood, or heart and has caused death.",
+      "Anaphylaxis and angioedema (severe allergic swelling): these can happen after the first dose or at any time.",
+      "Driving can be seriously impaired, and you may not be able to judge this yourself, so do not drive or use machines until you know how it affects you.",
+      "Sleepiness and dizziness can lead to accidents and falls, especially with other medicines that make you sleepy.",
+      "Suicidal thoughts or actions: seizure medicines, including this one, can raise the risk, both while taking it and after stopping.",
+      "Stopping or lowering the dose suddenly can cause serious problems, so talk to your provider first. In people with epilepsy, it can cause seizures that will not stop. It can also cause depression, suicidal thoughts, agitation, confusion, loss of touch with reality, anxiety, trouble sleeping, nausea, pain, sweating, shaking, headache, or dizziness.",
+      "Seizures that do not stop (status epilepticus) have happened in people with epilepsy taking this medicine, though it is not known if the medicine changes the risk.",
+      "Serious and even deadly slowed breathing can happen, especially with opioids or other sedating medicines, or with lung disease.",
+      "Children ages 3 to 12 may have emotional changes, aggression, trouble concentrating, school problems, restlessness, or hyperactivity.",
+      "Pancreas tumors were seen in rat studies, and it is not known what this means for people.",
+      "Misuse and dependence: some people have misused gabapentin, most often people with a history of misusing several drugs. Your body can also come to depend on it, even with short-term use, and withdrawal symptoms can follow. Do not take more than prescribed.",
+      "Older adults and people with kidney problems: the medicine can build up in the body when the kidneys do not work well, which can raise the risk of side effects. Swelling and unsteadiness are more common with age."
+    ],
+    "doNotTakeIf": [
+      "You are allergic to gabapentin or any ingredient in this medicine"
+    ],
+    "tellProvider": [
+      "Kidney problems or dialysis",
+      "Depression, mood problems, or suicidal thoughts or behavior",
+      "A history of drug abuse",
+      "Diabetes",
+      "Breathing problems or lung disease",
+      "Seizures",
+      "If you are pregnant, plan to be, or become pregnant (tell your provider right away). It is not known if it can harm an unborn baby. Babies exposed to both gabapentin and opioids before birth may have withdrawal symptoms, such as fast breathing, vomiting, shaking, irritability, and poor feeding. There is a pregnancy registry at 1-888-233-2334.",
+      "If you are breastfeeding or plan to. Gabapentin can pass into breast milk.",
+      "If you drink alcohol (do not drink alcohol with this medicine unless you have talked with your provider first)",
+      "All prescription and over-the-counter medicines, vitamins, and herbal products",
+      "Especially opioid pain medicines such as morphine, hydrocodone, oxycodone, or buprenorphine, anxiety medicines such as lorazepam, sleep medicines such as zolpidem, and any other medicine that makes you sleepy",
+      "Antacids with aluminum and magnesium (wait at least 2 hours after taking one before your gabapentin dose)",
+      "Do not start or stop any medicine without talking to your provider first"
+    ]
+  },
+  "guanfacine-er": {
+    "labelName": "Intuniv (guanfacine) extended-release tablets",
+    "labelDate": "2026-11-25",
+    "setId": "b972af81-3a37-40be-9fe1-3ddf59852528",
+    "boxedWarning": [],
+    "getHelpNow": [
+      "Fainting or feeling like you will pass out",
+      "A very slow heartbeat, or very low blood pressure with dizziness or weakness",
+      "A fast or pounding heartbeat or very high blood pressure, especially after missed doses or stopping suddenly",
+      "Confusion or seeing or hearing things that are not there",
+      "A seizure",
+      "Chest pain or trouble breathing",
+      "Signs of an allergic reaction, such as rash or itching",
+      "After missed doses or stopping suddenly: headache, confusion, nervousness, agitation, shaking, extreme sleepiness or tiredness, vomiting, vision problems, or seizures",
+      "If you or your child takes too much: call Poison Control at 1-800-222-1222 or go to the nearest emergency room right away. Signs include sleepiness, low energy, a slow heartbeat, and high blood pressure followed by low blood pressure. In children and teens, more serious problems such as coma or very low blood pressure can come on hours later."
+    ],
+    "common": [
+      "Sleepiness",
+      "Tiredness or low energy",
+      "Headache",
+      "Stomach pain",
+      "Low blood pressure",
+      "Dizziness",
+      "Slow heart rate",
+      "Nausea or vomiting",
+      "Dry mouth",
+      "Trouble sleeping",
+      "Irritability",
+      "Less appetite",
+      "Constipation"
+    ],
+    "otherWarnings": [
+      "Low blood pressure, slow heart rate, and fainting: these can happen, so heart rate and blood pressure should be checked before treatment, after dose increases, and regularly, and you should avoid getting dehydrated or overheated.",
+      "Sleepiness and sedation are common, mostly early on or when the dose goes up, so do not drive or use heavy equipment until you know how this medicine affects you. Alcohol and other medicines that make you sleepy or dizzy can make this worse.",
+      "Heart electrical problems: it can make certain heart rhythm conditions (heart block or sinus node problems) worse.",
+      "Rebound high blood pressure: stopping suddenly can cause a serious and lasting rise in blood pressure and heart rate, especially if you also take a stimulant, so the dose must be lowered slowly by your provider, and children who are vomiting and cannot keep doses down may be at special risk.",
+      "Missed doses: if you miss 2 or more doses in a row, call your provider before taking it again, because you may need to restart at a lower dose. Do not take extra to make up for a missed dose.",
+      "Swallow the tablet whole and do not take it with a high-fat meal. Crushing, chewing, or breaking it, or taking it with a high-fat meal, can put too much medicine in your blood.",
+      "An adult should supervise a child or teen taking this medicine and keep the bottle out of reach of children.",
+      "It is not known if this medicine is safe or works in children under 6 or in older adults."
+    ],
+    "doNotTakeIf": [
+      "You have had an allergic reaction to Intuniv, any of its inactive ingredients, or any other product that contains guanfacine"
+    ],
+    "tellProvider": [
+      "Low or high blood pressure, a slow heart rate, fainting, heart block, or other heart rhythm problems",
+      "Heart or blood vessel disease, or stroke or other blood vessel problems in the brain",
+      "Kidney or liver problems",
+      "If you are often dehydrated or overheated",
+      "If you are vomiting or cannot take your doses",
+      "If you drink alcohol (avoid alcohol with this medicine)",
+      "If you are pregnant, plan to be, or become pregnant. It is not known if it will harm an unborn baby. There is a pregnancy registry at 1-866-961-2388.",
+      "If you are breastfeeding or plan to. It is not known if it passes into breast milk, but it is likely. Watch the baby for sleepiness, low energy, and poor feeding, which can be signs of low blood pressure or a slow heartbeat.",
+      "All prescription and over-the-counter medicines, vitamins, and herbal products, including other products with guanfacine",
+      "Especially blood pressure or heart rate medicines, sedatives, benzodiazepines, barbiturates, antipsychotics, or other medicines that make you sleepy, stimulants for ADHD, ketoconazole, fluconazole, rifampin, and efavirenz"
+    ]
+  },
+  "lamotrigine": {
+    "labelName": "LAMICTAL (lamotrigine)",
+    "labelDate": "2025-10-10",
+    "setId": "d7e3572d-56fe-4727-2bb4-013ccca22678",
+    "boxedWarning": [
+      {
+        "title": "Serious skin rashes",
+        "text": "Lamotrigine can cause serious rashes that may put you in the hospital or cause death, including Stevens-Johnson syndrome and toxic epidermal necrolysis. Serious rash happens more often in children and teens aged 2 to 17 than in adults. Most life-threatening rashes start within the first 2 to 8 weeks, but some have started after months of treatment. The risk is higher if you also take valproate, start at a higher dose than recommended, raise the dose faster than recommended, or carry a gene type called HLA-B*1502. Rashes can also happen without any of these. There is no way to tell if a mild rash will turn serious. Call your provider right away at the first sign of any rash. Even stopping the medicine may not keep a rash from becoming life-threatening or causing lasting disability or scarring."
+      }
+    ],
+    "getHelpNow": [
+      "Any skin rash",
+      "Blistering or peeling skin",
+      "Hives",
+      "Painful sores in your mouth or around your eyes",
+      "Fever, swollen lymph glands, or frequent infections, with or without a rash",
+      "Swelling of your face, eyes, lips, or tongue",
+      "Severe muscle pain, weakness, or unusual tiredness",
+      "Unusual bruising or bleeding, or looking pale",
+      "Yellow skin or yellowing of the whites of your eyes",
+      "Pain or tenderness in the upper stomach area",
+      "Trouble walking or seeing",
+      "Seizures for the first time, or seizures that happen more often",
+      "Fast, slow, pounding, or skipping heartbeat, chest pain, shortness of breath, feeling lightheaded, or fainting (if you faint, lie down with your legs raised and contact your provider right away)",
+      "Thoughts about suicide or dying, or a suicide attempt",
+      "New or worse depression, anxiety, irritability, agitation, restlessness, panic attacks, or trouble sleeping",
+      "Acting aggressive, angry, or violent, acting on dangerous impulses, a big increase in activity and talking (mania), or other unusual changes in mood or behavior",
+      "Signs of meningitis: headache, fever, nausea, vomiting, stiff neck, rash, sensitivity to light, muscle pain, chills, confusion, or sleepiness",
+      "Taking too much: call your provider or Poison Control, or go to the nearest emergency room right away. An overdose can cause poor coordination, unusual eye movements, seizures, passing out, coma, heart problems, and death."
+    ],
+    "common": [
+      "Dizziness",
+      "Headache",
+      "Tremor (shaking)",
+      "Blurred or double vision",
+      "Lack of coordination",
+      "Sleepiness",
+      "Tiredness",
+      "Trouble sleeping",
+      "Nausea or vomiting",
+      "Diarrhea",
+      "Stomach pain",
+      "Back pain",
+      "Dry mouth",
+      "Stuffy nose or sore throat",
+      "Infections, including flu",
+      "Fever",
+      "Rash (call your provider right away for any rash)"
+    ],
+    "otherWarnings": [
+      "A life-threatening immune reaction called hemophagocytic lymphohistiocytosis (HLH) has happened in children and adults, with signs such as fever and rash, and needs to be checked right away.",
+      "A serious allergic reaction called DRESS can damage the liver, blood, or other organs and can be fatal, and it may start with fever or swollen glands even without a rash.",
+      "If you have heart disease or a heart rhythm problem, lamotrigine could cause serious irregular heartbeats that can lead to sudden death.",
+      "Lamotrigine can lower blood cell counts, which can cause infections, anemia, or bleeding.",
+      "Seizure medicines, including lamotrigine, can cause suicidal thoughts or actions in a very small number of people.",
+      "Lamotrigine raises the risk of aseptic meningitis, a serious swelling of the lining around the brain and spinal cord.",
+      "Lamotrigine can be mixed up with other medicines that have similar names, and taking the wrong one can cause serious health problems. Check your tablets every time you fill your prescription, and call your pharmacist right away if they look different.",
+      "Birth control pills and other medicines with estrogen can change your lamotrigine level, including during the pill-free week. Starting them may make lamotrigine work less well. Stopping them may cause side effects such as dizziness, poor coordination, or double vision. Talk with your provider before starting or stopping them.",
+      "Do not stop lamotrigine without talking to your provider, because stopping suddenly can cause serious problems, including seizures that do not stop. If you have epilepsy and become pregnant, stopping suddenly can be life-threatening.",
+      "If you stop taking lamotrigine for any reason, tell your provider, and do not start it again without talking to them first.",
+      "Some people have had seizures that get worse or do not stop while taking it.",
+      "Valproate raises lamotrigine levels, so your provider must use a different dose if you take both.",
+      "Lamotrigine can build up in the eye over time, and the long-term effect on vision is not known.",
+      "Lamotrigine can cause a false positive result on some urine drug tests.",
+      "Do not drive or use machines until you know how lamotrigine affects you.",
+      "It is not known if lamotrigine is safe or works in people under 18 with bipolar disorder or other mood episodes. In a study of children and teens with bipolar disorder, suicidal thoughts were reported in some who took it and in none who took a placebo (a pill with no medicine)."
+    ],
+    "doNotTakeIf": [
+      "You have had an allergic reaction (such as rash, swelling, hives, severe itching, or mouth sores) to lamotrigine or any of its ingredients"
+    ],
+    "tellProvider": [
+      "If you have had a rash or allergic reaction to another seizure medicine",
+      "If you are of Asian background and have been told you carry the HLA-B*1502 gene type",
+      "Depression, mood problems, or suicidal thoughts or behavior, now or in the past",
+      "Heart problems or an irregular heartbeat, or heart problems (including genetic ones) in your family",
+      "If you had aseptic meningitis after taking lamotrigine before",
+      "If you are pregnant, plan to be, or become pregnant; it is not known if lamotrigine can harm an unborn baby, and your dose may need to change during pregnancy and after birth. There is a pregnancy registry at 1-888-233-2334.",
+      "If you are breastfeeding: lamotrigine passes into breast milk, so watch your baby for trouble breathing, pauses in breathing, sleepiness, poor sucking, rash, or poor weight gain, and call the baby's provider right away if you see these",
+      "Birth control pills, hormone replacement therapy, or other medicines with estrogen, and any change in your periods such as bleeding between periods",
+      "Valproate (valproic acid or divalproex sodium)",
+      "Carbamazepine, phenytoin, phenobarbital, or primidone",
+      "Rifampin",
+      "HIV medicines such as lopinavir/ritonavir or atazanavir/ritonavir",
+      "Dofetilide",
+      "Other medicines that block sodium channels (ask your pharmacist)",
+      "All other prescription and over-the-counter medicines, vitamins, and herbal supplements",
+      "Before any urine drug test, tell the tester you take lamotrigine",
+      "Liver or kidney problems"
+    ]
+  },
+  "lisdexamfetamine": {
+    "labelName": "VYVANSE (lisdexamfetamine dimesylate)",
+    "labelDate": "2026-04-30",
+    "setId": "704e4378-ca83-445c-8b45-3cfa51c1ecad",
+    "boxedWarning": [
+      {
+        "title": "Abuse, misuse, and addiction",
+        "text": "Vyvanse has a high potential for abuse and misuse, which can lead to substance use disorder, including addiction. Misuse and abuse of Vyvanse or other stimulants can cause overdose and death. The risk is higher with higher doses or when used in ways that are not approved, such as snorting or injecting. Your provider should check your risk before you start and keep checking during treatment. Store it safely, never share it, and dispose of unused medicine properly."
+      }
+    ],
+    "getHelpNow": [
+      "Chest pain, shortness of breath, or fainting",
+      "New or worse mental symptoms, especially hearing voices, seeing or believing things that are not real, or new manic symptoms",
+      "Signs of serotonin syndrome: agitation, confusion, seeing or hearing things that are not real, coma, fast heartbeat, blood pressure changes, dizziness, sweating, flushing, high body temperature, shaking, stiff or twitching muscles, seizures, loss of coordination, nausea, vomiting, or diarrhea. Stop taking it and call your provider or go to the nearest emergency room right away",
+      "Signs of a severe allergic reaction (anaphylaxis), such as swelling of the face or throat or hives, or of a serious skin reaction called Stevens-Johnson syndrome",
+      "Unexplained wounds on your fingers or toes",
+      "Thoughts of suicide or of hurting others, or hostile or aggressive behavior. These have happened when stimulants were misused or abused",
+      "Taking too much: call your provider or the Poison Help line at 1-800-222-1222, or go to the nearest emergency room right away. An overdose can cause heart attack, stroke, seizures, dangerously high body temperature, coma, or death"
+    ],
+    "common": [
+      "Loss of appetite",
+      "Weight loss",
+      "Trouble sleeping",
+      "Dry mouth",
+      "Stomach pain",
+      "Nausea or vomiting",
+      "Diarrhea",
+      "Anxiety",
+      "Irritability",
+      "Dizziness",
+      "Constipation (adults with binge eating disorder)",
+      "Faster heart rate (adults with binge eating disorder)",
+      "Feeling jittery (adults with binge eating disorder)"
+    ],
+    "otherWarnings": [
+      "Sudden death has happened in people with heart defects or other serious heart disease who took stimulants at usual ADHD doses.",
+      "Stimulants raise blood pressure and heart rate, so your provider should check both regularly.",
+      "Vyvanse can make existing behavior or thought problems worse, and can trigger a manic or mixed episode in people with bipolar disorder.",
+      "Even at usual doses, it can cause new psychotic or manic symptoms in people who never had them.",
+      "It can slow growth in height and weight in children, who should have both checked often. Treatment may be stopped if a child is not growing or gaining weight as expected.",
+      "It can cause circulation problems in fingers and toes (including Raynaud's phenomenon), which may feel numb, cool, or painful, be sensitive to temperature, or change color, and can rarely lead to sores or skin damage. Tell your provider if you notice these.",
+      "A potentially life-threatening problem called serotonin syndrome can happen, especially when taken with certain other medicines.",
+      "It can cause or worsen tics (repeated movements or sounds) or Tourette's syndrome. Tell your provider if this happens.",
+      "It may lead to physical dependence after long use, even when taken as directed. Stopping suddenly or cutting the dose a lot after long use can cause withdrawal, such as low mood or depression, tiredness, sleep changes, bad dreams, or agitation.",
+      "It is not for weight loss.",
+      "It is not recommended for children under 6 with ADHD. It is not known if it is safe and effective for children with binge eating disorder.",
+      "Use in pregnancy may raise the chance of early birth. Babies born to mothers dependent on amphetamines are more likely to be born early or small. Newborns should be watched for withdrawal, such as feeding problems, irritability, agitation, or extreme sleepiness."
+    ],
+    "doNotTakeIf": [
+      "You are allergic to amphetamine medicines or any ingredient in Vyvanse",
+      "You take a monoamine oxidase inhibitor (MAOI), including the antibiotic linezolid or intravenous methylene blue, or have taken one in the last 14 days"
+    ],
+    "tellProvider": [
+      "Heart problems, heart disease, heart defects, or high blood pressure, or a family history of sudden death or heart problems",
+      "Psychosis, mania, bipolar illness, or depression, or a family history of suicide, bipolar illness, or depression",
+      "Circulation problems in your fingers or toes",
+      "Kidney problems",
+      "Tics or Tourette's syndrome, or a family history of them",
+      "If you have ever abused or been dependent on alcohol, prescription medicines, or street drugs",
+      "If you are pregnant or plan to become pregnant, or if you become pregnant or think you may be during treatment: Vyvanse may harm an unborn baby, and there is a pregnancy registry",
+      "If you are breastfeeding or plan to: Vyvanse passes into breast milk and could cause serious reactions in the baby, so you should not breastfeed while taking it",
+      "Antidepressants, including SSRIs, SNRIs, and tricyclics",
+      "Migraine medicines called triptans",
+      "Lithium, tramadol, fentanyl, buspirone, tryptophan, or St. John's Wort",
+      "Medicines that block the liver enzyme CYP2D6 (ask your pharmacist)",
+      "Medicines or products that make urine more acidic or more alkaline",
+      "Any imaging tests you are scheduled for, since Vyvanse can affect some results",
+      "All other prescription and over-the-counter medicines, vitamins, and herbal supplements"
+    ]
+  },
+  "lithium-carbonate": {
+    "labelName": "LITHOBID (lithium carbonate) extended-release tablets",
+    "labelDate": "2026-08-24",
+    "setId": "f7f5b69a-c2a1-4586-a189-1475d41387c0",
+    "boxedWarning": [
+      {
+        "title": "Lithium toxicity",
+        "text": "Lithium poisoning is closely tied to the amount of lithium in your blood, and it can happen at doses close to the normal treatment dose. Blood tests to check your lithium level quickly and accurately should be available before you start."
+      }
+    ],
+    "getHelpNow": [
+      "Diarrhea, vomiting, nausea, bloating, sleepiness, muscle weakness, or poor coordination (these can be early signs of lithium toxicity): stop taking lithium and call your provider right away",
+      "Other signs of lithium toxicity: shaking, lightheadedness, giddiness, loss of interest, muscle twitching, unsteady walking, blurred vision, ringing in the ears, slurred speech, or passing large amounts of very watery urine",
+      "Confusion, seizure, jerking muscles, or coma. Toxicity symptoms can be delayed, and some damage to the nervous system may be permanent",
+      "Signs of serotonin syndrome: agitation, seeing or hearing things that are not real, delirium, fast heartbeat, changes in blood pressure, dizziness, sweating, flushing, high body temperature, shaking, stiffness, jerking muscles, loss of coordination, seizures, nausea, vomiting, or diarrhea",
+      "Fever with weakness, tiredness, shaking, confusion, or unusual movements, especially if you also take an antipsychotic such as haloperidol",
+      "Fainting, lightheadedness, an abnormal heartbeat (racing, pounding, or very slow), or shortness of breath: get emergency help right away. These can be signs of a life-threatening heart problem such as Brugada syndrome",
+      "Changes in your vision",
+      "Trouble breathing",
+      "Signs of a serious allergic or drug reaction, such as deep swelling (angioedema) or a severe rash with body-wide symptoms (DRESS)",
+      "Taking too much lithium: get medical help right away. There is no specific antidote"
+    ],
+    "common": [
+      "Fine hand tremor (shaking)",
+      "Urinating more often",
+      "Mild thirst",
+      "Mild nausea and general discomfort in the first few days"
+    ],
+    "otherWarnings": [
+      "Lithium toxicity can happen even at blood levels that are usually considered safe in some sensitive people. You and your family should both know the early signs and watch for them.",
+      "The risk of toxicity goes up with fever or illness, dehydration, kidney problems, serious heart disease, changes in salt or potassium levels, taking a large amount at once, and some other medicines.",
+      "Lithium can reveal a heart rhythm condition called Brugada syndrome, which carries a risk of sudden death.",
+      "Lithium has been linked to raised pressure around the brain (pseudotumor cerebri), which can lead to blindness if not found.",
+      "Lithium can affect the kidneys, causing heavy thirst and urination or a kidney problem called nephrotic syndrome, so your kidney function should be checked before and during treatment.",
+      "Lithium can affect the thyroid, most often making it underactive, and can raise calcium levels through overactive parathyroid glands.",
+      "Taking lithium with antipsychotic medicines has rarely been followed by a serious brain reaction with lasting damage.",
+      "Lithium can cause serotonin syndrome, which can be life-threatening, especially with other medicines that raise serotonin.",
+      "Lithium can make muscle relaxants used during surgery last longer.",
+      "Lithium may harm an unborn baby, including a higher chance of heart defects.",
+      "Keep eating a normal diet, including salt, and drink enough fluids, and tell your provider about heavy sweating, diarrhea, or fever, because your dose may need to change.",
+      "Lithium can affect thinking and physical abilities, so be careful with driving or using machines.",
+      "Older adults are more likely to have weaker kidneys, which can raise the risk of toxicity. They may need a lower starting dose and kidney checks."
+    ],
+    "doNotTakeIf": [],
+    "tellProvider": [
+      "Kidney problems",
+      "Heart disease",
+      "Brugada syndrome or risk factors for it, such as unexplained fainting, or a family history of Brugada syndrome or sudden unexplained death before age 45",
+      "Thyroid problems",
+      "Brain or nervous system conditions",
+      "Any planned surgery, because lithium can make some muscle relaxants last longer",
+      "Fever, infection, heavy sweating, diarrhea, vomiting, or dehydration",
+      "A low-salt diet or other changes in salt or fluid intake",
+      "If you are pregnant, could become pregnant, or plan to",
+      "If you are breastfeeding or plan to: lithium can cause serious reactions in a nursing baby, and nursing should not be done during lithium treatment except in rare and unusual cases",
+      "The patient's age: lithium is not recommended for children under 12",
+      "Water pills (diuretics) and blood pressure medicines called ACE inhibitors or ARBs",
+      "Anti-inflammatory pain medicines (NSAIDs), such as indomethacin, piroxicam, or celecoxib",
+      "Antidepressants (including SSRIs, SNRIs, MAOIs, and tricyclics), triptans, tramadol, fentanyl, buspirone, tryptophan, or St. John's Wort",
+      "Antipsychotic medicines such as haloperidol",
+      "Calcium channel blockers, methyldopa, phenytoin, carbamazepine, or metronidazole",
+      "Acetazolamide, urea, xanthine medicines, sodium bicarbonate or other alkalinizing agents, iodide products such as potassium iodide, or diabetes medicines called SGLT2 inhibitors",
+      "All other medicines and supplements you take"
+    ]
+  },
+  "lorazepam": {
+    "labelName": "Ativan (lorazepam) tablets",
+    "labelDate": "2025-07-09",
+    "setId": "89057c93-8155-4040-acec-64e877bd2b4c",
+    "boxedWarning": [
+      {
+        "title": "Risks when taken with opioids",
+        "text": "Taking lorazepam with opioid medicines can cause severe sleepiness, slowed breathing, coma, and death. These are only prescribed together when other treatments are not enough."
+      },
+      {
+        "title": "Abuse, misuse, and addiction",
+        "text": "Benzodiazepines such as lorazepam carry a risk of abuse, misuse, and addiction, which can lead to overdose or death. This often involves other medicines, alcohol, or illegal drugs, which raises the chance of serious harm. Your provider should check your risk before and during treatment."
+      },
+      {
+        "title": "Dependence and withdrawal",
+        "text": "Continued use of lorazepam may cause physical dependence. The risk is higher the longer you take it and the higher the daily dose. Stopping suddenly or lowering the dose too fast can cause withdrawal reactions that can be life-threatening. Your provider should plan a slow taper."
+      }
+    ],
+    "getHelpNow": [
+      "Shallow or slowed breathing, or breathing that stops: get emergency help right away",
+      "Extreme sleepiness: get emergency help right away",
+      "Coma, delirium, paranoia, suicidal thoughts or actions, seizures, or trouble breathing: call your provider or go to the nearest emergency room right away",
+      "After stopping or cutting back: unusual movements, responses, or expressions, seizures, sudden severe mental or nervous system changes, depression, seeing or hearing things others do not, a big increase in activity or talking, losing touch with reality, or suicidal thoughts or actions: call your provider or go to the nearest emergency room right away",
+      "Taking too much: call your provider or the Poison Help line at 1-800-222-1222, or go to the nearest emergency room right away. Signs can include sleepiness, confusion, slurred speech, poor coordination, slowed breathing, or coma. An overdose together with alcohol, opioids, or other medicines that slow the brain can be fatal"
+    ],
+    "common": [
+      "Sleepiness (sedation)",
+      "Dizziness",
+      "Weakness",
+      "Unsteadiness"
+    ],
+    "otherWarnings": [
+      "Taking it with alcohol or other medicines that slow the brain can cause breathing problems that can be fatal. Do not drink alcohol or take other drugs that make you sleepy or dizzy without first talking to your provider.",
+      "You can become addicted even if you take it exactly as prescribed. Do not take more, or take it for longer, than prescribed. Get medical help if you notice signs of misuse or addiction.",
+      "Do not suddenly stop taking it, because this can cause serious and life-threatening reactions.",
+      "Some people have withdrawal symptoms that last weeks to more than 12 months, such as anxiety, depression, trouble sleeping or thinking, weakness, shaking, muscle twitching, tingling, or ringing in the ears.",
+      "Depression you already have may appear or get worse. People with depression should be watched for suicide risk and should not take it without proper depression treatment.",
+      "It is not recommended for people whose main problem is a depressive disorder or psychosis.",
+      "It can make you sleepy or dizzy and slow your thinking and movement, so do not drive or use dangerous machines until you know how it affects you.",
+      "Older or weakened adults may be more sensitive to its sleepiness effects, and unsteadiness is more common with age.",
+      "Sometimes, more often in children and older adults, it can have the opposite effect, such as agitation or aggression; tell your provider right away.",
+      "Use late in pregnancy can cause problems in the newborn, such as sleepiness, breathing problems, low muscle tone, feeding problems, or withdrawal symptoms like shaking, restlessness, and crying that is hard to soothe.",
+      "It may worsen brain problems caused by severe liver disease.",
+      "With long-term use, your provider may check blood counts, liver tests, and for stomach or food pipe symptoms.",
+      "It is not known if it is safe and effective in children under 12, or for use longer than 4 months.",
+      "Never share it. Keep it in a safe place away from children, and dispose of unused medicine properly."
+    ],
+    "doNotTakeIf": [
+      "You are allergic to lorazepam, other benzodiazepines, or any ingredient in the tablets",
+      "You have acute narrow-angle glaucoma"
+    ],
+    "tellProvider": [
+      "Depression, mood problems, or suicidal thoughts or behavior, now or in the past",
+      "A history of drug or alcohol abuse or addiction",
+      "Lung disease or breathing problems, such as COPD or sleep apnea",
+      "Liver or kidney problems",
+      "Seizures, now or in the past",
+      "If you are pregnant or plan to become pregnant, and right away if you become pregnant; there is a pregnancy registry",
+      "If you are breastfeeding or plan to: lorazepam passes into breast milk, so watch your baby for sleepiness, poor feeding, and poor weight gain, and get medical help if you notice these",
+      "Opioid pain medicines",
+      "Alcohol",
+      "Other medicines that can cause sleepiness, such as sleep or anxiety medicines, antidepressants, antipsychotics, seizure medicines, sedating antihistamines, barbiturates, or anesthetics",
+      "Clozapine, valproate, probenecid, theophylline, or aminophylline",
+      "All other prescription and over-the-counter medicines, vitamins, and herbal supplements"
+    ]
+  },
+  "lurasidone": {
+    "labelName": "LATUDA (lurasidone hydrochloride)",
+    "labelDate": "2025-01-31",
+    "setId": "afad3051-9df2-4c54-9684-e8262a133af8",
+    "boxedWarning": [
+      {
+        "title": "Higher risk of death in elderly people with dementia-related psychosis",
+        "text": "Elderly people with psychosis related to dementia who take antipsychotic medicines have a higher risk of death. Latuda is not approved to treat this condition."
+      },
+      {
+        "title": "Suicidal thoughts and behaviors",
+        "text": "Antidepressants raised the risk of suicidal thoughts and behaviors in children and young adults in short-term studies. Watch closely for worsening mood and for new suicidal thoughts or behaviors. Watch especially closely in the first few months and when the dose changes."
+      }
+    ],
+    "getHelpNow": [
+      "Thoughts about suicide or dying, or a suicide attempt",
+      "New or worse depression, anxiety, irritability, panic attacks, agitation, restlessness, or trouble sleeping",
+      "Acting aggressive, angry, or violent, acting on dangerous impulses, a big increase in activity and talking (mania), or other unusual changes in mood or behavior",
+      "Signs of neuroleptic malignant syndrome, which can cause death: high fever, stiff muscles, confusion, heavy sweating, or changes in breathing, heart rate, or blood pressure. Call your provider or go to the nearest emergency room right away",
+      "Signs of very high blood sugar: being very thirsty or hungry, urinating more, feeling sick to your stomach, weak, tired, or confused, or fruity-smelling breath. Very high blood sugar can lead to coma or death",
+      "Signs of a stroke, a risk in elderly people with dementia-related psychosis",
+      "Seizures",
+      "Fainting",
+      "Signs of a serious allergic reaction: swelling of the face, lips, tongue, or throat (angioedema), trouble breathing, hives, or rash",
+      "Fever or other signs of infection",
+      "Taking too much: call your provider or poison control at 1-800-222-1222, or go to the nearest emergency room right away"
+    ],
+    "common": [
+      "Sleepiness",
+      "Restlessness and a need to keep moving (akathisia)",
+      "Slow movements, difficulty moving, muscle stiffness, or tremor",
+      "Nausea",
+      "Vomiting (teens with schizophrenia)",
+      "Runny nose (teens with schizophrenia)",
+      "Weight gain (children and teens with bipolar depression)",
+      "Trouble sleeping (children and teens with bipolar depression)"
+    ],
+    "otherWarnings": [
+      "Elderly people with dementia-related psychosis have a higher risk of stroke or mini-stroke, which can be fatal.",
+      "A reaction called neuroleptic malignant syndrome can happen, can cause death, and needs emergency care.",
+      "It can cause tardive dyskinesia, uncontrolled movements of the face, tongue, or body that may not go away, even after stopping. It can also start after you stop taking it. Tell your provider if you notice these.",
+      "It can raise blood sugar and cause diabetes, sometimes severe enough to cause coma or death.",
+      "It can raise cholesterol and triglycerides.",
+      "It can cause weight gain, so your weight should be checked regularly.",
+      "It can raise the hormone prolactin, which may stop periods, cause breast milk or breast enlargement, cause erection problems, and over time weaken bones. Tell your provider if you notice these changes.",
+      "It can lower white blood cell counts, which raises the risk of infection, so you may need blood tests in the first few months. Severe, sometimes fatal, drops have happened with other medicines of this type.",
+      "It can lower blood pressure when you stand up, making you lightheaded or faint, especially when starting or raising the dose.",
+      "Sleepiness, dizziness, and low blood pressure can lead to falls, broken bones, or other injuries.",
+      "It can cause seizures.",
+      "It can affect judgment, thinking, and movement, so do not drive or use dangerous machines until you know how it affects you.",
+      "It can make it harder for your body to cool down, so avoid overheating and dehydration. Drink plenty of water, stay cool in hot weather, and do not exercise too much.",
+      "It can trigger a manic or hypomanic episode, especially in people with bipolar disorder.",
+      "It can cause trouble swallowing, which can lead to pneumonia from food or liquid getting into the lungs.",
+      "People with Parkinson's disease or dementia with Lewy bodies may be especially sensitive to it.",
+      "Taking it during the last 3 months of pregnancy can cause problems in the newborn, such as abnormal muscle movements, stiff or floppy muscles, shaking, sleepiness, agitation, or trouble breathing or feeding. Some babies needed a long hospital stay.",
+      "A painful erection that lasted too long (priapism) was reported in one child in a long-term study.",
+      "Do not change your dose or stop taking it without first talking to your provider.",
+      "It is not known if it is safe and effective in children under 13 with schizophrenia, in children under 10 with bipolar depression, or for irritability linked to autism."
+    ],
+    "doNotTakeIf": [
+      "You are allergic to lurasidone or any ingredient in Latuda",
+      "You take a medicine that strongly slows the liver enzyme CYP3A4, such as ketoconazole, clarithromycin, ritonavir, voriconazole, or mibefradil",
+      "You take a medicine that strongly speeds up the liver enzyme CYP3A4, such as rifampin, avasimibe, St. John's wort, phenytoin, or carbamazepine"
+    ],
+    "tellProvider": [
+      "Dementia, Parkinson's disease, or dementia with Lewy bodies",
+      "Heart problems or stroke",
+      "Low or high blood pressure",
+      "Diabetes or high blood sugar, or a family history of them",
+      "High cholesterol or triglycerides",
+      "High prolactin levels, or breast cancer now or in the past",
+      "Low white blood cell count, now or in the past, including one caused by a medicine",
+      "Seizures",
+      "Kidney or liver problems",
+      "Trouble swallowing",
+      "Depression, bipolar illness, or suicidal thoughts or actions in you or your family",
+      "A history of drug abuse",
+      "If you are pregnant or plan to become pregnant, or if you become pregnant or think you may be during treatment; it is not known if Latuda will harm an unborn baby, and there is a pregnancy registry",
+      "If you are breastfeeding or plan to; it is not known if Latuda passes into breast milk",
+      "Diltiazem, verapamil, atazanavir, erythromycin, or fluconazole",
+      "Bosentan, efavirenz, etravirine, modafinil, or nafcillin",
+      "Blood pressure medicines, and medicines with anticholinergic effects",
+      "Grapefruit or grapefruit juice (avoid them while taking Latuda)",
+      "All other prescription and over-the-counter medicines, vitamins, and herbal supplements"
+    ]
+  },
+  "methylphenidate-sr": {
+    "labelName": "Methylphenidate Hydrochloride Extended-Release Tablets (generic, Granules)",
+    "labelDate": "2026-08-18",
+    "setId": "45d33807-88b2-4b42-9c86-e5b05d7adec1",
+    "boxedWarning": [
+      {
+        "title": "Abuse, misuse, and addiction",
+        "text": "Methylphenidate has a high potential for abuse and misuse, which can lead to substance use disorder, including addiction. Misuse and abuse of methylphenidate or other stimulants can cause overdose and death. The risk is higher with higher doses or when used in ways that are not approved, such as snorting or injecting. Your provider should check your risk before you start and keep checking during treatment. Store it safely, never share it, and dispose of unused medicine properly."
+      }
+    ],
+    "getHelpNow": [
+      "Chest pain, shortness of breath, or fainting: tell your provider or go to the nearest emergency room right away",
+      "New or worse mental symptoms, such as seeing or hearing things that are not real, believing things that are not real, racing thoughts, much more energy, severe trouble sleeping, reckless behavior, unusually grand ideas, extreme happiness or irritability, or talking more or faster than usual: tell your provider right away",
+      "Erections that are painful or last too long (priapism): get medical help right away, because it can cause lasting damage and may need surgery",
+      "Changes in vision, or eye pain, swelling, or redness: tell your provider right away",
+      "Unexplained wounds on your fingers or toes: tell your provider right away",
+      "Signs of a severe allergic reaction (angioedema or anaphylaxis), such as swelling of the face or throat",
+      "Thoughts of suicide or of hurting others, or hostile or aggressive behavior. These have happened when stimulants were misused or abused",
+      "Taking too much: call your provider or the Poison Help line at 1-800-222-1222, or go to the nearest emergency room right away. An overdose can cause heart attack, stroke, seizures, dangerously high body temperature, coma, or death"
+    ],
+    "common": [
+      "Fast heartbeat",
+      "Pounding or irregular heartbeat (palpitations)",
+      "Headache",
+      "Trouble sleeping",
+      "Nervousness",
+      "Anxiety",
+      "Sweating a lot",
+      "Decreased appetite",
+      "Weight loss",
+      "Dry mouth",
+      "Nausea",
+      "Stomach pain"
+    ],
+    "otherWarnings": [
+      "Sudden death has happened in people with heart defects or other serious heart disease who took stimulants at usual ADHD doses.",
+      "It can raise blood pressure and heart rate, so your provider should check both regularly.",
+      "It can make existing behavior or thought problems worse, and can trigger a manic or mixed episode in people with bipolar disorder.",
+      "Even at usual doses, it can cause new psychotic or manic symptoms in people who never had them.",
+      "Painful, long-lasting erections have happened in boys and men, including during breaks from the medicine or after stopping.",
+      "It can cause circulation problems in fingers and toes (including Raynaud's phenomenon), which may feel numb, cool, or painful, be sensitive to temperature, or change color, and can lead to sores or skin damage. Tell your provider if you notice these.",
+      "It can slow growth in height and weight in children, who should have both checked often. Treatment may be stopped if a child is not growing or gaining weight as expected.",
+      "It has been linked to sudden angle-closure glaucoma, and people at risk (such as those who are very farsighted) should see an eye doctor.",
+      "It can raise eye pressure, so people with glaucoma need close watching.",
+      "It can cause or worsen tics (repeated movements or sounds) or Tourette's syndrome. Tell your provider if this happens.",
+      "It may lead to physical dependence after long use, even when taken as directed. Stopping suddenly or cutting the dose a lot after long use can cause withdrawal, such as low mood or depression, tiredness, sleep changes, bad dreams, or agitation.",
+      "It should not be taken on the day of surgery if certain anesthetics will be used, because blood pressure and heart rate can rise suddenly.",
+      "It is not recommended for children under 6, and it has not been studied in older adults.",
+      "Swallow the tablets whole. Do not split, crush, or chew them. Tell your provider if you cannot swallow them whole."
+    ],
+    "doNotTakeIf": [
+      "You are allergic to methylphenidate or any ingredient in the medicine",
+      "You take a monoamine oxidase inhibitor (MAOI), or have taken one in the last 14 days",
+      "You have or have had pheochromocytoma, a rare tumor usually found in the adrenal glands above the kidneys"
+    ],
+    "tellProvider": [
+      "Heart problems, heart disease, heart defects, or high blood pressure, or a family history of sudden death or heart problems",
+      "Psychosis, mania, bipolar illness, or depression, or a family history of suicide, bipolar illness, or depression",
+      "Circulation problems in your fingers or toes",
+      "A blockage or narrowing of the intestines, now or in the past",
+      "Eye problems, including high eye pressure, glaucoma, or farsightedness",
+      "Tics or Tourette's syndrome, or a family history of them",
+      "If you have ever abused or been dependent on alcohol, prescription medicines, or street drugs",
+      "If you are pregnant or plan to become pregnant, or if you become pregnant during treatment: it may harm an unborn baby, and there is a pregnancy registry",
+      "If you are breastfeeding or plan to: it passes into breast milk, so watch your baby for agitation, poor sleep, changes in feeding, and poor weight gain",
+      "Antidepressants, including MAOIs, and other medicines that raise serotonin",
+      "Blood pressure medicines",
+      "Risperidone",
+      "Any planned surgery with anesthesia",
+      "All other prescription and over-the-counter medicines, vitamins, and herbal supplements"
+    ]
+  },
+  "mirtazapine": {
+    "labelName": "REMERON (mirtazapine)",
+    "labelDate": "2025-08-06",
+    "setId": "98ad1917-a094-44f5-a28f-a64a8cfcd887",
+    "boxedWarning": [
+      {
+        "title": "Suicidal thoughts and behaviors",
+        "text": "Antidepressants raised the risk of suicidal thoughts and behaviors in children and young adults (age 24 and younger) in short-term studies. Everyone taking an antidepressant should be watched closely for worsening mood and for new suicidal thoughts or behaviors, especially in the first few months and when the dose changes. Mirtazapine is not approved for use in children."
+      }
+    ],
+    "getHelpNow": [
+      "Thoughts about suicide or dying, or a suicide attempt",
+      "New or worse depression, anxiety, irritability, panic attacks, agitation, restlessness, or trouble sleeping",
+      "Acting aggressive, angry, or violent, acting on dangerous impulses, a big increase in activity or talking (mania), or other unusual changes in mood or behavior",
+      "Signs of serotonin syndrome: agitation, confusion, seeing or hearing things that are not real, coma, fast heartbeat, blood pressure changes, dizziness, sweating, flushing, high body temperature, shaking, stiff or twitching muscles, seizures, loss of coordination, nausea, vomiting, or diarrhea. Stop taking it and call your provider or go to the nearest emergency room right away",
+      "Signs of a severe skin or drug reaction, such as rash, peeling or blistering skin, fever, or swollen glands. It can affect the liver, kidneys, lungs, or heart and can be fatal. Tell your provider right away",
+      "Signs of an allergic reaction, such as rash, hives, swelling, or trouble breathing",
+      "Signs of low white blood cells: fever, chills, sore throat, flu-like symptoms, mouth or nose sores, or other infection",
+      "Eye pain, changes in vision, or swelling or redness in or around the eye",
+      "Signs of a heart rhythm problem, such as feeling faint, passing out, or a pounding or fluttering heartbeat: contact your provider right away",
+      "Signs of low blood sodium: headache, memory changes, trouble concentrating, confusion, weakness, or unsteadiness; severe signs are hallucinations, seizures, fainting, stopped breathing, or coma",
+      "Seizures",
+      "Taking too much: call your provider or poison control at 1-800-222-1222, or go to the nearest emergency room right away. An overdose can cause dangerous heart rhythms and death, especially when mixed with other drugs"
+    ],
+    "common": [
+      "Sleepiness",
+      "Increased appetite",
+      "Weight gain",
+      "Dizziness"
+    ],
+    "otherWarnings": [
+      "It can cause a very low white blood cell count (agranulocytosis), which can lead to serious infection.",
+      "It can cause serotonin syndrome, which can be life-threatening, even when taken alone but especially with certain other medicines.",
+      "After stopping mirtazapine, do not start an MAOI for at least 14 days.",
+      "It can trigger angle-closure glaucoma in some people with a certain eye shape.",
+      "It can cause a heart rhythm change (QT prolongation) that has led to dangerous rhythms and sudden death.",
+      "Severe skin reactions, including DRESS and Stevens-Johnson syndrome, have happened and can be fatal.",
+      "It can increase appetite and cause weight gain, including in children and teens in studies.",
+      "Sleepiness is common and can affect judgment, thinking, and reactions, so do not drive or use dangerous machines until you know how it affects you.",
+      "It can trigger a manic or mixed episode in people with bipolar disorder.",
+      "Seizures can happen, so it is used with caution in people with a seizure disorder.",
+      "It can raise cholesterol and triglycerides.",
+      "It can lower blood sodium, which can be serious or cause death, with higher risk in older people.",
+      "It can raise liver enzymes on blood tests.",
+      "Do not stop taking it suddenly or change your dose without talking to your provider, who may lower the dose slowly. Stopping suddenly can cause serious effects such as dizziness, electric shock feelings, anxiety, agitation, confusion, mood changes, or seizures.",
+      "It can lower blood pressure, especially when standing up, which matters if you have heart or blood vessel disease.",
+      "The dissolving tablet form (SolTab) contains phenylalanine, which can harm people with phenylketonuria (PKU).",
+      "In older adults, it can cause confusion and too much sleepiness.",
+      "Depression is more likely to come back in people who stop antidepressants during pregnancy, so talk with your provider about the risks of both treatment and untreated depression."
+    ],
+    "doNotTakeIf": [
+      "You take a monoamine oxidase inhibitor (MAOI), including the antibiotic linezolid or intravenous methylene blue, or have stopped one in the last 14 days",
+      "You are allergic to mirtazapine or any of its ingredients"
+    ],
+    "tellProvider": [
+      "Depression or suicidal thoughts, now or in the past",
+      "Bipolar disorder, mania, or hypomania in you or your family",
+      "Low white blood cell count",
+      "Glaucoma",
+      "Heart problems or stroke",
+      "An abnormal heartbeat called QT prolongation, or a family history of it",
+      "Low blood pressure",
+      "Seizures",
+      "High cholesterol or triglycerides",
+      "Low blood sodium, or dehydration",
+      "Kidney or liver problems",
+      "Phenylketonuria (PKU)",
+      "If you are pregnant or plan to become pregnant, or if you become pregnant or think you may be during treatment; it is not known if it will harm an unborn baby, and there is a pregnancy registry",
+      "If you are breastfeeding or plan to: low levels have been found in breast milk",
+      "Triptans (migraine medicines), SSRIs, SNRIs, tricyclic antidepressants, or other medicines for mood, anxiety, psychosis, or thought disorders",
+      "Fentanyl, lithium, tramadol, tryptophan, buspirone, amphetamines, or St. John's Wort",
+      "Benzodiazepines and alcohol (avoid both while taking mirtazapine)",
+      "Phenytoin, carbamazepine, rifampin, itraconazole, ritonavir, nefazodone, or cimetidine",
+      "Warfarin, water pills (diuretics), and medicines that affect heart rhythm, such as some antibiotics and antipsychotics",
+      "All other prescription and over-the-counter medicines, vitamins, and herbal supplements"
+    ]
+  },
+  "mixed-amphetamine-salts": {
+    "labelName": "Adderall XR (mixed amphetamine salts: dextroamphetamine and amphetamine) extended-release capsules",
+    "labelDate": "2026-04-30",
+    "setId": "aff45863-ffe1-4d4f-8acf-c7081512a6c0",
+    "boxedWarning": [
+      {
+        "title": "Abuse, misuse, and addiction",
+        "text": "Adderall XR has a high potential for abuse and misuse. This can lead to a substance use disorder, including addiction. Misusing or abusing this kind of stimulant can cause overdose and death. The risk is higher with higher doses or with use in ways that are not approved, such as snorting or injecting. Your provider should check your or your child's risk before starting and keep checking during treatment. Keep the medicine in a safe place, preferably locked. Never give it to anyone else. Throw away unused medicine the right way."
+      }
+    ],
+    "getHelpNow": [
+      "Chest pain, shortness of breath, or fainting. These can be signs of a heart problem. Call your provider or go to the nearest emergency room right away.",
+      "Signs of serotonin syndrome: agitation, hallucinations, confusion, coma, or other changes in thinking. Muscle twitching, stiffness, tightness, or trouble controlling movements. Loss of coordination, fast heartbeat, dizziness, or changes in blood pressure. Sweating, fever, or very high body temperature. Seizures, nausea, vomiting, or diarrhea. Stop taking Adderall XR and call your provider or go to the nearest emergency room right away.",
+      "New or worse mental symptoms, especially hearing voices, seeing or believing things that are not real, or new signs of mania. Call your provider right away.",
+      "Wounds on fingers or toes that you cannot explain. Call your provider right away.",
+      "Taking too much. An overdose can cause a heart attack, dangerous heartbeat, stroke, seizures, very high body temperature, coma, or death. Call your provider or Poison Help (1-800-222-1222), or go to the nearest emergency room right away."
+    ],
+    "common": [
+      "Children ages 6 to 12: loss of appetite, trouble sleeping, stomach pain, mood swings, vomiting, nervousness, nausea, and fever.",
+      "Teens ages 13 to 17: loss of appetite, trouble sleeping, stomach pain, weight loss, and nervousness.",
+      "Adults: dry mouth, loss of appetite, trouble sleeping, headache, weight loss, nausea, anxiety, agitation, dizziness, fast heartbeat, diarrhea, weakness, and urinary tract infections."
+    ],
+    "otherWarnings": [
+      "Sudden death has happened in people with heart defects or other serious heart disease who took stimulants at the usual ADHD dose, so people with serious heart disease should avoid this medicine.",
+      "It can raise blood pressure and heart rate, so your provider should check both regularly.",
+      "It can make behavior and thinking problems worse in people who already have psychosis.",
+      "It can trigger a manic or mixed episode in people with bipolar disorder.",
+      "It can cause new psychotic or manic symptoms, such as hearing voices or believing things that are not real, even in people who never had them.",
+      "It can cause weight loss and slow growth in children, so height and weight should be watched closely and treatment may need to be paused.",
+      "It is not approved or recommended for children under 6.",
+      "It may make seizures more likely, and it should be stopped by your provider if a seizure happens.",
+      "It can cause circulation problems in fingers and toes (including Raynaud's phenomenon). Tell your provider about any new numbness, pain, coolness, color change, or sensitivity to temperature.",
+      "Serotonin syndrome, which can be life-threatening, can happen when it is taken with certain other medicines or in overdose.",
+      "It can cause new or worse tics (movements or sounds you cannot control) or make Tourette's syndrome worse. Tell your provider if this happens.",
+      "Long-term use may lead to physical dependence, even when taken as directed. Stopping suddenly or cutting the dose a lot can then cause withdrawal, with depression, tiredness, bad dreams, sleep changes, more appetite, or agitation.",
+      "Misuse of stimulants has been linked to anxiety, psychosis, hostility, aggression, and thoughts of suicide or of killing others."
+    ],
+    "doNotTakeIf": [
+      "You are taking a monoamine oxidase inhibitor (MAOI), or stopped one within the past 14 days. This includes the antibiotic linezolid and methylene blue given by IV.",
+      "You are allergic to amphetamine or any ingredient in Adderall XR. Serious allergic reactions, such as severe swelling and anaphylaxis, have happened with amphetamine medicines."
+    ],
+    "tellProvider": [
+      "Heart problems, heart disease, heart defects, or high blood pressure, or a family history of sudden death or heart problems.",
+      "Mental health conditions such as psychosis, mania, bipolar disorder, or depression, or a family history of suicide, bipolar disorder, or depression.",
+      "Any past abuse of or dependence on alcohol, prescription medicines, or street drugs.",
+      "Seizures, or an abnormal brain wave test (EEG).",
+      "Circulation problems in your fingers or toes.",
+      "Tics or Tourette's syndrome, or a family history of them.",
+      "Kidney problems. It is not recommended for people with end-stage kidney disease.",
+      "Pregnancy or plans to become pregnant. It may harm an unborn baby. Babies are more likely to be born early or with low birth weight. Newborns may have withdrawal symptoms, such as trouble feeding, irritability, agitation, or being very sleepy. There is a pregnancy registry you can ask about.",
+      "Breastfeeding or plans to breastfeed. The medicine passes into breast milk. You should not breastfeed while taking it.",
+      "All medicines you take, including over-the-counter medicines, vitamins, and herbal supplements.",
+      "Especially: antidepressants (SSRIs, SNRIs, tricyclics), triptans for migraine, lithium, tramadol, fentanyl, buspirone, tryptophan, and St. John's wort.",
+      "Antacids and other products that make your stomach or urine less acidic or more acidic, and proton pump inhibitors (acid reducers). These can change how the medicine works.",
+      "Medicines that block the liver enzyme CYP2D6. Ask your pharmacist if any of yours do.",
+      "Any scan or lab test you are scheduled for. The medicine can affect some results, and your provider may have you pause it for a short time before certain imaging tests."
+    ]
+  },
+  "olanzapine": {
+    "labelName": "Zyprexa / Zyprexa Zydis (olanzapine) tablets and orally disintegrating tablets",
+    "labelDate": "2026-10-06",
+    "setId": "b418946a-1ab4-4d89-a012-d94fc361a3c4",
+    "boxedWarning": [
+      {
+        "title": "Higher risk of death in older people with dementia-related psychosis",
+        "text": "Older people with dementia who have lost touch with reality and who take antipsychotic medicines have a higher risk of death. Olanzapine is not approved to treat them. If you take olanzapine together with fluoxetine, also read the boxed warning for that combination (Symbyax)."
+      }
+    ],
+    "getHelpNow": [
+      "Thoughts of suicide or of hurting yourself or others. Tell your doctor or go to an emergency room right away.",
+      "Feeling severely ill with high fever, heavy sweating, rigid muscles, confusion, or changes in breathing, heartbeat, or blood pressure. These can be signs of neuroleptic malignant syndrome, which can cause death and must be treated in a hospital. Call your doctor right away.",
+      "Rash, fever, swollen glands, or signs of problems with the liver, kidneys, lungs, or heart. These can be signs of a reaction called DRESS, which is sometimes fatal. Tell your doctor immediately.",
+      "Feeling severely ill with signs of dehydration or overheating: sweating too much or not at all, dry mouth, feeling very hot or very thirsty, or not being able to pass urine. Call your doctor right away.",
+      "Signs of high blood sugar: feeling very thirsty or very hungry, urinating more than usual, feeling weak, tired, sick to your stomach, or confused, or breath that smells fruity. High blood sugar can lead to coma or death. Call your doctor.",
+      "Dizziness, a fast or slow heartbeat, or fainting. These can be signs of low blood pressure when you stand up. Call your doctor.",
+      "A seizure. Tell your doctor.",
+      "Fever or other signs of infection. This can happen with a very low white blood cell count and needs prompt treatment. Tell your doctor right away.",
+      "Taking too much. An overdose can cause severe sleepiness or coma, trouble breathing, an abnormal heartbeat, seizures, or death. Call your doctor or poison control (1-800-222-1222) right away, or get emergency treatment."
+    ],
+    "common": [
+      "Weight gain (very common). Teens ages 13 to 17 are more likely to gain weight, and to gain more, than adults.",
+      "Increased appetite.",
+      "Sleepiness and lack of energy.",
+      "Dry mouth.",
+      "Shaking (tremor).",
+      "Hard or infrequent stools.",
+      "Dizziness.",
+      "Restlessness or changes in behavior.",
+      "Teens ages 13 to 17 may also have headache, stomach pain, pain in the arms or legs, or tiredness. Compared with adults, they had greater increases in sleepiness, the hormone prolactin, and liver enzymes."
+    ],
+    "otherWarnings": [
+      "In older people with dementia-related psychosis, it raises the risk of stroke and mini-stroke (TIA), including fatal ones.",
+      "Suicide attempts are a risk with schizophrenia and bipolar disorder, so people at high risk need close supervision.",
+      "Neuroleptic malignant syndrome, a rare reaction that can be fatal, can happen.",
+      "A serious reaction called DRESS, with rash, fever, swollen glands, and organ damage, can happen and is sometimes fatal.",
+      "It can cause high blood sugar or diabetes, sometimes so severe that it leads to ketoacidosis, coma, or death.",
+      "It can raise cholesterol and triglycerides, especially in teens ages 13 to 17 and in children ages 10 to 17 who also take fluoxetine. You may have no symptoms, so blood tests are needed.",
+      "It can cause significant weight gain, especially in teens ages 13 to 17 and in children ages 10 to 17 who also take fluoxetine, so your weight should be checked regularly.",
+      "It can cause tardive dyskinesia, which is uncontrolled movements, often of the face and tongue. It may not go away, and may even start, after the medicine is stopped. Tell your doctor if you have movements you cannot control.",
+      "It can lower blood pressure when you stand up, causing dizziness, a fast or slow heartbeat, or fainting, especially early in treatment. Change positions carefully, and lie down if you feel dizzy or faint.",
+      "Sleepiness and unsteadiness can lead to falls, broken bones, or other injuries.",
+      "It can lower white blood cell counts, sometimes severely, which raises the risk of infection.",
+      "It can cause trouble swallowing, which may let food or liquid get into the lungs.",
+      "It can cause seizures.",
+      "It can affect judgment, thinking, and movement, so do not drive or use dangerous machinery until you know how it affects you.",
+      "It can make it hard for your body to cool down, so avoid overheating and dehydration.",
+      "It can cause constipation, trouble urinating, or a blocked or stalled bowel, and severe or fatal bowel problems are more likely with other anticholinergic medicines.",
+      "It can raise the hormone prolactin, which may cause missed periods, breast changes or discharge, sexual problems, or weaker bones over time.",
+      "If you take it with fluoxetine, lithium, or valproate, the warnings for those medicines also apply.",
+      "Blood sugar and cholesterol tests are needed before and during treatment.",
+      "To prevent serious side effects, do not stop taking it suddenly; your doctor can tell you how to stop safely.",
+      "It is not approved for children under 13, or with fluoxetine for children under 10. Because teens have higher risks of weight gain and high cholesterol, other medicines may be considered first."
+    ],
+    "doNotTakeIf": [
+      "The label lists no condition that rules out olanzapine when it is taken by itself.",
+      "If you take it with fluoxetine, lithium, or valproate, the reasons not to take those medicines also apply."
+    ],
+    "tellProvider": [
+      "Heart problems, high or low blood pressure, or strokes or mini-strokes.",
+      "Diabetes or high blood sugar, or high cholesterol or triglycerides.",
+      "Liver problems.",
+      "Seizures.",
+      "Alzheimer's disease.",
+      "Narrow-angle glaucoma, an enlarged prostate, trouble urinating, constipation, or a bowel blockage.",
+      "Past low white blood cell counts.",
+      "Breast cancer.",
+      "Phenylketonuria (PKU). Zyprexa Zydis contains phenylalanine.",
+      "Any past drug abuse.",
+      "Thoughts of suicide or hurting yourself, and any other medical condition.",
+      "If you exercise a lot or are often in hot places.",
+      "Pregnancy or plans to become pregnant. It is not known if it will harm an unborn baby. Taking it in the last 3 months can cause abnormal movements or withdrawal symptoms in the newborn, such as shaking, stiff or limp muscles, unusual sleepiness, trouble breathing, or trouble feeding. Some babies needed a long hospital stay. Untreated illness also has serious risks for you, so talk with your provider before stopping. There is a pregnancy registry.",
+      "Breastfeeding or plans to breastfeed. It passes into breast milk. Get medical care if your baby is very sleepy, irritable, feeding poorly, shaking, or moving in unusual ways.",
+      "Plans for pregnancy. It may reduce fertility in females; this effect is reversible.",
+      "Alcohol use. Avoid alcohol while taking it, because it can make you sleepier.",
+      "All medicines you take, stop, or plan to take, including over-the-counter medicines, vitamins, and herbal supplements.",
+      "Especially: diazepam and other medicines that affect the brain, carbamazepine, fluvoxamine, fluoxetine (including Symbyax), omeprazole, rifampin, blood pressure medicines, levodopa or other dopamine medicines, and anticholinergic medicines."
+    ]
+  },
+  "quetiapine": {
+    "labelName": "Seroquel (quetiapine) tablets",
+    "labelDate": "2026-12-03",
+    "setId": "8ae62aaf-f8c5-417f-baac-0098369ca322",
+    "boxedWarning": [
+      {
+        "title": "Higher risk of death in older people with dementia-related psychosis",
+        "text": "Older people with dementia who have lost touch with reality and who take antipsychotic medicines have a higher risk of death. Seroquel is not approved to treat them."
+      },
+      {
+        "title": "Suicidal thoughts and actions",
+        "text": "Antidepressant medicines increased the risk of suicidal thoughts and behavior in children, teens, and young adults in short-term studies. People of all ages who start antidepressant treatment need to be watched closely for worsening and for new suicidal thoughts or behavior. Families and caregivers should watch closely and talk with the prescriber. Seroquel is not approved for children under 10."
+      }
+    ],
+    "getHelpNow": [
+      "Thoughts about suicide or dying, or a suicide attempt. Call a healthcare provider right away.",
+      "Changes in mood or behavior, especially if new, worse, or worrying. These include depression, anxiety, panic attacks, trouble sleeping, or irritability. Also feeling very agitated or restless, or acting aggressive, angry, or violent. Also acting on dangerous impulses, a big increase in activity and talking (mania), or other unusual changes. Call a healthcare provider right away.",
+      "Feeling severely ill with some or all of these: high fever, heavy sweating, rigid muscles, confusion, or changes in breathing, heartbeat, or blood pressure. These can be signs of neuroleptic malignant syndrome, which can cause death and must be treated in a hospital. Call your provider right away.",
+      "Signs of high blood sugar: feeling very thirsty or very hungry, urinating more than usual, feeling weak, tired, sick to your stomach, or confused, or breath that smells fruity. Very high blood sugar can lead to coma or death. Call your provider.",
+      "Fever, flu-like symptoms, sore throat, or any other infection. This could mean a very low white blood cell count. Tell your provider as soon as possible.",
+      "Taking too much. An overdose can cause severe sleepiness, a fast heartbeat, low blood pressure, heart rhythm problems, delirium, coma, or death. The risk may be higher with severe heart disease. Call poison control (1-800-222-1222) or get emergency care right away."
+    ],
+    "common": [
+      "Adults: drowsiness, a sudden drop in blood pressure on standing, weight gain, sluggishness, abnormal liver tests, upset stomach, dry mouth, dizziness, weakness, stomach pain, constipation, and sore throat.",
+      "Children and teens: drowsiness, dizziness, tiredness, nausea, dry mouth, weight gain, increased appetite, vomiting, and rapid heartbeat."
+    ],
+    "otherWarnings": [
+      "In older people with dementia, medicines like this can cause stroke or mini-stroke, which can lead to death.",
+      "Depression can get worse and suicidal thoughts or actions can appear, especially in the first few months or when the dose changes. Changes can be sudden, so families and caregivers should watch for them every day.",
+      "Neuroleptic malignant syndrome, a rare reaction that can be fatal, can happen.",
+      "It can cause high blood sugar or diabetes, sometimes so severe that it leads to ketoacidosis, coma, or death.",
+      "It can raise cholesterol and triglycerides and lower good (HDL) cholesterol, often without symptoms.",
+      "Weight gain is common, so your weight should be checked regularly.",
+      "It can cause tardive dyskinesia, which is uncontrolled movements of the face, tongue, or body. It may not go away, and may even start, after the medicine is stopped. Tell your provider if you have movements like these.",
+      "It can lower blood pressure when you stand up, causing dizziness, a fast heartbeat, or fainting. This is more likely when you start or restart it or the dose goes up.",
+      "Sleepiness and unsteadiness can lead to falls that cause serious injuries.",
+      "It can raise blood pressure in children and teens, so it should be checked before and during treatment.",
+      "It can lower white blood cell counts, sometimes severely and even fatally.",
+      "Cataracts (clouding of the eye's lens) have been seen with long-term use, so eye exams are advised at the start and every 6 months.",
+      "It can affect heart rhythm (QT prolongation), especially with overdose, certain health problems, or certain other medicines.",
+      "It can cause seizures.",
+      "It can lower thyroid hormone levels.",
+      "It can raise the hormone prolactin, which may cause missed periods, breast changes or discharge, sexual problems, or weaker bones over time.",
+      "It can cause sleepiness and affect judgment, thinking, and movement, so do not drive or use machinery until you know how it affects you.",
+      "It can make it hard for your body to cool down, so avoid overheating and dehydration.",
+      "It can cause trouble swallowing, which may let food or liquid get into the lungs.",
+      "Stopping suddenly can cause trouble sleeping, nausea, and vomiting, so talk with your provider before stopping.",
+      "It can cause constipation, trouble urinating, or a blocked bowel, which has been fatal in some cases.",
+      "It has not been shown to be safe and effective for schizophrenia in children under 13, for bipolar mania in children under 10, or for bipolar depression in anyone under 18."
+    ],
+    "doNotTakeIf": [
+      "You are allergic to quetiapine or any ingredient in Seroquel. Severe allergic reactions (anaphylaxis) have happened."
+    ],
+    "tellProvider": [
+      "Diabetes or high blood sugar, in you or your family.",
+      "High cholesterol or triglycerides, or low HDL cholesterol.",
+      "High or low blood pressure.",
+      "Heart problems, slow or irregular heartbeat, long QT (in you or your family), or low potassium or magnesium.",
+      "Stroke or other blood vessel disease in the brain.",
+      "Low white blood cell count.",
+      "Cataracts.",
+      "Seizures.",
+      "Abnormal thyroid tests or high prolactin levels.",
+      "Liver problems, or breast cancer.",
+      "Trouble emptying your bladder, an enlarged prostate, constipation, or increased pressure in your eyes.",
+      "Depression, bipolar disorder, or suicidal thoughts, or a family history of these or of suicide.",
+      "Any past drug abuse.",
+      "Any other medical condition.",
+      "Pregnancy or plans to become pregnant. It is not known if it will harm an unborn baby. Taking it in the last 3 months can cause abnormal movements or withdrawal symptoms in the newborn, such as shaking, stiff or limp muscles, unusual sleepiness, trouble breathing, or trouble feeding. Some babies needed a long hospital stay. Untreated illness also has serious risks for you, so talk with your provider before stopping. There is a pregnancy registry.",
+      "Breastfeeding or plans to breastfeed. It can pass into breast milk.",
+      "Plans for pregnancy. It may reduce fertility in females; this effect is reversible.",
+      "Alcohol use. Do not drink alcohol while taking it, because it can make some side effects worse.",
+      "All medicines you take or recently took, including over-the-counter medicines, vitamins, and herbal supplements.",
+      "Especially: ketoconazole, itraconazole, ritonavir, indinavir, nefazodone, phenytoin, carbamazepine, rifampin, St. John's wort, heart rhythm medicines, other antipsychotics, certain antibiotics, methadone, blood pressure medicines, levodopa or other dopamine medicines, anticholinergic medicines, and other medicines that affect the brain.",
+      "If you are having a urine drug screen. Seroquel may affect the results, so tell the people doing the test."
+    ]
+  },
+  "risperidone": {
+    "labelName": "Risperdal / Risperdal M-Tab (risperidone) tablets, oral solution, and orally disintegrating tablets",
+    "labelDate": "2026-11-23",
+    "setId": "7e117c7e-02fc-4343-92a1-230061dfc5e0",
+    "boxedWarning": [
+      {
+        "title": "Higher risk of death in older people with dementia-related psychosis",
+        "text": "Older people with dementia who have lost touch with reality and who take antipsychotic medicines have a higher risk of death. Risperdal is not approved to treat them."
+      }
+    ],
+    "getHelpNow": [
+      "High fever, stiff muscles, confusion or delirium, an irregular pulse or blood pressure, fast heartbeat, or heavy sweating. These can be signs of neuroleptic malignant syndrome, which can be fatal. Contact your provider or go to the emergency room.",
+      "A painful erection or one that lasts a long time. Get medical attention immediately.",
+      "Spasm of the neck muscles, tightness in the throat, trouble swallowing or breathing, or the tongue sticking out. This muscle reaction can happen in the first few days of treatment. The risk is higher in males and younger people. Get medical care right away.",
+      "Signs of high blood sugar: being very thirsty or very hungry, urinating a lot, or feeling weak. Very high blood sugar can lead to ketoacidosis, coma, or death. Contact your provider.",
+      "Fever or other signs of infection. This can happen with a very low white blood cell count and needs prompt treatment. Tell your provider right away.",
+      "Taking too much. An overdose can cause severe sleepiness, a fast heartbeat, low blood pressure, unusual muscle movements, seizures, or a dangerous heart rhythm. Call poison control (1-800-222-1222) or get emergency care right away."
+    ],
+    "common": [
+      "Stiffness, slowness, or shaking like Parkinson's disease.",
+      "Restlessness and being unable to sit still.",
+      "Muscle spasms or unusual muscle contractions.",
+      "Tremor.",
+      "Sleepiness and tiredness.",
+      "Dizziness.",
+      "Anxiety.",
+      "Blurred vision.",
+      "Nausea, vomiting, upper stomach pain, stomach discomfort, indigestion, diarrhea, or constipation.",
+      "Extra saliva or drooling, or dry mouth.",
+      "Increased appetite and weight gain.",
+      "Rash.",
+      "Stuffy nose, cold-like infections, or sore throat."
+    ],
+    "otherWarnings": [
+      "In older people with dementia-related psychosis, it raises the risk of stroke and mini-stroke (TIA), including fatal ones.",
+      "In some studies of older people with dementia, more deaths happened when the water pill furosemide was taken with risperidone.",
+      "Neuroleptic malignant syndrome, a reaction that can be fatal, can happen.",
+      "It can cause tardive dyskinesia, which is uncontrolled movements that may not go away. It can happen even after short treatment or after the medicine is stopped. Tell your provider if you have movements like these.",
+      "It can cause high blood sugar or diabetes, sometimes so severe that it leads to ketoacidosis, coma, or death.",
+      "It can cause unhealthy changes in cholesterol and other blood fats.",
+      "It can cause significant weight gain, including in children and teens, so weight should be checked.",
+      "It raises the hormone prolactin more than other antipsychotics, which may cause missed periods, breast milk discharge, breast growth in males, erection problems, or weaker bones over time; get medical attention if you notice these.",
+      "It can lower blood pressure when you stand up, causing dizziness, a fast heartbeat, or fainting, especially when you start or restart it or the dose goes up. Older adults are more likely to have this.",
+      "Sleepiness and unsteadiness can lead to falls, broken bones, or other injuries.",
+      "It can lower white blood cell counts, sometimes severely, so watch for fever or other signs of infection.",
+      "It can affect judgment, thinking, and movement, so do not drive or use dangerous machinery until you know how it affects you.",
+      "It can cause seizures.",
+      "It can cause trouble swallowing, which may let food or liquid get into the lungs.",
+      "It can cause painful, long-lasting erections that may need surgery.",
+      "It can disturb body temperature control, making you too hot or too cold, so avoid overheating and dehydration.",
+      "Risperdal M-Tab contains phenylalanine, which matters for people with phenylketonuria (PKU).",
+      "People with Parkinson's disease or Lewy body dementia can be more sensitive to it. They may have confusion, extreme drowsiness, frequent falls, stiffness or shaking, or signs like neuroleptic malignant syndrome.",
+      "It has not been shown to be safe and effective for schizophrenia in children under 13 or for bipolar disorder in children under 10. Its long-term effects on growth and sexual development in children and teens are not fully known."
+    ],
+    "doNotTakeIf": [
+      "You are allergic to risperidone, paliperidone, or any ingredient in Risperdal. Serious allergic reactions, including anaphylaxis and severe swelling, have happened."
+    ],
+    "tellProvider": [
+      "Parkinson's disease, or dementia of any kind, including Lewy body dementia.",
+      "Heart disease, a past heart attack, heart failure, heart rhythm (conduction) problems, stroke, or other blood vessel disease in the brain.",
+      "Low blood pressure or dehydration.",
+      "Diabetes, or risks for it such as obesity or a family history.",
+      "High cholesterol or triglycerides.",
+      "A past low white blood cell count, including one caused by a medicine.",
+      "Seizures.",
+      "Breast cancer.",
+      "Trouble swallowing.",
+      "Kidney or liver disease.",
+      "Phenylketonuria (PKU).",
+      "Any past drug abuse.",
+      "If you will be exposed to very hot or very cold temperatures.",
+      "Pregnancy or plans to become pregnant. Taking it in the last 3 months can cause abnormal movements or withdrawal symptoms in the newborn, such as shaking, stiff or limp muscles, unusual sleepiness, trouble breathing, or trouble feeding. Some babies needed a long hospital stay. Untreated illness also has serious risks for you, so talk with your provider before stopping. There is a pregnancy registry.",
+      "Breastfeeding or plans to breastfeed. It passes into breast milk. Get medical care if your baby is very sleepy, not growing well, jittery, shaking, or moving in unusual ways.",
+      "Plans for pregnancy. It may reduce fertility in females; this effect is reversible.",
+      "Alcohol use. Avoid alcohol while taking it.",
+      "All prescription and over-the-counter medicines you take or plan to take.",
+      "Especially: carbamazepine and similar medicines, fluoxetine, paroxetine, clozapine, methylphenidate (including any change in its dose), furosemide, blood pressure medicines, levodopa or other dopamine medicines, and other medicines that affect the brain."
+    ]
+  },
+  "ziprasidone": {
+    "labelName": "Geodon (ziprasidone) capsules",
+    "labelDate": "2025-01-15",
+    "setId": "a2b4cc65-6a6d-49c4-adfc-a4458562a167",
+    "boxedWarning": [
+      {
+        "title": "Higher risk of death in older people with dementia-related psychosis",
+        "text": "Older people with dementia who have lost touch with reality and who take antipsychotic medicines have a higher risk of death. Geodon is not approved to treat them."
+      }
+    ],
+    "getHelpNow": [
+      "Fainting, dizziness, or a pounding, fluttering, or changed heartbeat. These can be signs of a dangerous heart rhythm, which can cause sudden death. Contact your provider immediately.",
+      "Signs of serotonin syndrome: agitation, hallucinations, confusion, or coma; fast heartbeat or changing blood pressure; dizziness, sweating, flushing, or high body temperature; shaking, stiff or jerking muscles, or poor coordination; seizures; nausea, vomiting, or diarrhea. Contact your provider or go to the emergency room.",
+      "High fever, rigid muscles, confusion, an irregular pulse or blood pressure, fast heartbeat, or heavy sweating. These can be signs of neuroleptic malignant syndrome, which can be fatal. Get medical care right away.",
+      "Rash, blisters, mouth sores, peeling skin, target-like spots, fever, swollen glands, or signs of organ problems. These can be signs of a severe skin reaction (such as DRESS or Stevens-Johnson syndrome), which is sometimes fatal. Tell your provider immediately, at the earliest sign.",
+      "Spasm of the neck muscles, tightness in the throat, trouble swallowing or breathing, or the tongue sticking out. This muscle reaction can happen in the first few days of treatment. The risk is higher in males and younger people. Get medical care right away.",
+      "A painful or very long-lasting erection. A severe case may need surgery. Get medical care right away.",
+      "Signs of high blood sugar: being very thirsty or very hungry, urinating a lot, or feeling weak. Very high blood sugar can lead to ketoacidosis, coma, or death. Contact your provider.",
+      "Fever or other signs of infection. This can happen with a very low white blood cell count and needs prompt treatment. Tell your provider right away.",
+      "Thoughts of suicide or of hurting yourself. Suicide attempts are a risk with psychotic illness and bipolar disorder. Get help right away.",
+      "Taking too much. Call your provider or poison control right away, or go to the nearest emergency room."
+    ],
+    "common": [
+      "People with schizophrenia: sleepiness and respiratory infections (such as colds).",
+      "People with manic or mixed episodes of bipolar disorder: sleepiness, muscle stiffness, shaking, or other unusual movements, dizziness, restlessness, vision changes, weakness, and vomiting.",
+      "Adults may also have nausea or upset stomach, constipation, diarrhea, rash, or more coughing or a runny nose."
+    ],
+    "otherWarnings": [
+      "In older people with dementia, antipsychotic medicines have been linked to stroke and mini-stroke, including fatal stroke.",
+      "It can change the heart's electrical rhythm (QT prolongation), which raises the risk of a dangerous irregular heartbeat and sudden death.",
+      "It can cause serotonin syndrome, which can be life-threatening, even when taken alone, and the risk is higher with certain other medicines.",
+      "Neuroleptic malignant syndrome, a reaction that can be fatal, can happen.",
+      "Severe skin and whole-body reactions, including DRESS and Stevens-Johnson syndrome, can happen and are sometimes fatal.",
+      "It can cause tardive dyskinesia, which is uncontrolled movements that may not go away. Tell your provider if you have movements like these.",
+      "Medicines of this type can cause high blood sugar or diabetes, sometimes leading to ketoacidosis, coma, or death.",
+      "Medicines of this type can cause unhealthy changes in cholesterol and other blood fats.",
+      "It can cause weight gain, so your weight should be checked.",
+      "It can cause a rash or hives; tell your provider about any rash, because the medicine may need to be stopped.",
+      "It can lower blood pressure when you stand up, causing dizziness, a fast heartbeat, or fainting, especially early in treatment or when the dose goes up. Do not stand up too quickly.",
+      "Sleepiness and unsteadiness can lead to falls, broken bones, or other injuries.",
+      "Medicines of this type can lower white blood cell counts, sometimes fatally, so watch for fever or other signs of infection.",
+      "It can cause seizures.",
+      "Medicines of this type can cause trouble swallowing, which may let food or liquid get into the lungs.",
+      "It raises the hormone prolactin, which with other medicines of this kind has been linked to breast discharge or growth, missed periods, erection problems, and weaker bones.",
+      "It can affect judgment, thinking, and movement, so do not drive or use dangerous machinery until you know how it affects you.",
+      "It may cause painful, long-lasting erections.",
+      "It may make it hard for your body to cool down, so avoid high heat, humidity, and dehydration.",
+      "Suicide attempts are a risk with psychotic illness and bipolar disorder, so people at high risk need close supervision.",
+      "It has had little study in people with some other illnesses, including a recent heart attack or unstable heart disease, so caution is needed with heart patients.",
+      "Some people need blood tests for potassium and magnesium before and during treatment.",
+      "It has not been shown to be safe or effective for anyone under 18.",
+      "Do not change your dose or stop taking it without your provider's approval, even if you feel better. Take the capsules with food and swallow them whole."
+    ],
+    "doNotTakeIf": [
+      "You have ever had QT prolongation, including long QT syndrome from birth.",
+      "You recently had a heart attack.",
+      "You have heart failure that is not under control.",
+      "You have certain other heart rhythm problems. Ask your provider about yours.",
+      "You take another medicine that prolongs the QT interval. Examples: dofetilide, sotalol, quinidine and some other heart rhythm medicines, thioridazine, mesoridazine, chlorpromazine, pimozide, droperidol, moxifloxacin, gatifloxacin, sparfloxacin, halofantrine, mefloquine, pentamidine, arsenic trioxide, levomethadyl, dolasetron, probucol, and tacrolimus.",
+      "You are taking a monoamine oxidase inhibitor (MAOI), or stopped one within the past 14 days. This includes linezolid and methylene blue given by IV.",
+      "You are allergic to ziprasidone or any ingredient in Geodon.",
+      "You are an older person with psychosis related to dementia. Geodon is not approved for you."
+    ],
+    "tellProvider": [
+      "Long QT, irregular or slow heartbeat, recent heart attack, heart failure, or other heart disease, or a family history of heart disease.",
+      "Any past fainting or dizziness.",
+      "Low potassium or magnesium.",
+      "Diarrhea, vomiting, or another illness that makes you lose fluids, or starting a water pill (diuretic). Tell your provider when these start, because they can lower potassium.",
+      "Stroke or other blood vessel disease in the brain, low blood pressure, or dehydration.",
+      "Diabetes or risks for it, such as obesity or a family history.",
+      "A past low white blood cell count.",
+      "Seizures or Alzheimer's dementia.",
+      "Trouble swallowing.",
+      "Breast cancer.",
+      "Thoughts of suicide.",
+      "Any past drug abuse.",
+      "Any other illness, including liver or kidney disease.",
+      "Pregnancy or plans to become pregnant. Taking it in the last 3 months can cause abnormal movements or withdrawal symptoms in the newborn, such as shaking, stiff or limp muscles, unusual sleepiness, trouble breathing, or trouble feeding. Some babies needed a long hospital stay. Untreated illness also has serious risks for you, so talk with your provider before stopping. There is a pregnancy registry.",
+      "Breastfeeding or plans to breastfeed. It can pass into breast milk. Get medical care if your baby is very sleepy, irritable, feeding poorly, shaking, or moving in unusual ways.",
+      "Plans for pregnancy. It may reduce fertility in females; this effect is reversible.",
+      "If you exercise hard, are in extreme heat, or could become dehydrated.",
+      "Alcohol use. It is best to avoid alcohol while taking it.",
+      "All medicines and supplements you take.",
+      "Especially: any medicine that can affect heart rhythm, MAOIs, antidepressants (SSRIs, SNRIs, tricyclics), triptans, opioids such as fentanyl, tramadol, meperidine, or methadone, lithium, tryptophan, buspirone, amphetamines, St. John's wort, carbamazepine, ketoconazole, blood pressure medicines, water pills, levodopa or other dopamine medicines, anticholinergic medicines, and other medicines that affect the brain."
+    ]
+  },
+  "zolpidem": {
+    "labelName": "Ambien CR (zolpidem tartrate) extended-release tablets",
+    "labelDate": "2025-02-07",
+    "setId": "2d934da3-bd77-4470-e063-6294a90a64f5",
+    "boxedWarning": [
+      {
+        "title": "Complex sleep behaviors",
+        "text": "After taking this medicine, you may sleep-walk, sleep-drive, or do other things while not fully awake. You may not remember them. Some of these events have caused serious injury and death. They can happen after the first dose or any later dose, with or without alcohol or other medicines that make you sleepy. Stop taking it and tell your provider right away if you find out you have done something like this."
+      }
+    ],
+    "getHelpNow": [
+      "You learn that you walked, drove, made or ate food, talked on the phone, had sex, or did anything else while not fully awake. Stop taking the medicine and tell your provider right away.",
+      "Swelling of the tongue or throat, trouble breathing, throat closing, or nausea and vomiting. These can be signs of a severe allergic reaction that can be fatal. Get emergency medical help.",
+      "Breathing problems. Call your provider or get emergency medical help right away.",
+      "Thoughts of suicide or dying, or depression that gets worse. Call your provider right away.",
+      "New changes in thinking or behavior, such as confusion, hallucinations, agitation, aggression, or acting strangely. These need to be checked by a provider immediately.",
+      "Taking too much. An overdose can cause coma, heart or breathing problems, or death. Call your provider or go to the nearest emergency room right away."
+    ],
+    "common": [
+      "Headache.",
+      "Sleepiness the next day.",
+      "Dizziness."
+    ],
+    "otherWarnings": [
+      "You can still be impaired the next day, even if you feel fully awake, so be very careful and do not drive or do things that need full alertness the morning after. The medicine leaves the body more slowly in women than in men.",
+      "Take it only right before bed and only when you can stay in bed a full 7 to 8 hours. Swallow the tablet whole. Do not divide, crush, or chew it.",
+      "Do not take it if you drank alcohol that evening or before bed.",
+      "Taking it with other medicines that cause sleepiness, including other zolpidem products, can make sleepiness and impairment much worse.",
+      "Sleepiness and dizziness raise the risk of falls, especially in older people.",
+      "Tell your provider if sleep problems get worse or do not improve within 7 to 10 days, because another illness may be the cause.",
+      "Severe allergic reactions with swelling can happen, and anyone who has had this swelling should never take zolpidem again.",
+      "Unusual thoughts and behavior can happen, including being less inhibited, aggression, agitation, feeling detached from yourself, and seeing or hearing things that are not there.",
+      "Depression can get worse, and suicidal thoughts and actions, including suicide, have happened.",
+      "It can slow or weaken breathing, especially in people with lung problems or sleep apnea, or who take opioids. Do not take it with opioids unless a provider is supervising you.",
+      "In people with severe liver disease, it can cause a brain problem called hepatic encephalopathy, so they should avoid it.",
+      "Stopping suddenly can cause withdrawal symptoms that can be serious, including cramps, vomiting, sweating, shakiness, seizures, and confusion, so talk with your provider about stopping slowly.",
+      "It can be abused or lead to dependence, so it is meant for short-term use. The risk goes up with higher doses, longer use, or a history of alcohol or drug abuse. Do not raise your dose on your own.",
+      "It is not recommended for anyone under 18. Some children in a study had hallucinations.",
+      "Never give it to anyone else, because it can harm them or cause death. Keep it in a safe place."
+    ],
+    "doNotTakeIf": [
+      "You have ever had a complex sleep behavior after taking Ambien CR.",
+      "You are allergic to zolpidem or any ingredient in Ambien CR."
+    ],
+    "tellProvider": [
+      "Depression, mental illness, or suicidal thoughts or actions.",
+      "Any past drug or alcohol abuse or addiction.",
+      "Kidney or liver disease.",
+      "Lung disease, breathing problems, sleep apnea, or myasthenia gravis.",
+      "Pregnancy or plans to become pregnant. Taking it in the last 3 months of pregnancy may harm the baby. The newborn may have breathing problems, sleepiness, or low muscle tone, and some babies have needed a breathing machine. Watch your newborn for these signs.",
+      "Breastfeeding or plans to breastfeed. It passes into breast milk. Get medical care right away if your baby is more sleepy than usual, has trouble breathing, or is limp. Ask your provider if you should pump and throw away your milk during treatment and for 23 hours after a dose.",
+      "Whether you drink alcohol.",
+      "All medicines you take, including over-the-counter medicines, vitamins, and herbal supplements.",
+      "Especially: opioids, benzodiazepines, other sleep medicines, anything that makes you sleepy or affects breathing, tricyclic antidepressants such as imipramine, sertraline, fluoxetine, chlorpromazine, ketoconazole, rifampin, and St. John's wort."
+    ]
+  }
+}

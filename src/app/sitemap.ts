@@ -44,7 +44,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   serviceRoutes.push("/conditions", ...conditionPages.map((c) => `/conditions/${c.slug}`));
   serviceRoutes.push(
     "/medication-side-effects/quick-medication-fact-sheet",
-    ...medications.map((m) => `/medication-side-effects/${m.slug}`)
+    // Only reviewed sheets: our own drafts are marked noindex.
+    ...medications.filter((m) => m.licensedSheet).map((m) => `/medication-side-effects/${m.slug}`)
   );
   for (const a of publishedArticles) serviceRoutes.push(`/learn/${a.slug}`);
 
