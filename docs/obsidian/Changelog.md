@@ -14,6 +14,13 @@ Reconstructed from `git log`. The repository currently has a single commit —
 this appears to be a fresh/squashed history rather than the full development
 record.
 
+## 2026-12-23 — Medication pages replace the PDFs (branch `feat/individual-therapy-page`, not yet published)
+
+- Each of the 29 medications has a web page at `/medication-side-effects/<slug>`, plus one for the Quick Medication Fact Sheet. The site no longer links to any medication PDF, so the old `/wp-content/` files are not needed for the domain move.
+- Word for word: the KHS Quick Medication Fact Sheet, and the AAPP/NAMI sheets for atomoxetine and escitalopram (CC BY-ND 4.0, complete and with attribution). Text is in `src/lib/content/medication-sheets.ts`.
+- The other 27 show only our own summaries and a MedlinePlus link. Their verbatim sheets await the authors' permission (Rajnish Mago MD / Simple and Practical Medical Education; the source of the gabapentin sheet is unknown).
+- Open: the summaries still need clinical review.
+
 ## 2026-12-23 — Facts and content matched to the live site (`8b0dd3c`, `041b72e`)
 
 - Medicaid only (no self-pay); PRP needs a treating clinician's referral; each office has its own phone; clinicians match the live team page (20).

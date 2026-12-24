@@ -41,7 +41,9 @@ See also: [[Project]], [[Architecture]]
   form field labels) remain English-only
 - **Medication side effects content** (`/medication-side-effects`): freshly
   authored from general public medical knowledge, not sourced from the
-  original KHS patient handout PDFs — needs clinical staff review
+  original KHS patient handout PDFs — needs clinical staff review. One page per
+  medication; atomoxetine, escitalopram and the Quick Medication Fact Sheet
+  show the full original text
 
 ## Planned / not started
 

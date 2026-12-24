@@ -4,6 +4,7 @@ import { publishedArticles } from "@/lib/content/learn";
 import { conditionPages } from "@/lib/content/conditions";
 import { screeners } from "@/lib/content/screeners";
 import { allNews } from "@/lib/content/news";
+import { medications } from "@/lib/content/medications";
 
 const baseUrl = "https://www.khsystems.org";
 
@@ -41,6 +42,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   serviceRoutes.push("/learn/check-in", ...screeners.map((s) => `/learn/check-in/${s.slug}`));
   serviceRoutes.push("/learn/news", ...allNews.map((n) => `/learn/news/${n.slug}`));
   serviceRoutes.push("/conditions", ...conditionPages.map((c) => `/conditions/${c.slug}`));
+  serviceRoutes.push(
+    "/medication-side-effects/quick-medication-fact-sheet",
+    ...medications.map((m) => `/medication-side-effects/${m.slug}`)
+  );
   for (const a of publishedArticles) serviceRoutes.push(`/learn/${a.slug}`);
 
   // Content here is static/hand-authored (no CMS timestamps to draw on),

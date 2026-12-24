@@ -42,7 +42,9 @@ The `/medication-side-effects` page content was written from general public
 medical knowledge for this rebuild rather than sourced from the original KHS
 patient handout PDFs (which weren't available during migration). This is
 flagged in the README as needing clinical review before being treated as
-authoritative.
+authoritative. Since 2026-12-23 three sheets are shown word for word (KHS's own
+fact sheet, and the openly licensed atomoxetine and escitalopram sheets); the
+rest stay as our own summaries until their authors give permission.
 
 ## Client testimonial and mission statement left untranslated
 
