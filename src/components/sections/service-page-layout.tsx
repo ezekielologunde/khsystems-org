@@ -324,7 +324,7 @@ export function ServicePageLayout({ service }: { service: ServicePageContent }) 
         </p>
       </PageHero>
 
-      <Section className="bg-muted py-8 sm:py-10">
+      <Section className="py-8 sm:py-10">
         <h2 className="mb-3 text-lg font-bold">Maryland Medicaid plans we accept</h2>
         <PlanMarquee />
       </Section>

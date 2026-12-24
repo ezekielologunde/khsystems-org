@@ -2,7 +2,7 @@
 project: khsystems-org
 type: changelog
 status: active
-last_updated: 2026-08-22
+last_updated: 2026-12-23
 tags: [project/khsystems-org]
 ---
 
@@ -13,6 +13,13 @@ See also: [[Project]], [[Decisions]]
 Reconstructed from `git log`. The repository currently has a single commit —
 this appears to be a fresh/squashed history rather than the full development
 record.
+
+## 2026-12-23 — Service pages and plan logos (branch `feat/individual-therapy-page`, not yet published)
+
+- All nine service pages use one layout (`service-page-layout.tsx`); their content lives in `src/lib/content/services.ts`.
+- Accepted plans move across those pages and `/services`, with a pause button. Logos are in `public/images/plans/`, each from the plan's own website. UnitedHealthcare shows as text (file not yet saved).
+- Corrected two plan names: UnitedHealthcare Community Plan, Wellpoint Maryland.
+- Open: KHS to confirm it may show the plans' logos; check Priority Partners' enrollment status.
 
 ## 2026 — Initial commit
 
