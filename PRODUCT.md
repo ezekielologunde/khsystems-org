@@ -11,7 +11,7 @@ brand
 ## Product Purpose
 Public website for King Health Systems, Inc., a licensed Adult and Child Outpatient Mental Health Clinic and PRP (Maryland Department of Health OHCQ), CARF-accredited. Goal: a visitor knows within seconds that this is a Medicaid-accepting clinic near them, and can call or request an appointment with one tap. Secondary: build trust (real clinicians, accreditation) and bring in search traffic through the Learn section (articles, news, PHQ-9 and GAD-7 check-ins).
 
-Verified facts only: accepts Maryland Medicaid only; phone 410-578-4340; offices in Baltimore, Laurel, and Cockeysville; Monday to Friday, 9 AM to 5 PM; in-office, at-home, and telehealth care.
+Verified facts only: accepts Maryland Medicaid only; new-client phone 443-689-1100 (offices have their own numbers, see `company.ts`); offices in Baltimore, Laurel, and Cockeysville; Monday to Friday, 9 AM to 5 PM; in-office, at-home, and telehealth care.
 
 ## Brand Personality
 Warm, steady, plain-spoken. A trusted neighbor who is also a licensed professional. Dignified, never clinical-cold, never cutesy.

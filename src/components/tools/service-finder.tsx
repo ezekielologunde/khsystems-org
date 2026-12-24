@@ -34,7 +34,7 @@ function suggest(who: string, need: string): Pick[] {
     out.push({
       title: "Psychiatric rehabilitation (PRP)",
       href: "/services/psychiatric-rehabilitation",
-      why: "Skills and support for daily life, goals and recovery.",
+      why: "Skills and support for daily life, goals and recovery. Your mental health clinician must refer you.",
     });
   if (who === "family")
     out.push({

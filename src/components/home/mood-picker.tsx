@@ -62,7 +62,7 @@ const MOODS: Mood[] = [
   {
     id: "daily",
     label: "Stuck with daily life",
-    intro: "Skills and steady support for day-to-day life and goals.",
+    intro: "Skills and steady support for day-to-day life and goals. PRP needs a referral from your mental health clinician.",
     picks: [{ title: "Psychiatric rehabilitation (PRP)", href: "/services/psychiatric-rehabilitation" }],
   },
   {

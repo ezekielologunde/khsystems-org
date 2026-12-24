@@ -4,8 +4,9 @@ export const company = {
   tagline: "Serving the Mental Health Needs",
   mission:
     "Our mission is to provide culturally sensitive, high-quality mental health services to children, adolescents, adults and their families in order to empower healthy people in a strong community.",
-  phone: "410-578-4340",
-  phoneHref: "tel:+14105784340",
+  /** New-client line, answered at the Cockeysville office. Each office also has its own number below. */
+  phone: "443-689-1100",
+  phoneHref: "tel:+14436891100",
   fax: "410-578-4342",
   email: "admin@kinghealthsystems.org",
   hours: "Monday - Friday, 9:00 AM - 5:00 PM",
@@ -24,17 +25,21 @@ export type Office = {
   state: string;
   zip: string;
   mapQuery: string;
+  phone: string;
+  phoneHref: string;
 };
 
 export const offices: Office[] = [
   {
     id: "baltimore",
-    name: "Baltimore Office",
+    name: "Baltimore Office (Main)",
     addressLines: ["3502 West Rogers Avenue, Ste. 1"],
     city: "Baltimore",
     state: "MD",
     zip: "21215",
     mapQuery: "3502 West Rogers Avenue, Ste. 1, Baltimore, MD 21215",
+    phone: "410-578-4340",
+    phoneHref: "tel:+14105784340",
   },
   {
     id: "laurel",
@@ -47,6 +52,8 @@ export const offices: Office[] = [
     state: "MD",
     zip: "20707",
     mapQuery: "14201 Laurel Park Drive, Suite 206, Laurel, MD 20707",
+    phone: "301-725-5464",
+    phoneHref: "tel:+13017255464",
   },
   {
     id: "cockeysville",
@@ -56,6 +63,8 @@ export const offices: Office[] = [
     state: "MD",
     zip: "21030",
     mapQuery: "10400 Ridgland Rd, Suite 3, Cockeysville, MD 21030",
+    phone: "443-689-1100",
+    phoneHref: "tel:+14436891100",
   },
 ];
 

@@ -1,3 +1,5 @@
+import { company } from "@/lib/content/company";
+
 /**
  * Short captioned video. Loads nothing until the visitor presses play
  * (preload="none"), has a poster and a captions track, and is never autoplayed.
@@ -29,7 +31,7 @@ export function IntroVideo({
       >
         <source src={src} type="video/mp4" />
         <track kind="captions" src={captions} srcLang="en" label="English" default />
-        Your browser does not support video. Call 410-578-4340 to talk with our team.
+        Your browser does not support video. Call {company.phone} to talk with our team.
       </video>
       <figcaption className="px-4 py-3 text-xs text-secondary-foreground/80">
         Music: &ldquo;Carefree&rdquo; by Kevin MacLeod (

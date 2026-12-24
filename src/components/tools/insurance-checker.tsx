@@ -53,8 +53,8 @@ export function InsuranceChecker() {
             <>
               <p className="text-lg font-bold">We accept Maryland Medicaid only.</p>
               <p className="mt-2">
-                King Health Systems does not bill other insurance. If you need help right now, call
-                or text 988.
+                We do not accept self-pay or private insurance. If you need help right now, call or
+                text 988.
               </p>
             </>
           ) : choice === OTHER ? (

@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 const STEPS = [
   {
     t: "You reach out",
-    d: `Call ${company.phone}, request an appointment online, or have a provider send a referral. No referral from a primary care doctor is required. We confirm your Maryland Medicaid coverage with you.`,
+    d: `Call ${company.phone}, request an appointment online, or have someone send a referral. Outpatient care does not need a doctor's referral. Psychiatric rehabilitation (PRP) needs one from the mental health clinician who treats you. We confirm your Maryland Medicaid coverage with you.`,
   },
   {
     t: "Your assessment",

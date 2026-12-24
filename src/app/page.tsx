@@ -83,7 +83,7 @@ const QUICK_LINKS = [
 const STEPS = [
   {
     title: "You reach out",
-    body: "Call, or request an appointment online. A referral from a provider works too. We confirm your Maryland Medicaid coverage with you.",
+    body: "For outpatient care, call or request an appointment online. Psychiatric rehabilitation (PRP) starts with a referral from your mental health clinician. We confirm your Maryland Medicaid coverage with you.",
     image: "/images/stock/stock-video.jpg",
     alt: "A laptop on a glass table showing a video call",
   },
@@ -230,6 +230,13 @@ export default async function HomePage() {
                       </span>
                     </span>
                   </Link>
+                  <a
+                    href={o.phoneHref}
+                    aria-label={`Call the ${o.city} office at ${o.phone}`}
+                    className="ml-8 inline-block py-1 text-sm font-semibold hover:underline"
+                  >
+                    {o.phone}
+                  </a>
                 </li>
               ))}
             </ul>

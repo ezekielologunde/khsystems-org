@@ -157,12 +157,15 @@ export async function Footer() {
 
           <ul className="grid gap-4 sm:grid-cols-3">
             {offices.map((office) => (
-              <li key={office.id}>
+              <li
+                key={office.id}
+                className="rounded-2xl bg-white/5 p-4 ring-1 ring-white/10 transition-colors hover:bg-white/10"
+              >
                 <a
                   href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(office.mapQuery)}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex h-full items-start gap-3 rounded-2xl bg-white/5 p-4 ring-1 ring-white/10 transition-colors hover:bg-white/10"
+                  className="group flex items-start gap-3"
                 >
                   <MapPin className="mt-0.5 size-5 shrink-0 text-accent-yellow" aria-hidden />
                   <span className="text-sm leading-snug">
@@ -171,6 +174,13 @@ export async function Footer() {
                       {office.addressLines.join(", ")}, {office.city}, {office.state} {office.zip}
                     </span>
                   </span>
+                </a>
+                <a
+                  href={office.phoneHref}
+                  aria-label={`Call the ${office.city} office at ${office.phone}`}
+                  className="ml-8 mt-1 inline-block py-1 text-sm font-semibold hover:underline"
+                >
+                  {office.phone}
                 </a>
               </li>
             ))}

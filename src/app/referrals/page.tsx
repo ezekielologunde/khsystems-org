@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/referrals" },
   title: "Referrals",
   description:
-    "Submit an OMHC or PRP referral to King Health Systems, Inc.",
+    "Refer yourself or someone else for outpatient care, or refer your client to PRP as their treating clinician, at King Health Systems, Inc.",
 };
 
 export default function ReferralsPage() {
@@ -23,6 +23,22 @@ export default function ReferralsPage() {
       />
       <Section>
         <FadeIn className="mx-auto max-w-2xl">
+          <dl className="mb-8 space-y-4 rounded-lg border border-border bg-muted p-6">
+            <div>
+              <dt className="font-bold">Outpatient Mental Health Clinic (OMHC)</dt>
+              <dd className="mt-1 text-foreground/80">
+                Refer yourself, or make a referral on someone else&apos;s behalf.
+              </dd>
+            </div>
+            <div>
+              <dt className="font-bold">Psychiatric Rehabilitation Program (PRP)</dt>
+              <dd className="mt-1 text-foreground/80">
+                A clinician referral is required. It must come from a licensed mental health
+                clinician with an established clinical relationship with the client. We review
+                eligibility, clinical need, and authorization as part of the referral.
+              </dd>
+            </div>
+          </dl>
           <ReferralForm />
         </FadeIn>
       </Section>

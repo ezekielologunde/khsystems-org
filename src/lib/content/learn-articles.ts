@@ -70,7 +70,7 @@ export const learnArticles: LearnArticle[] = [
         "a": "They are plain-language judgments for each topic, from descriptive, limited and emerging to insufficient. They are not a formal grade."
       }
     ],
-    "whenToGetHelp": "If you or someone you know is in crisis or thinking about suicide, call or text 988 right away, any time of day. If it is an emergency, call 911. If you are looking for ongoing outpatient mental health care, King Health Systems accepts Maryland Medicaid only. You can call 410-578-4340 with questions. Offices are in Baltimore, Laurel and Cockeysville, open Monday to Friday, 9 a.m. to 5 p.m.",
+    "whenToGetHelp": "If you or someone you know is in crisis or thinking about suicide, call or text 988 right away, any time of day. If it is an emergency, call 911. If you are looking for ongoing outpatient mental health care, King Health Systems accepts Maryland Medicaid only. You can call 443-689-1100 with questions. Offices are in Baltimore, Laurel and Cockeysville, open Monday to Friday, 9 a.m. to 5 p.m.",
     "sources": [
       {
         "title": "Guideline adherence in depression outcome measurement: a retrospective cohort study from Swedish psychiatric outpatient care",
@@ -176,7 +176,7 @@ export const learnArticles: LearnArticle[] = [
         "a": "The American Academy of Pediatrics recommends ongoing check-ins instead of one big talk. It suggests making it safe to share without judgment, listening more than you speak, and starting with specific, fair observations rather than accusations. If your teen does not want to talk, it suggests trying again in a few days."
       }
     ],
-    "whenToGetHelp": "If you or someone you know is thinking about suicide, call or text 988, the Suicide & Crisis Lifeline, at any hour. It is free and confidential. If your child or teen is in immediate danger, call 911 or go to the nearest emergency room. The American Academy of Pediatrics says suicidal thoughts or actions should never be ignored, and that a parent whose teen is thinking about suicide but is not in crisis should contact the teen's pediatrician or mental health provider right away. Any talk of suicide or self-harm should be taken seriously. For other concerns, such as withdrawal, substance use, or sadness or irritability that does not lift, talk with a doctor or mental health professional. King Health Systems accepts Maryland Medicaid only. You can call 410-578-4340, Monday to Friday, 9 a.m. to 5 p.m. Offices are in Baltimore, Laurel, and Cockeysville.",
+    "whenToGetHelp": "If you or someone you know is thinking about suicide, call or text 988, the Suicide & Crisis Lifeline, at any hour. It is free and confidential. If your child or teen is in immediate danger, call 911 or go to the nearest emergency room. The American Academy of Pediatrics says suicidal thoughts or actions should never be ignored, and that a parent whose teen is thinking about suicide but is not in crisis should contact the teen's pediatrician or mental health provider right away. Any talk of suicide or self-harm should be taken seriously. For other concerns, such as withdrawal, substance use, or sadness or irritability that does not lift, talk with a doctor or mental health professional. King Health Systems accepts Maryland Medicaid only. You can call 443-689-1100, Monday to Friday, 9 a.m. to 5 p.m. Offices are in Baltimore, Laurel, and Cockeysville.",
     "sources": [
       {
         "title": "CDC Data Show Encouraging Progress in Youth Health",
@@ -303,7 +303,7 @@ export const learnArticles: LearnArticle[] = [
         "a": "The research does not say that. A review of 29 studies found improvements in several outcomes, and the authors say digital peer support may be considered as an add-on to usual care. Longer-term benefits still need to be clarified."
       }
     ],
-    "whenToGetHelp": "If you or someone you know is thinking about suicide or is in emotional crisis, call or text 988 right away, any time of day. If there is immediate danger, call 911. If loneliness, low mood or worry is making daily life harder and you would like to talk with a professional, King Health Systems may be able to help. King Health Systems accepts Maryland Medicaid only. You can call 410-578-4340 to ask about getting started. Offices are in Baltimore, Laurel and Cockeysville, open Monday to Friday, 9 a.m. to 5 p.m.",
+    "whenToGetHelp": "If you or someone you know is thinking about suicide or is in emotional crisis, call or text 988 right away, any time of day. If there is immediate danger, call 911. If loneliness, low mood or worry is making daily life harder and you would like to talk with a professional, King Health Systems may be able to help. King Health Systems accepts Maryland Medicaid only. You can call 443-689-1100 to ask about getting started. Offices are in Baltimore, Laurel and Cockeysville, open Monday to Friday, 9 a.m. to 5 p.m.",
     "sources": [
       {
         "title": "Social connection linked to improved health and reduced risk of early death",
@@ -416,7 +416,7 @@ export const learnArticles: LearnArticle[] = [
         "a": "No. Research on supported employment, including IPS, describes results for groups. People in these programs were more likely to get regular jobs than people in other programs, but most of the systematic reviews were rated critically low or low in quality, and the results cannot predict one person's outcome."
       }
     ],
-    "whenToGetHelp": "If you or someone you know is in crisis or thinking about suicide, call or text 988 right away. If there is immediate danger, call 911. For ongoing mental health support, King Health Systems accepts Maryland Medicaid only. You can call 410-578-4340, Monday to Friday, 9 a.m. to 5 p.m. Offices are in Baltimore, Laurel and Cockeysville.",
+    "whenToGetHelp": "If you or someone you know is in crisis or thinking about suicide, call or text 988 right away. If there is immediate danger, call 911. For ongoing mental health support, King Health Systems accepts Maryland Medicaid only. You can call 443-689-1100, Monday to Friday, 9 a.m. to 5 p.m. Offices are in Baltimore, Laurel and Cockeysville.",
     "sources": [
       {
         "title": "Barriers and facilitators of employment in severe mental illness: an umbrella review",
@@ -533,7 +533,7 @@ export const learnArticles: LearnArticle[] = [
         "a": "According to MDH's behavioral health page and its 2025 report to lawmakers, Carelon Behavioral Health does. It took over from Optum, whose contract ended December 31, 2024."
       }
     ],
-    "whenToGetHelp": "If you or someone you know is in crisis or thinking about suicide, call or text 988 right away, any time of day. If there is immediate danger, call 911. 988 can help while you wait for a first appointment. About King Health Systems: King Health Systems accepts Maryland Medicaid only. It does not take self-pay or private insurance. You can call 410-578-4340 with questions about getting started. Offices are in Baltimore, Laurel, and Cockeysville, open Monday to Friday, 9 a.m. to 5 p.m.",
+    "whenToGetHelp": "If you or someone you know is in crisis or thinking about suicide, call or text 988 right away, any time of day. If there is immediate danger, call 911. 988 can help while you wait for a first appointment. About King Health Systems: King Health Systems accepts Maryland Medicaid only. It does not take self-pay or private insurance. You can call 443-689-1100 with questions about getting started. Offices are in Baltimore, Laurel, and Cockeysville, open Monday to Friday, 9 a.m. to 5 p.m.",
     "sources": [
       {
         "title": "Behavioral Health Coverage (HealthChoice)",

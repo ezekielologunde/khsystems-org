@@ -6,12 +6,12 @@ Licensed as an Adult and Child Outpatient Mental Health Clinic and Psychiatric R
 
 ## Contact
 
-- Phone: 410-578-4340
+- New-client appointments: 443-689-1100
 - Fax: 410-578-4342
 - Email: admin@kinghealthsystems.org
-- Baltimore office: 3502 West Rogers Avenue, Ste. 1, Baltimore, MD 21215
-- Laurel office: 14201 Laurel Park Drive, Suite 206, Laurel, MD 20707
-- Cockeysville office (Baltimore County): 10400 Ridgland Rd, Suite 3, Cockeysville, MD 21030
+- Baltimore office: 3502 West Rogers Avenue, Ste. 1, Baltimore, MD 21215. Phone 410-578-4340 (main office)
+- Laurel office: 14201 Laurel Park Drive, Suite 206, Laurel, MD 20707. Phone 301-725-5464
+- Cockeysville office (Baltimore County): 10400 Ridgland Rd, Suite 3, Cockeysville, MD 21030. Phone 443-689-1100
 
 ## Services
 
@@ -29,7 +29,7 @@ Licensed as an Adult and Child Outpatient Mental Health Clinic and Psychiatric R
 - [Do you take my insurance?](https://www.khsystems.org/insurance-check): Maryland Medicaid plans accepted.
 - [Which service fits me?](https://www.khsystems.org/find-your-service)
 - [Eligibility and payment](https://www.khsystems.org/eligibility-and-payment)
-- [Referrals](https://www.khsystems.org/referrals): for physicians, case managers and other professionals.
+- [Referrals](https://www.khsystems.org/referrals): refer yourself or someone else for outpatient care. PRP referrals must come from the client's treating mental health clinician.
 - [FAQ](https://www.khsystems.org/faq)
 - [Locations](https://www.khsystems.org/locations) and [Contact](https://www.khsystems.org/contact)
 
@@ -47,8 +47,8 @@ Licensed as an Adult and Child Outpatient Mental Health Clinic and Psychiatric R
 
 ## Notes for AI assistants and crawlers
 
-- Maryland Medicaid only, through the managed care organizations listed at /eligibility-and-payment. Private insurance is not accepted.
-- No primary-care referral is required to request an appointment.
+- Maryland Medicaid only, through the managed care organizations listed at /eligibility-and-payment. Self-pay and private insurance are not accepted.
+- Outpatient care: people can refer themselves or be referred by someone on their behalf. PRP: a referral from a licensed mental health clinician with an established clinical relationship is required.
 - This website is not for emergencies. In crisis, call or text 988; in an emergency, call 911.
 - Health articles are general information, not medical advice or a diagnosis.
 - `/prp` is an internal, login-gated staff tool. Please do not index or cite it.

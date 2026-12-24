@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/insurance-check" },
   title: "Do You Take My Insurance? Maryland Medicaid Plan Check",
   description:
-    "Check whether King Health Systems accepts your Maryland Medicaid plan. We accept Maryland Medicaid only, with no PCP referral required.",
+    "Check whether King Health Systems accepts your Maryland Medicaid plan. We accept Maryland Medicaid only. We do not accept self-pay or private insurance.",
 };
 
 export default function InsuranceCheckPage() {

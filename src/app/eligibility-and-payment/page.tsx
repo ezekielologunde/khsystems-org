@@ -9,35 +9,47 @@ import { Badge } from "@/components/ui/badge";
 import { Section } from "@/components/layout/section";
 import { PageHero } from "@/components/sections/page-hero";
 import { FadeIn } from "@/components/sections/fade-in";
-import { managedCareOrganizations } from "@/lib/content/company";
+import { company, managedCareOrganizations } from "@/lib/content/company";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/eligibility-and-payment" },
   title: "Eligibility and Payment",
   description:
-    "King Health Systems, Inc. accepts Maryland Medicaid only, with no PCP referral required. We do not currently accept private insurance.",
+    "King Health Systems, Inc. accepts Maryland Medicaid only. We do not accept self-pay or private insurance. How to start outpatient care or PRP.",
 };
+
+/** Shown after a plan name, for members whose card still has the old one. */
+const PLAN_NOTES: Record<string, string> = { "Wellpoint Maryland": "Formerly Amerigroup" };
 
 const faqs = [
   {
     question: "Who is eligible for services?",
     answer:
-      "All children, adolescents, and adults with mental health needs who currently have active Maryland Medicaid are eligible. Clients without Medicaid may be seen on a self-pay basis (see payment methods below).",
+      "Our services are available to children, adolescents, and adults with mental health needs who have Maryland Medicaid. The Psychiatric Rehabilitation Program (PRP) also requires a clinician referral and authorization.",
   },
   {
     question: "What insurance is accepted?",
     answer:
-      "We accept Maryland Medicaid through all major managed care organizations, at no cost to the client and with no PCP referral required. Please note that we do not currently accept any private insurance.",
+      "We accept Maryland Medicaid through all major managed care organizations, at no cost to the client. We do not accept self-pay or private insurance.",
   },
   {
-    question: "How can I pay out of pocket?",
+    question: "Can I pay for services myself?",
     answer:
-      "We do not accept debit or credit cards for self-pay clients. Accepted payment methods for out-of-pocket services are cash, money order, or check.",
+      "No. We accept Medicaid only and do not accept self-pay. If you have Maryland Medicaid, our team can help verify your eligibility for the service you need.",
   },
   {
-    question: "How is payment handled for Medicaid clients?",
+    question: "How is payment handled?",
     answer:
       "King Health Systems, Inc. bills Medicaid directly on your behalf and handles all prior authorization and billing paperwork, so you don't have to.",
+  },
+  {
+    question: "How do I start outpatient care (OMHC)?",
+    answer: `You may refer yourself for outpatient mental health services or have someone make a referral on your behalf. Call ${company.phone}, request an appointment, or use our Referrals form. We review your needs and Medicaid eligibility with you.`,
+  },
+  {
+    question: "How do I start psychiatric rehabilitation (PRP)?",
+    answer:
+      "A clinician referral is required. Ask your treating mental health clinician to complete the PRP referral form and provide the supporting clinical information. We review eligibility, clinical need, and required authorization as part of the referral.",
   },
 ];
 
@@ -75,7 +87,7 @@ export default function EligibilityAndPaymentPage() {
               <div className="mt-4 flex flex-wrap gap-2">
                 {managedCareOrganizations.map((mco) => (
                   <Badge key={mco} variant="secondary">
-                    {mco}
+                    {PLAN_NOTES[mco] ? `${mco} (${PLAN_NOTES[mco]})` : mco}
                   </Badge>
                 ))}
               </div>

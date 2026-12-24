@@ -20,6 +20,7 @@ const LINK =
 /** Every service page. A section shows only when the service has content for it. */
 export function ServicePageLayout({ service }: { service: ServicePageContent }) {
   const path = `/services/${service.slug}`;
+  const cta = service.cta ?? { label: "Request an appointment", href: "/appointments" };
   const therapists = service.therapists
     ? clinicians.filter((c) => c.photo && service.therapists!.test(c.focus))
     : [];
@@ -255,12 +256,16 @@ export function ServicePageLayout({ service }: { service: ServicePageContent }) 
                   ))}
                   {o.city}, {o.state} {o.zip}
                 </address>
+                <a href={o.phoneHref} aria-label={`Call the ${o.city} office at ${o.phone}`} className={`mt-2 ${LINK}`}>
+                  {o.phone}
+                </a>
+                <br />
                 <a
                   href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(o.mapQuery)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`Get directions to the ${o.city} office (opens in a new tab)`}
-                  className={`mt-2 ${LINK}`}
+                  className={LINK}
                 >
                   Get directions
                 </a>
@@ -298,11 +303,11 @@ export function ServicePageLayout({ service }: { service: ServicePageContent }) 
       >
         <div className="mt-8 flex flex-wrap gap-3">
           <Button
-            render={<Link href="/appointments" />}
+            render={<Link href={cta.href} />}
             size="lg"
             className="h-12 bg-accent-yellow px-6 text-base font-bold text-accent-yellow-foreground hover:bg-accent-yellow/90"
           >
-            Request an appointment
+            {cta.label}
           </Button>
           <Button
             render={<a href={company.phoneHref} />}

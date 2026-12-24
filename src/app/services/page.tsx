@@ -29,7 +29,7 @@ export default function ServicesPage() {
       <PageHero
         eyebrow="What We Offer"
         title="Our Services"
-        description="Eligibility is determined through an evaluation or a referral from a physician or agency. We accept Maryland Medicaid only, with no PCP referral required."
+        description="You can refer yourself for outpatient care. Psychiatric rehabilitation (PRP) requires a referral from your treating mental health clinician. We accept Maryland Medicaid only."
         image="/images/bento-compassionate-care.jpg"
         imageAlt="Two people holding hands in a supportive gesture"
       />

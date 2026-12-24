@@ -18,7 +18,7 @@ export function OrganizationStructuredData() {
     department: offices.map((office) => ({
       "@type": "MedicalClinic",
       name: office.name,
-      telephone: company.phone,
+      telephone: office.phone,
       openingHours: "Mo-Fr 09:00-17:00",
       hasMap: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(office.mapQuery)}`,
       address: {

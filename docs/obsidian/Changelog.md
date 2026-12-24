@@ -14,6 +14,14 @@ Reconstructed from `git log`. The repository currently has a single commit —
 this appears to be a fresh/squashed history rather than the full development
 record.
 
+## 2026-12-23 — Facts matched to the live site (branch `feat/individual-therapy-page`, not yet published)
+
+- Payment: Medicaid only. Self-pay and private insurance are not accepted; the cash, check and money order wording is gone.
+- PRP needs a referral from the client's treating mental health clinician. Outpatient care takes self-referrals.
+- `company.phone` is the new-client line, 443-689-1100. Each office in `company.ts` has its own number.
+- Clinicians match the live team page: 20 people. New clinicians have no photo.
+- Open: the two intro videos still show 410-578-4340 on screen (now the Baltimore office number), so their captions do too.
+
 ## 2026-12-23 — Service pages and plan logos (branch `feat/individual-therapy-page`, not yet published)
 
 - All nine service pages use one layout (`service-page-layout.tsx`); their content lives in `src/lib/content/services.ts`.

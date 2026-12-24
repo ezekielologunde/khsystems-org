@@ -29,10 +29,19 @@ export default function ContactPage() {
           <FadeIn>
             <Card>
               <CardContent className="space-y-4 pt-6 text-sm">
-                <a href={company.phoneHref} className="flex items-center gap-2 hover:underline">
-                  <Phone className="size-4 text-primary" aria-hidden />
-                  {company.phone}
-                </a>
+                <div>
+                  <h2 className="text-base font-bold">New-client appointments and authorizations</h2>
+                  <p className="mt-1 text-muted-foreground">
+                    Call Brooke-Lynn at our Cockeysville office to get started.
+                  </p>
+                  <a
+                    href={company.phoneHref}
+                    className="mt-2 flex items-center gap-2 font-semibold hover:underline"
+                  >
+                    <Phone className="size-4 text-primary" aria-hidden />
+                    {company.phone}
+                  </a>
+                </div>
                 <a
                   href={`mailto:${company.email}`}
                   className="flex items-center gap-2 hover:underline"
@@ -48,6 +57,14 @@ export default function ContactPage() {
                       <br />
                       {office.addressLines.join(", ")}, {office.city}, {office.state}{" "}
                       {office.zip}
+                      <br />
+                      <a
+                        href={office.phoneHref}
+                        aria-label={`Call the ${office.city} office at ${office.phone}`}
+                        className="inline-block py-1 font-semibold hover:underline"
+                      >
+                        {office.phone}
+                      </a>
                     </span>
                   </div>
                 ))}

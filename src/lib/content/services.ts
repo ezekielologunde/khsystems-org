@@ -23,6 +23,8 @@ export type ServicePageContent = {
   facts: { label: string; value: string }[];
   bullets?: string[];
   steps: { title: string; text: string }[];
+  /** Main button, when the service does not start with an appointment request. */
+  cta?: { label: string; href: string };
   /** Shows the clinicians with a photo whose own profile matches. */
   therapists?: RegExp;
   compare?: {
@@ -47,7 +49,7 @@ export const programs = [
     key: "prp",
     title: "Psychiatric Rehabilitation Program (PRP)",
     description:
-      "Hands-on rehabilitation counseling that builds independent living, self-care, and community-integration skills for clients who need support beyond standard therapy.",
+      "Hands-on rehabilitation counseling that builds independent living, self-care, and community-integration skills for clients who need support beyond standard therapy. A clinician referral is required.",
   },
   {
     key: "medication",
@@ -433,6 +435,7 @@ export const services: ServicePageContent[] = [
       "Assistance with hygiene and grooming skills",
     ],
     facts: [
+      { label: "How to join", value: "A referral from the mental health clinician who treats you" },
       { label: "Visits", value: "Up to 6 a month" },
       { label: "Where", value: "Our office, your home, or in the community" },
       { label: "Counselor training", value: "Minimum 40 hours, high school diploma or equivalent" },
@@ -440,10 +443,11 @@ export const services: ServicePageContent[] = [
       COST,
     ],
     steps: [
-      REACH_OUT,
-      { title: "Have your assessment", text: "A licensed clinical social worker or counselor looks at your needs, your strengths, and your daily life." },
-      { title: "Start your visits", text: "You and your Rehabilitation Counselor work on the goals in your plan, one visit at a time." },
+      { title: "Get a clinician referral", text: "Ask the mental health clinician who treats you to complete the PRP referral form and send the supporting clinical information." },
+      { title: "We review the referral", text: "We look at your Medicaid eligibility, your clinical need, and the authorization PRP requires." },
+      { title: "Start your visits", text: "Once PRP is authorized, you and your Rehabilitation Counselor work on the goals in your plan, one visit at a time." },
     ],
+    cta: { label: "Make a PRP referral", href: "/referrals" },
     compare: {
       title: "PRP or therapy?",
       text: "They do different jobs. PRP adds support for clients who need more than therapy alone.",
@@ -469,7 +473,7 @@ export const services: ServicePageContent[] = [
       },
       {
         question: "How do I join PRP?",
-        answer: `Eligibility is decided through an evaluation or a referral from a physician or agency. Call ${company.phone} and we will walk you through it.`,
+        answer: `A clinician referral is required. Ask your treating mental health clinician, someone who already has an established clinical relationship with you, to complete the PRP referral form. We review eligibility, clinical need, and authorization as part of the referral. Questions? Call ${company.phone}.`,
       },
       INSURANCE,
       NO_MEDICAID,

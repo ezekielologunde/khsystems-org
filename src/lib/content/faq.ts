@@ -1,3 +1,5 @@
+import { company } from "@/lib/content/company";
+
 export type FaqItem = { question: string; answer: string };
 export type FaqCategory = { key: string; title: string; items: FaqItem[] };
 
@@ -9,17 +11,17 @@ export const faqCategories: FaqCategory[] = [
       {
         question: "How do I become a client?",
         answer:
-          "Eligibility is determined through an evaluation or a referral from a physician or agency. You can request an appointment directly through our Set an Appointment form, or a provider/case manager can submit a referral on your behalf through our Referrals form.",
+          `For outpatient mental health care, you can refer yourself or have someone make a referral on your behalf. Call ${company.phone}, or use our Set an Appointment or Referrals form. The Psychiatric Rehabilitation Program (PRP) requires a clinician referral: ask your treating mental health clinician to complete the PRP referral form. We review eligibility, clinical need, and authorization as part of that referral.`,
       },
       {
         question: "What's the difference between the Referrals form and the Appointment form?",
         answer:
-          "Use Set an Appointment if you're the client (or a family member) requesting care directly. Use Referrals if you're a physician, case manager, or other professional recommending someone for our OMHC or PRP programs.",
+          "Use Set an Appointment if you're the client (or a family member) requesting care directly. Use Referrals to refer someone else for outpatient care, or if you are a licensed clinician referring your own client to PRP.",
       },
       {
         question: "Do I need a referral from my doctor to be seen?",
         answer:
-          "No. You can request an appointment yourself - no PCP referral is required to begin services.",
+          "Not for outpatient mental health care. You can refer yourself, or someone can make a referral on your behalf. The Psychiatric Rehabilitation Program (PRP) is different: it requires a referral from the mental health clinician who treats you.",
       },
     ],
   },
@@ -30,17 +32,17 @@ export const faqCategories: FaqCategory[] = [
       {
         question: "What insurance do you accept?",
         answer:
-          "We accept Maryland Medicaid only, at no cost to eligible clients, through all major managed care organizations. We do not currently accept any private insurance.",
+          "We accept Maryland Medicaid only, at no cost to eligible clients, through all major managed care organizations. We do not accept self-pay or private insurance.",
       },
       {
         question: "What if I don't have Medicaid?",
         answer:
-          "Clients without Medicaid may be seen on a self-pay basis. We accept cash, money order, or check for self-pay services - we do not accept debit or credit cards.",
+          "Our services are for people who have Medicaid. We do not accept self-pay or private insurance. If you are not sure whether you are covered, call us and we can help verify your eligibility.",
       },
       {
         question: "Do you handle billing paperwork for me?",
         answer:
-          "Yes. For Medicaid clients, we bill Medicaid directly on your behalf and handle all prior authorization and billing paperwork.",
+          "Yes. We bill Medicaid directly on your behalf and handle all prior authorization and billing paperwork.",
       },
     ],
   },
@@ -72,7 +74,7 @@ export const faqCategories: FaqCategory[] = [
       {
         question: "Where are your offices located?",
         answer:
-          "We have three offices: 3502 West Rogers Avenue, Ste. 1, Baltimore, MD 21215; 14201 Laurel Park Drive, Suite 206, Laurel, MD 20707 (Greater Laurel Professional Building); and 10400 Ridgland Rd, Suite 3, Cockeysville, MD 21030.",
+          "We have three offices: 3502 West Rogers Avenue, Ste. 1, Baltimore, MD 21215 (main office, 410-578-4340); 14201 Laurel Park Drive, Suite 206, Laurel, MD 20707 (Greater Laurel Professional Building, 301-725-5464); and 10400 Ridgland Rd, Suite 3, Cockeysville, MD 21030 (443-689-1100).",
       },
       {
         question: "What are your hours?",

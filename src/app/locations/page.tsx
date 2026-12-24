@@ -50,7 +50,13 @@ export default function LocationsPage() {
                   </p>
                   <p className="flex items-center gap-2">
                     <Phone className="size-4" aria-hidden />
-                    {company.phone}
+                    <a
+                      href={office.phoneHref}
+                      aria-label={`Call the ${office.city} office at ${office.phone}`}
+                      className="py-1 hover:underline"
+                    >
+                      {office.phone}
+                    </a>
                   </p>
                   <p className="flex items-center gap-2">
                     <Clock className="size-4" aria-hidden />
