@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Section } from "@/components/layout/section";
 import { PageHero } from "@/components/sections/page-hero";
-import { FadeIn } from "@/components/sections/fade-in";
 import { CallInstead } from "@/components/sections/call-instead";
 import { FORMS_ENABLED } from "@/lib/content/site-options";
 import { ReferralForm } from "@/components/forms/referral-form";
@@ -28,7 +27,7 @@ export default function ReferralsPage() {
         description="Your recommendations are welcome at King Health Systems, Inc. Refer yourself or someone else for outpatient care, or refer your own client to PRP."
       />
       <Section>
-        <FadeIn className="mx-auto max-w-2xl">
+        <div className="mx-auto max-w-2xl">
           <dl className="mb-8 space-y-4 rounded-lg border border-border bg-muted p-6">
             <div>
               <dt className="font-bold">Outpatient Mental Health Clinic (OMHC)</dt>
@@ -91,7 +90,7 @@ export default function ReferralsPage() {
               </p>
             </CallInstead>
           )}
-        </FadeIn>
+        </div>
       </Section>
     </>
   );

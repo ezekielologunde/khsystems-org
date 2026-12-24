@@ -3,7 +3,6 @@ import { Mail, MapPin, Phone } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Section } from "@/components/layout/section";
 import { PageHero } from "@/components/sections/page-hero";
-import { FadeIn } from "@/components/sections/fade-in";
 import { CallInstead } from "@/components/sections/call-instead";
 import { FORMS_ENABLED } from "@/lib/content/site-options";
 import { ContactForm } from "@/components/forms/contact-form";
@@ -28,7 +27,7 @@ export default function ContactPage() {
       />
       <Section>
         <div className="grid gap-10 lg:grid-cols-3">
-          <FadeIn>
+          <div>
             <Card>
               <CardContent className="space-y-4 pt-6 text-sm">
                 <div>
@@ -73,8 +72,8 @@ export default function ContactPage() {
                 <p className="text-muted-foreground">{company.hours}</p>
               </CardContent>
             </Card>
-          </FadeIn>
-          <FadeIn delay={0.1} className="lg:col-span-2">
+          </div>
+          <div className="lg:col-span-2">
             {FORMS_ENABLED ? (
               <ContactForm />
             ) : (
@@ -85,7 +84,7 @@ export default function ContactPage() {
                 </p>
               </CallInstead>
             )}
-          </FadeIn>
+          </div>
         </div>
       </Section>
     </>

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Section } from "@/components/layout/section";
 import { PageHero } from "@/components/sections/page-hero";
-import { FadeIn } from "@/components/sections/fade-in";
 import { CallInstead } from "@/components/sections/call-instead";
 import { FORMS_ENABLED } from "@/lib/content/site-options";
 import { AppointmentForm } from "@/components/forms/appointment-form";
@@ -24,7 +23,7 @@ export default function AppointmentsPage() {
         description="Outpatient mental health care for children, teens, and adults with Maryland Medicaid."
       />
       <Section>
-        <FadeIn className="mx-auto max-w-2xl">
+        <div className="mx-auto max-w-2xl">
           {FORMS_ENABLED ? (
             <AppointmentForm />
           ) : (
@@ -35,7 +34,7 @@ export default function AppointmentsPage() {
               </p>
             </CallInstead>
           )}
-        </FadeIn>
+        </div>
       </Section>
     </>
   );

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Section } from "@/components/layout/section";
 import { PageHero } from "@/components/sections/page-hero";
-import { FadeIn } from "@/components/sections/fade-in";
 import { CallInstead } from "@/components/sections/call-instead";
 import { FORMS_ENABLED } from "@/lib/content/site-options";
 import { SatisfactionSurveyForm } from "@/components/forms/satisfaction-survey-form";
@@ -22,7 +21,7 @@ export default function SatisfactionSurveyPage() {
         description="Your feedback on our staff and services helps us continue to improve."
       />
       <Section>
-        <FadeIn className="mx-auto max-w-2xl">
+        <div className="mx-auto max-w-2xl">
           {FORMS_ENABLED ? (
             <SatisfactionSurveyForm />
           ) : (
@@ -30,7 +29,7 @@ export default function SatisfactionSurveyPage() {
               <p>Tell us how your care is going, what is working, and what we could do better.</p>
             </CallInstead>
           )}
-        </FadeIn>
+        </div>
       </Section>
     </>
   );

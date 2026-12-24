@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Section } from "@/components/layout/section";
 import { PageHero } from "@/components/sections/page-hero";
-import { FadeIn } from "@/components/sections/fade-in";
 import { Button } from "@/components/ui/button";
 import { indeedJobsUrl } from "@/lib/content/company";
 import { CallInstead } from "@/components/sections/call-instead";
@@ -26,7 +25,7 @@ export default function CareersPage() {
         imageAlt="A team member wearing a headset, ready to help"
       />
       <Section>
-        <FadeIn className="mx-auto max-w-2xl">
+        <div className="mx-auto max-w-2xl">
           <div className="mb-10 rounded-lg border border-border bg-muted p-6 text-center">
             <h2 className="font-heading text-lg font-semibold text-primary">
               Current Openings
@@ -51,7 +50,7 @@ export default function CareersPage() {
               <p>Apply through Indeed above, or call us with questions about a position.</p>
             </CallInstead>
           )}
-        </FadeIn>
+        </div>
       </Section>
     </>
   );
