@@ -70,7 +70,7 @@ export default async function MedicationSideEffectPage({ params }: Props) {
               rel="noopener noreferrer"
               className={`inline-flex min-h-11 items-center ${LINK}`}
             >
-              Search MedlinePlus for {m.genericName} (opens in a new tab)
+              {m.medlinePlusId ? "Read" : "Search"} MedlinePlus {m.medlinePlusId ? "about" : "for"} {m.genericName} (opens in a new tab)
             </a>
           </p>
         </>

@@ -18,6 +18,8 @@ export type MedicationInfo = {
   commonSideEffects: string[];
   /** MedlinePlus search words, where the generic name alone does not bring up the right drug. */
   medlinePlusQuery?: string;
+  /** Set when the search lists a different product first: links straight to this MedlinePlus drug page. */
+  medlinePlusId?: string;
   /** The complete AAPP/NAMI fact sheet, shown instead of our summary on the medication's page. */
   licensedSheet?: { sheet: LicensedSheet; lastUpdated: string; sourceUrl: string };
 };
@@ -185,6 +187,7 @@ export const medications: MedicationInfo[] = [
   },
   {
     slug: "methylphenidate-sr",
+    medlinePlusId: "a682188",
     genericName: "Methylphenidate",
     brandName: "Ritalin SR",
     drugClass: "Stimulant (ADHD medication)",
@@ -207,6 +210,7 @@ export const medications: MedicationInfo[] = [
   },
   {
     slug: "olanzapine",
+    medlinePlusId: "a601213",
     genericName: "Olanzapine",
     brandName: "Zyprexa",
     drugClass: "Atypical antipsychotic",
@@ -221,6 +225,7 @@ export const medications: MedicationInfo[] = [
   },
   {
     slug: "risperidone",
+    medlinePlusId: "a694015",
     genericName: "Risperidone",
     brandName: "Risperdal",
     drugClass: "Atypical antipsychotic",
@@ -245,4 +250,6 @@ export const medications: MedicationInfo[] = [
 export const getMedication = (slug: string) => medications.find((m) => m.slug === slug);
 
 export const medlinePlusSearchUrl = (m: MedicationInfo) =>
-  `https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=${encodeURIComponent(m.medlinePlusQuery ?? m.genericName)}`;
+  m.medlinePlusId
+    ? `https://medlineplus.gov/druginfo/meds/${m.medlinePlusId}.html`
+    : `https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=${encodeURIComponent(m.medlinePlusQuery ?? m.genericName)}`;

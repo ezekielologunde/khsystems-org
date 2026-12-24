@@ -2,7 +2,7 @@
 project: khsystems-org
 type: decisions
 status: active
-last_updated: 2026-08-22
+last_updated: 2026-12-23
 tags: [project/khsystems-org]
 ---
 
