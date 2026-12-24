@@ -5,6 +5,7 @@ import { useForm, Controller } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
+import { FormNotSent } from "@/components/forms/form-not-sent";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
@@ -22,7 +23,6 @@ import {
   type ReferralFormValues,
 } from "@/lib/validations/referral";
 import { submitReferralForm } from "@/lib/actions/referral";
-import { company } from "@/lib/content/company";
 
 const defaultValues: ReferralFormValues = {
   referrerName: "",
@@ -44,6 +44,7 @@ const defaultValues: ReferralFormValues = {
 
 export function ReferralForm() {
   const [submitted, setSubmitted] = useState(false);
+  const [notSent, setNotSent] = useState(false);
   const {
     register,
     control,
@@ -62,12 +63,11 @@ export function ReferralForm() {
       return;
     }
     if (!result.delivered) {
-      toast.warning(
-        `Thanks for the referral - our online form isn't fully connected yet. Please also call ${company.phone} so it isn't missed.`
-      );
-    } else {
-      toast.success("Thank you - the referral has been submitted.");
+      setNotSent(true);
+      return;
     }
+    toast.success("Thank you - the referral has been submitted.");
+    setNotSent(false);
     setSubmitted(true);
     reset(defaultValues);
   }
@@ -225,6 +225,7 @@ export function ReferralForm() {
         </FormField>
       </fieldset>
 
+      {notSent ? <FormNotSent what="referral" /> : null}
       <Button type="submit" disabled={isSubmitting} className="bg-accent text-accent-foreground hover:bg-accent/90">
         {isSubmitting ? "Submitting..." : "Submit Referral"}
       </Button>

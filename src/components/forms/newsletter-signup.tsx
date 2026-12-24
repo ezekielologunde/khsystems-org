@@ -37,7 +37,7 @@ export function NewsletterSignup({
 
   async function onSubmit(values: NewsletterFormValues) {
     const result = await subscribeToUpdates(values);
-    if (!result.success) {
+    if (!result.success || !result.delivered) {
       toast.error("Something went wrong. Please try again.");
       return;
     }

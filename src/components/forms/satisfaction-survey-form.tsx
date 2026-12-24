@@ -5,6 +5,7 @@ import { useForm, Controller } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
+import { FormNotSent } from "@/components/forms/form-not-sent";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Checkbox } from "@/components/ui/checkbox";
@@ -41,6 +42,7 @@ const defaultValues: SatisfactionSurveyFormValues = {
 
 export function SatisfactionSurveyForm() {
   const [submitted, setSubmitted] = useState(false);
+  const [notSent, setNotSent] = useState(false);
   const {
     register,
     control,
@@ -62,10 +64,11 @@ export function SatisfactionSurveyForm() {
       return;
     }
     if (!result.delivered) {
-      toast.warning("Thanks for your feedback - it's been logged, though our online delivery isn't fully connected yet.");
-    } else {
-      toast.success("Thank you for sharing your feedback!");
+      setNotSent(true);
+      return;
     }
+    toast.success("Thank you for sharing your feedback!");
+    setNotSent(false);
     setSubmitted(true);
     reset(defaultValues);
   }
@@ -164,6 +167,7 @@ export function SatisfactionSurveyForm() {
         </div>
       ) : null}
 
+      {notSent ? <FormNotSent what="feedback" /> : null}
       <Button type="submit" disabled={isSubmitting} className="bg-accent text-accent-foreground hover:bg-accent/90">
         {isSubmitting ? "Submitting..." : "Submit Survey"}
       </Button>

@@ -8,8 +8,7 @@ type Attachment = { filename: string; content: Buffer };
 /**
  * Sends a notification email for a form submission. If RESEND_API_KEY isn't
  * configured yet (expected until the client sets it up post-launch), the
- * submission is still validated and logged server-side, and `delivered:
- * false` is returned so the UI can show an honest "not fully connected yet"
+ * submission is still validated, and `delivered: false` is returned so the UI can show an honest "not fully connected yet"
  * message instead of a false success or a hard failure.
  */
 export async function sendFormNotification({
@@ -26,17 +25,16 @@ export async function sendFormNotification({
   const apiKey = process.env.RESEND_API_KEY;
 
   if (!apiKey) {
-    console.log("[email] RESEND_API_KEY not set - form submission logged only:", {
-      subject,
-      replyTo,
-    });
+    // Never log the submission: subjects and addresses identify clients.
+    console.warn("[email] RESEND_API_KEY not set - form submission not sent");
     return { delivered: false };
   }
 
   const resend = new Resend(apiKey);
   const from = process.env.RESEND_FROM_EMAIL || "no-reply@khsystems.org";
 
-  await resend.emails.send({
+  // Resend reports failures in the result instead of throwing.
+  const { error } = await resend.emails.send({
     from: `${company.name} Website <${from}>`,
     to: company.email,
     replyTo,
@@ -47,6 +45,11 @@ export async function sendFormNotification({
       content: a.content,
     })),
   });
+
+  if (error) {
+    console.error("[email] form notification failed:", error.name);
+    return { delivered: false };
+  }
 
   return { delivered: true };
 }

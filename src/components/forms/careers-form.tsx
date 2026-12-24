@@ -5,6 +5,7 @@ import { useForm, Controller } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
+import { FormNotSent } from "@/components/forms/form-not-sent";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import {
@@ -17,7 +18,6 @@ import {
 import { FormField } from "@/components/forms/form-field";
 import { careersSchema, positionLabels, type CareersFormValues } from "@/lib/validations/careers";
 import { submitCareersForm } from "@/lib/actions/careers";
-import { company } from "@/lib/content/company";
 
 const defaultValues: CareersFormValues = {
   name: "",
@@ -45,6 +45,7 @@ function fileToBase64(file: File): Promise<string> {
 
 export function CareersForm() {
   const [submitted, setSubmitted] = useState(false);
+  const [notSent, setNotSent] = useState(false);
   const [resumeError, setResumeError] = useState<string | null>(null);
   const [resumeFile, setResumeFile] = useState<File | null>(null);
   const {
@@ -75,12 +76,11 @@ export function CareersForm() {
       return;
     }
     if (!result.delivered) {
-      toast.warning(
-        `Thanks for applying - our online form isn't fully connected yet. Please also call ${company.phone} so your application isn't missed.`
-      );
-    } else {
-      toast.success("Thanks! Your application has been submitted.");
+      setNotSent(true);
+      return;
     }
+    toast.success("Thanks! Your application has been submitted.");
+    setNotSent(false);
     setSubmitted(true);
     setResumeFile(null);
     reset(defaultValues);
@@ -165,6 +165,7 @@ export function CareersForm() {
         <Textarea id="message" rows={4} {...register("message")} />
       </FormField>
 
+      {notSent ? <FormNotSent what="application" /> : null}
       <Button type="submit" disabled={isSubmitting} className="bg-accent text-accent-foreground hover:bg-accent/90">
         {isSubmitting ? "Submitting..." : "Submit Application"}
       </Button>

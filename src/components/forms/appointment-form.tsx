@@ -5,6 +5,7 @@ import { useForm, Controller } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
+import { FormNotSent } from "@/components/forms/form-not-sent";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Checkbox } from "@/components/ui/checkbox";
@@ -23,7 +24,6 @@ import {
   type AppointmentFormValues,
 } from "@/lib/validations/appointment";
 import { submitAppointmentForm } from "@/lib/actions/appointment";
-import { company } from "@/lib/content/company";
 
 const defaultValues: AppointmentFormValues = {
   name: "",
@@ -41,6 +41,7 @@ const defaultValues: AppointmentFormValues = {
 
 export function AppointmentForm() {
   const [submitted, setSubmitted] = useState(false);
+  const [notSent, setNotSent] = useState(false);
   const {
     register,
     control,
@@ -59,12 +60,11 @@ export function AppointmentForm() {
       return;
     }
     if (!result.delivered) {
-      toast.warning(
-        `Thanks for your request - our online form isn't fully connected yet. Please also call ${company.phone} to confirm your appointment.`
-      );
-    } else {
-      toast.success("Thanks! We'll reach out to confirm your appointment.");
+      setNotSent(true);
+      return;
     }
+    toast.success("Thanks! We'll reach out to confirm your appointment.");
+    setNotSent(false);
     setSubmitted(true);
     reset(defaultValues);
   }
@@ -204,6 +204,7 @@ export function AppointmentForm() {
         <p className="text-sm text-destructive">{errors.medicaidConfirmed.message}</p>
       ) : null}
 
+      {notSent ? <FormNotSent what="request" /> : null}
       <Button type="submit" disabled={isSubmitting} className="bg-accent text-accent-foreground hover:bg-accent/90">
         {isSubmitting ? "Submitting..." : "Request Appointment"}
       </Button>

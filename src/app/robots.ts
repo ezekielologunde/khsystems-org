@@ -21,7 +21,8 @@ const AI_CRAWLERS = [
 // /prp is the staff-only authorization/billing tool, proxied from a
 // separate login-gated app - nothing behind it resolves for an anonymous
 // crawler, so keep it out of crawl budget and search/AI indexes entirely.
-const DISALLOW = ["/prp"];
+// "/prp$" and "/prp/" rather than "/prp", which would also block /prp-referral-form.
+const DISALLOW = ["/prp$", "/prp/"];
 
 export default function robots(): MetadataRoute.Robots {
   return {

@@ -5,6 +5,7 @@ import { useForm, Controller } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
+import { FormNotSent } from "@/components/forms/form-not-sent";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import {
@@ -17,7 +18,6 @@ import {
 import { FormField } from "@/components/forms/form-field";
 import { contactSchema, type ContactFormValues } from "@/lib/validations/contact";
 import { submitContactForm } from "@/lib/actions/contact";
-import { company } from "@/lib/content/company";
 
 const defaultValues: ContactFormValues = {
   name: "",
@@ -31,6 +31,7 @@ const defaultValues: ContactFormValues = {
 
 export function ContactForm() {
   const [submitted, setSubmitted] = useState(false);
+  const [notSent, setNotSent] = useState(false);
   const {
     register,
     control,
@@ -49,12 +50,11 @@ export function ContactForm() {
       return;
     }
     if (!result.delivered) {
-      toast.warning(
-        `Thanks for reaching out - our online form isn't fully connected yet. Please also call ${company.phone} or email ${company.email} directly so we don't miss your message.`
-      );
-    } else {
-      toast.success("Thanks! We received your message and will be in touch soon.");
+      setNotSent(true);
+      return;
     }
+    toast.success("Thanks! We received your message and will be in touch soon.");
+    setNotSent(false);
     setSubmitted(true);
     reset(defaultValues);
   }
@@ -136,6 +136,7 @@ export function ContactForm() {
         <Textarea id="message" rows={5} {...register("message")} aria-invalid={!!errors.message} />
       </FormField>
 
+      {notSent ? <FormNotSent what="message" /> : null}
       <Button type="submit" disabled={isSubmitting} className="bg-accent text-accent-foreground hover:bg-accent/90">
         {isSubmitting ? "Sending..." : "Send Message"}
       </Button>
