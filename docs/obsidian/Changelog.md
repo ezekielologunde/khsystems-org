@@ -14,7 +14,13 @@ Reconstructed from `git log`. The repository currently has a single commit —
 this appears to be a fresh/squashed history rather than the full development
 record.
 
-## 2026-12-23 — FDA label pages and launch fixes (branch `feat/individual-therapy-page`, not yet published)
+## 2026-12-23 — PRP ad page (`/start/prp`, not yet published)
+
+- Landing page for PRP ads: call button, what PRP helps with, offices, accepted plans as text (no logos). `noindex` and not in the menu or sitemap.
+- A two-question guide (Medicaid, current clinician) shows the right next step, because PRP needs a clinician's referral. Answers stay in the browser and must never be stored, sent or logged.
+- No ad tracking. Do not add any until KHS approves a HIPAA-safe setup.
+
+## 2026-12-23 — FDA label pages and launch fixes (`7c49ab3`, `149b117`)
 
 - The 27 medication pages without a licensed sheet now show a plain-English reading of the current FDA label: boxed warning, urgent signs, common effects, other warnings, who should not take it, and what to tell the provider. Text, label date and DailyMed set ID are in `src/lib/content/medication-labels.json`.
 - These pages say "Draft: not yet reviewed by our clinical staff", are `noindex` and are left out of the sitemap. After clinical approval, remove the note in `drug-label-page.tsx`, the `robots` rule in the page and the filter in `sitemap.ts`.
