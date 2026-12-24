@@ -200,6 +200,9 @@ export async function Footer() {
             <Link href="/privacy-policy" className="inline-block py-1 hover:text-white hover:underline">
               {t("privacyPolicy")}
             </Link>
+            <Link href="/messaging-terms-conditions" className="inline-block py-1 hover:text-white hover:underline">
+              {t("messagingTerms")}
+            </Link>
             <Link href="/accessibility" className="inline-block py-1 hover:text-white hover:underline">
               {t("accessibility")}
             </Link>

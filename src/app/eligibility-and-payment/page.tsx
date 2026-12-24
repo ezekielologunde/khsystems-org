@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import {
   Accordion,
   AccordionContent,
@@ -10,6 +11,7 @@ import { Section } from "@/components/layout/section";
 import { PageHero } from "@/components/sections/page-hero";
 import { FadeIn } from "@/components/sections/fade-in";
 import { company, managedCareOrganizations } from "@/lib/content/company";
+import { adultPrpDiagnosisGroups, adultPrpDiagnosisSource } from "@/lib/content/prp-diagnoses";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/eligibility-and-payment" },
@@ -17,6 +19,10 @@ export const metadata: Metadata = {
   description:
     "King Health Systems, Inc. accepts Maryland Medicaid only. We do not accept self-pay or private insurance. How to start outpatient care or PRP.",
 };
+
+const LINK = "font-semibold text-primary underline underline-offset-4";
+
+const adultPrpDiagnosisCount = adultPrpDiagnosisGroups.reduce((n, g) => n + g.diagnoses.length, 0);
 
 /** Shown after a plan name, for members whose card still has the old one. */
 const PLAN_NOTES: Record<string, string> = { "Wellpoint Maryland": "Formerly Amerigroup" };
@@ -94,6 +100,69 @@ export default function EligibilityAndPaymentPage() {
             </div>
           </FadeIn>
         </div>
+      </Section>
+
+      <Section id="adult-prp-eligibility" className="scroll-mt-20 bg-muted">
+        <h2 className="text-3xl font-bold sm:text-4xl">Adult PRP Eligibility: Qualifying Diagnoses</h2>
+        <p className="mt-5 max-w-3xl text-lg leading-relaxed text-foreground/90">
+          Maryland’s adult PRP priority population includes the following {adultPrpDiagnosisCount}{" "}
+          ICD-10 diagnoses. A qualifying diagnosis alone does not guarantee eligibility; functional
+          impairment, medical necessity, active treatment, referral requirements and authorization
+          must also be reviewed. Exceptions to the diagnostic criteria may apply in limited
+          circumstances.
+        </p>
+        <div className="mt-8 grid items-start gap-6 lg:grid-cols-3">
+          {adultPrpDiagnosisGroups.map((group) => (
+            <div key={group.title} className="rounded-2xl bg-card p-6">
+              <h3 className="text-lg font-bold">
+                {group.title} ({group.diagnoses.length})
+              </h3>
+              <ul className="mt-4 space-y-2">
+                {group.diagnoses.map((d) => (
+                  <li key={d.code}>
+                    <strong>{d.code}</strong> – {d.name}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+        <p className="mt-6 text-sm text-foreground/80">
+          Source:{" "}
+          <a
+            href={adultPrpDiagnosisSource.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`${adultPrpDiagnosisSource.label} (PDF, opens in a new tab)`}
+            className={LINK}
+          >
+            {adultPrpDiagnosisSource.label}
+          </a>{" "}
+          (verified December 2026).
+        </p>
+
+        <h2 className="mt-12 text-2xl font-bold">Child and Adolescent PRP Eligibility</h2>
+        <p className="mt-3 max-w-3xl text-lg leading-relaxed text-foreground/90">
+          Children and adolescents have separate eligibility and medical necessity criteria. The
+          adult diagnosis list above does not apply to them. Our team reviews each referral and
+          supporting clinical information individually.
+        </p>
+        <p className="mt-6 max-w-3xl">
+          For questions about eligibility or getting started, call our Cockeysville outreach office
+          at{" "}
+          <a href={company.phoneHref} className={LINK}>
+            {company.phone}
+          </a>{" "}
+          or{" "}
+          <Link href="/contact" className={LINK}>
+            contact us
+          </Link>
+          . Clinicians can{" "}
+          <Link href="/referrals" className={LINK}>
+            make a PRP referral
+          </Link>
+          .
+        </p>
       </Section>
     </>
   );

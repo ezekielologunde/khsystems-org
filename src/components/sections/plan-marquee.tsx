@@ -19,8 +19,8 @@ const LOGOS: Record<string, { src: string; width: number; height: number; classN
 
 /**
  * The Maryland Medicaid plans we accept, moving slowly across the page. CSS only; stops on hover,
- * has a pause button (WCAG 2.2.2) and is static under reduced motion. The list is repeated once
- * for the seamless loop, and the copy is hidden from screen readers.
+ * has a pause button (WCAG 2.2.2). The list is repeated once for the seamless loop, and the copy is
+ * hidden from screen readers. Under reduced motion it is a static, wrapped list without the copy.
  * The logos are the plans' trademarks: KHS needs their permission to show them.
  */
 export function PlanMarquee() {
@@ -29,10 +29,10 @@ export function PlanMarquee() {
   return (
     <div className="flex items-center gap-3">
       <div
-        className="marquee-viewport min-w-0 flex-1 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_4%,black_96%,transparent)]"
+        className="marquee-viewport min-w-0 flex-1 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_4%,black_96%,transparent)] motion-reduce:[mask-image:none]"
         data-paused={paused}
       >
-        <ul className="marquee-track flex w-max items-center py-2">
+        <ul className="marquee-track flex w-max items-center py-2 motion-reduce:w-full motion-reduce:flex-wrap motion-reduce:gap-x-10 motion-reduce:gap-y-6">
           {[0, 1].map((copy) =>
             managedCareOrganizations.map((plan) => {
               const logo = LOGOS[plan];
@@ -40,7 +40,9 @@ export function PlanMarquee() {
                 <li
                   key={`${copy}-${plan}`}
                   aria-hidden={copy === 1}
-                  className="flex shrink-0 items-center whitespace-nowrap pr-14"
+                  className={`flex shrink-0 items-center whitespace-nowrap pr-14 motion-reduce:max-w-full motion-reduce:whitespace-normal motion-reduce:pr-0 ${
+                    copy === 1 ? "motion-reduce:hidden" : ""
+                  }`}
                 >
                   {logo ? (
                     // Kaiser publishes a white logo only, so it sits on their blue.

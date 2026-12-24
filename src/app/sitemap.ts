@@ -24,6 +24,7 @@ const staticRoutes = [
   "/calendar",
   "/transit-assistance",
   "/privacy-policy",
+  "/messaging-terms-conditions",
   "/faq",
   "/accessibility",
   "/testimonials",

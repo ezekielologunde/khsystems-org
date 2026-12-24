@@ -1,5 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
+import {
+  Breadcrumb,
+  BreadcrumbItem,
+  BreadcrumbLink,
+  BreadcrumbList,
+  BreadcrumbPage,
+  BreadcrumbSeparator,
+} from "@/components/ui/breadcrumb";
 import { Button } from "@/components/ui/button";
 import { Section } from "@/components/layout/section";
 import { PageHero } from "@/components/sections/page-hero";
@@ -330,6 +338,17 @@ export function ServicePageLayout({ service }: { service: ServicePageContent }) 
       </PageHero>
 
       <Section className="py-8 sm:py-10">
+        <Breadcrumb className="mb-8">
+          <BreadcrumbList>
+            <BreadcrumbItem>
+              <BreadcrumbLink render={<Link href="/services" />}>Our Services</BreadcrumbLink>
+            </BreadcrumbItem>
+            <BreadcrumbSeparator />
+            <BreadcrumbItem>
+              <BreadcrumbPage>{service.title}</BreadcrumbPage>
+            </BreadcrumbItem>
+          </BreadcrumbList>
+        </Breadcrumb>
         <h2 className="mb-3 text-lg font-bold">Maryland Medicaid plans we accept</h2>
         <PlanMarquee />
       </Section>

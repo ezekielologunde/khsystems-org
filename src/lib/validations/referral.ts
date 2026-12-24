@@ -12,7 +12,7 @@ export const referralSchema = z.object({
   clientPhone: z.string().min(7, "Please enter a valid phone number"),
   clientAddress: z.string().min(5, "Please enter the client's address"),
   clientInsurance: z.string().min(2, "Please enter the client's insurance / MCO"),
-  preferredOffice: z.enum(["baltimore", "laurel", "either"]),
+  preferredOffice: z.enum(["baltimore", "laurel", "cockeysville", "either"]),
   // Referral details
   programRequested: z.enum(["omhc", "prp", "not-sure"]),
   reason: z.string().min(10, "Please describe the reason for referral"),

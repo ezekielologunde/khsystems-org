@@ -418,6 +418,12 @@ export const services: ServicePageContent[] = [
       "PRP is for clients who need more than standard therapy alone. You get up to six visits a month with your own Rehabilitation Counselor.",
       "Your counselor helps you build and follow your Individualized Treatment Plan. We serve Baltimore City, Baltimore County, and Prince George's County.",
     ],
+    topics: [
+      {
+        label: "Adult PRP eligibility and qualifying diagnoses",
+        href: "/eligibility-and-payment#adult-prp-eligibility",
+      },
+    ],
     bullets: [
       "Crisis intervention",
       "Self-care skills",

@@ -5,7 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { Section } from "@/components/layout/section";
 import { PageHero } from "@/components/sections/page-hero";
 import { FadeIn } from "@/components/sections/fade-in";
-import { medications } from "@/lib/content/medications";
+import { MEDICATION_SHEETS_URL, medications, quickFactSheet } from "@/lib/content/medications";
 import { medicationDisclaimer } from "@/lib/content/company";
 
 export const metadata: Metadata = {
@@ -14,6 +14,8 @@ export const metadata: Metadata = {
   description:
     "General information about common side effects for medications prescribed through our Medication Management program.",
 };
+
+const LINK = "font-semibold text-primary underline underline-offset-4";
 
 export default function MedicationSideEffectsPage() {
   return (
@@ -35,6 +37,11 @@ export default function MedicationSideEffectsPage() {
           </p>
         </FadeIn>
 
+        <p className="mb-8 max-w-3xl">
+          Each medication has an information sheet with its possible side effects. Each information
+          sheet opens in a new tab as a PDF.
+        </p>
+
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {medications.map((med, i) => (
             <FadeIn key={med.slug} delay={(i % 6) * 0.04}>
@@ -54,11 +61,55 @@ export default function MedicationSideEffectsPage() {
                       <li key={effect}>{effect}</li>
                     ))}
                   </ul>
+                  <a
+                    href={`${MEDICATION_SHEETS_URL}${med.sheet}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${med.genericName} (${med.brandName}) information sheet (PDF, opens in a new tab)`}
+                    className={`inline-block py-1 text-sm ${LINK}`}
+                  >
+                    Information sheet (PDF)
+                  </a>
                 </CardContent>
               </Card>
             </FadeIn>
           ))}
         </div>
+
+        <h2 className="mt-14 text-2xl font-bold">Additional Medication Information</h2>
+        <p className="mt-3">
+          <a
+            href={`${MEDICATION_SHEETS_URL}${quickFactSheet}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Quick Medication Fact Sheet (PDF, opens in a new tab)"
+            className={LINK}
+          >
+            Quick Medication Fact Sheet (PDF)
+          </a>
+        </p>
+        <p className="mt-4 max-w-3xl text-sm text-foreground/80">
+          Atomoxetine and Escitalopram fact sheets provided by the American Association of
+          Psychiatric Pharmacists (AAPP) and NAMI under the{" "}
+          <a href="https://creativecommons.org/licenses/by-nd/4.0/" className={LINK}>
+            Creative Commons Attribution-NoDerivatives 4.0 International License
+          </a>
+          . Original sources:{" "}
+          <a
+            href="https://www.nami.org/treatments-and-approaches/mental-health-medications/types-of-medication/atomoxetine-strattera/"
+            className={LINK}
+          >
+            Atomoxetine
+          </a>{" "}
+          and{" "}
+          <a
+            href="https://www.nami.org/treatments-and-approaches/mental-health-medications/types-of-medication/escitalopram-lexapro/"
+            className={LINK}
+          >
+            Escitalopram
+          </a>
+          . Files reproduced without changes.
+        </p>
       </Section>
     </>
   );

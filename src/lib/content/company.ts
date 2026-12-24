@@ -115,7 +115,7 @@ export const careTeam: CareTeamRole[] = [
   {
     title: company.medicalDirector.name,
     credentials: `${company.medicalDirector.credentials} — ${company.medicalDirector.title}`,
-    description: "Oversees psychiatric evaluations and medication management across both offices.",
+    description: "Oversees psychiatric evaluations and medication management across our three offices.",
   },
   {
     title: "Psychiatric Nurse Practitioners",

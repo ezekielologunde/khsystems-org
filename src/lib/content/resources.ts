@@ -1,166 +1,314 @@
 export type ResourceItem = {
   name: string;
+  /** Area and who it is for. */
+  audience?: string;
+  description: string;
   phone?: string;
-  phoneAlt?: string;
-  url?: string;
-  description?: string;
+  shelterPhone?: string;
+  url: string;
 };
 
 export type ResourceCategory = {
+  /** Also the section's anchor on /resources. */
   key: string;
   title: string;
+  subtitle?: string;
+  description: string;
   items: ResourceItem[];
 };
 
+// Same entries, wording, phone numbers and links as khsystems.org/resources (December 2026).
 export const resourceCategories: ResourceCategory[] = [
   {
-    key: "crisis",
-    title: "Crisis Lines",
+    key: "crisis-support",
+    title: "Crisis Support",
+    description: "Immediate support and local crisis services.",
     items: [
       {
-        name: "Baltimore Crisis Response, Inc. (BCRI) - In-Home Support",
-        phone: "410-433-5175",
+        name: "CarePoint Response (formerly BCRI)",
+        description: "Baltimore-area behavioral health crisis services. Contact 988 for immediate support.",
+        phone: "988",
+        url: "https://carepointresponse.org/get-help-now",
       },
       {
-        name: "Baltimore Child and Adolescent Response System (BCARS)",
-        phone: "410-433-5174",
-      },
-      {
-        name: "Grassroots Crisis Intervention, Inc. - 24 Hour Crisis Line",
+        name: "Grassroots Crisis Intervention",
+        description: "Crisis counseling and support for individuals and families in Howard County and Central Maryland.",
         phone: "410-531-6677",
-      },
-      {
-        name: "Grassroots Crisis Intervention, Inc. - Youth Crisis Line",
-        phone: "1-800-442-HOPE",
-      },
-      {
-        name: "National Suicide Prevention Lifeline",
-        phone: "1-800-273-TALK",
-      },
-      {
-        name: "Maryland Youth Crisis Hotline",
-        phone: "800-422-0009",
-      },
-      {
-        name: "Family Crisis Center of Baltimore County - Main Line",
-        phone: "410-285-4357",
-      },
-      {
-        name: "Family Crisis Center of Baltimore County - Emergency Shelter",
-        phone: "410-285-7496",
-      },
-      {
-        name: "Family Crisis Center of Baltimore County - 24 Hour Hotline",
-        phone: "410-828-6390",
+        url: "https://grassrootscrisis.org/contact-us/",
       },
     ],
   },
   {
-    key: "mental-health-orgs",
-    title: "Mental Health Organizations & Training",
+    key: "mental-health-recovery",
+    title: "Mental Health & Recovery",
+    description: "Information, peer support, advocacy, and tools for recovery.",
     items: [
       {
         name: "Behavioral Health System Baltimore",
+        description: "Local mental health and substance use resources for Baltimore City. This number is for general inquiries.",
         phone: "410-637-1900",
-        phoneAlt: "Fax: 410-637-1911",
+        url: "https://www.bhsbaltimore.org/find-help/",
       },
       {
-        name: "Maryland Department of Health and Mental Hygiene",
-        url: "https://health.maryland.gov/",
-      },
-      {
-        name: "American Foundation for Suicide Prevention (AFSP)",
-        url: "https://afsp.org/",
-      },
-      {
-        name: "American Foundation for Suicide Prevention - Maryland Chapter",
-        url: "https://afsp.org/chapter/afsp-maryland",
-      },
-      {
-        name: "Mental Health First Aid Training",
-        url: "https://www.mentalhealthfirstaid.org/",
-      },
-      {
-        name: "ASIST (Applied Suicide Intervention Skills Training)",
-      },
-      {
-        name: "Training Institute for Suicide Assessment and Clinical Interviewing",
-      },
-      {
-        name: "Suicide Prevention Resource Center",
-        url: "https://sprc.org/",
-      },
-      {
-        name: "SPAN USA (Suicide Prevention Action Network)",
-      },
-      {
-        name: 'Harvard "Means Matter" Suicide Prevention Program',
-      },
-      {
-        name: "National Alliance on Mental Illness (NAMI) Metro Baltimore",
+        name: "NAMI Metropolitan Baltimore",
+        description: "Mental health information, support groups, education, and referrals.",
         phone: "410-435-2600",
+        url: "https://namibaltimore.org/get-help-now/",
       },
       {
-        name: "NAMI of Maryland",
+        name: "NAMI Maryland",
+        audience: "Maryland · Individuals and families",
+        description: "Statewide mental health education, advocacy, and family support.",
         url: "https://namimd.org/",
       },
       {
+        name: "Mental Health Association of Maryland",
+        description: "Mental health information and resources for children, adults, and older adults.",
+        url: "https://www.mhamd.org/",
+      },
+      {
         name: "Mental Health America",
-        url: "https://www.mhanational.org/",
+        description: "Mental health education and recovery resources.",
+        url: "https://mhanational.org/",
       },
       {
         name: "National Institute of Mental Health (NIMH)",
+        description: "Information about mental health conditions, treatment, and research.",
         url: "https://www.nimh.nih.gov/",
       },
       {
         name: "On Our Own of Maryland",
-        url: "https://onourownmd.org/",
+        description: "Peer support, education, and advocacy.",
+        url: "https://www.onourownmd.org/s/",
       },
       {
-        name: "SMART Recovery",
-        url: "https://www.smartrecovery.org/",
+        name: "Wellness Recovery Action Plan (WRAP)",
+        description: "Tools for developing a personal wellness and recovery plan.",
+        url: "https://www.wellnessrecoveryactionplan.com/",
       },
       {
-        name: "WRAP (Wellness Recovery Action Plan)",
+        name: "Depression and Bipolar Support Alliance (DBSA)",
+        description: "Education and peer support for people living with depression and bipolar disorder.",
+        url: "https://www.dbsalliance.org/",
       },
       {
-        name: "SNAP",
+        name: "American Foundation for Suicide Prevention — Maryland",
+        description: "Suicide prevention education and support for people affected by suicide loss.",
+        url: "https://afsp.org/chapter/maryland",
+      },
+      {
+        name: "Survivors of Incest Anonymous",
+        description: "Peer support meetings for adults recovering from childhood sexual abuse.",
+        url: "https://siawso.org/meetings/",
+      },
+      {
+        name: "Survivors of Suicide — Baltimore",
+        description: "A support group for people who have lost a loved one to suicide.",
+        url: "https://sosbaltimore.org/",
       },
     ],
   },
   {
-    key: "social-services",
-    title: "Other Hotlines & Social Services",
+    key: "youth-families",
+    title: "Youth & Families",
+    description: "Support for young people, families, and people experiencing domestic violence.",
     items: [
-      { name: "AIDS Hotline", phone: "800-638-6252", phoneAlt: "TTY: 800-553-3140" },
       {
-        name: "Alcohol & Drug Abuse Administration",
-        phone: "410-402-8600",
+        name: "Baltimore Child & Adolescent Crisis Response",
+        description: "In Baltimore City, call 988 to access specialized mobile crisis response for children under 18.",
+        phone: "988",
+        url: "https://www.bhsbaltimore.org/find-help3/greater-baltimore-crisis-response-system/",
       },
-      { name: "Baltimore Needle Exchange", phone: "410-396-3733", phoneAlt: "410-396-3731" },
-      { name: "Compulsive Gambling Hotline", phone: "800-332-0402" },
-      { name: "Maryland Center on Problem Gambling", phone: "1-800-522-4700" },
-      { name: "DRADA (Depression and Related Affective Disorders Association)", phone: "410-955-4647" },
-      { name: "Family Crisis Shelter for Domestic Violence", phone: "410-285-7496" },
-      { name: "Fellowship of Lights", phone: "410-285-7496" },
-      { name: "First Call for Help", phone: "410-685-0525" },
       {
-        name: "Hearing Impaired Family Service",
-        phone: "800-492-0618",
-        phoneAlt: "TDD: 410-889-8040",
+        name: "Maryland Youth Crisis Hotline",
+        description: "Crisis support for young people and families.",
+        phone: "1-800-422-0009",
+        url: "https://www.mhamd.org/immediate-help/",
       },
-      { name: "Seasons (Suicide Bereavement Support)", phone: "410-882-2937" },
-      { name: "Survivors of Incest Anonymous", phone: "410-243-5232" },
-      { name: "SAMHSA National Helpline", phone: "877-SAMHSA-7" },
-      { name: "Social Security Administration", url: "https://www.ssa.gov/" },
       {
-        name: "Department of Social Services (Baltimore City)",
-        url: "https://dhs.maryland.gov/",
+        name: "Family Crisis Center of Baltimore County",
+        description: "Domestic violence support, advocacy, and emergency shelter. Crisis helpline shown below.",
+        phone: "410-828-6390",
+        shelterPhone: "410-285-7496",
+        url: "https://www.familycrisiscenter.net/about-us/contact/",
       },
-      { name: "VitalChek / MVA", url: "https://www.mva.maryland.gov/" },
-      { name: "What A Difference", url: "https://whatadifference.org/" },
-      { name: "Addiction Center", url: "https://www.addictioncenter.com/" },
-      { name: "Expect Recovery" },
+      {
+        name: "Family Service Foundation",
+        description: "Behavioral health and disability services, with an emphasis on people who are Deaf or Deaf-Blind. General inquiries shown below.",
+        phone: "301-459-2121",
+        url: "https://fsfinc.org/contact-us",
+      },
+      {
+        name: "Maryland Coalition of Families",
+        audience: "Maryland · Families and caregivers",
+        description: "Free family peer support and help finding resources for families affected by mental health, substance use, or gambling challenges.",
+        phone: "410-730-8267",
+        url: "https://www.mdcoalition.org/",
+      },
+    ],
+  },
+  {
+    key: "substance-use",
+    title: "Substance Use & Gambling Support",
+    description: "Treatment referrals, recovery groups, and harm reduction resources.",
+    items: [
+      {
+        name: "SAMHSA National Helpline",
+        description: "Free, confidential treatment referrals and information, available 24 hours a day.",
+        phone: "1-800-662-4357",
+        url: "https://www.samhsa.gov/find-help/helplines",
+      },
+      {
+        name: "SMART Recovery",
+        description: "Recovery support meetings and tools for addictive behaviors.",
+        url: "https://smartrecovery.org/",
+      },
+      {
+        name: "Maryland Center of Excellence on Problem Gambling",
+        description: "Gambling support, treatment resources, and a helpline. Call or text 1-800-GAMBLER.",
+        phone: "1-800-426-2537",
+        url: "https://www.mdproblemgambling.com/",
+      },
+      {
+        name: "Baltimore City Community Risk Reduction Services",
+        description: "Harm reduction, syringe services, overdose prevention, and connections to care.",
+        url: "https://health.baltimorecity.gov/hiv-std-services/community-risk-reduction",
+      },
+    ],
+  },
+  {
+    key: "community-services",
+    title: "Benefits & Community Services",
+    description: "Help with food, benefits, public services, and essential documents.",
+    items: [
+      {
+        name: "211 Maryland",
+        description: "Find local resources for food, housing, utilities, and other essential needs.",
+        phone: "211",
+        url: "https://211md.org/",
+      },
+      {
+        name: "Social Security Administration",
+        description: "Social Security, disability benefits, Supplemental Security Income, and replacement cards.",
+        url: "https://www.ssa.gov/",
+      },
+      {
+        name: "Maryland SNAP",
+        description: "Information about food assistance and how to apply.",
+        url: "https://dhs.maryland.gov/supplemental-nutrition-assistance-program/",
+      },
+      {
+        name: "Baltimore City Department of Social Services",
+        description: "Local benefits, family services, and assistance programs.",
+        url: "https://dhs.maryland.gov/local-offices/baltimore-city/",
+      },
+      {
+        name: "Maryland Motor Vehicle Administration",
+        description: "Driver licenses, identification cards, and vehicle services.",
+        url: "https://mva.maryland.gov/",
+      },
+      {
+        name: "VitalChek",
+        description: "Order birth, death, marriage, and other vital records.",
+        url: "https://www.vitalchek.com/v/",
+      },
+      {
+        name: "Maryland Department of Health",
+        description: "State health information and public health services.",
+        url: "https://health.maryland.gov/Pages/Home.aspx",
+      },
+      {
+        name: "Maryland HIV Information",
+        description: "HIV information and testing resources.",
+        phone: "1-800-638-6252",
+        url: "https://health.maryland.gov/phpa/pages/aids-hiv.aspx",
+      },
+      {
+        name: "Temporary Cash Assistance (TCA)",
+        description: "Information about cash assistance for eligible families with dependent children and how to apply.",
+        url: "https://dhs.maryland.gov/weathering-tough-times/temporary-cash-assistance/",
+      },
+      {
+        name: "Temporary Disability Assistance Program (TDAP)",
+        description: "Information about temporary cash assistance for eligible people with disabilities and how to apply.",
+        url: "https://dhs.maryland.gov/weathering-tough-times/temporary-disability-assistance/",
+      },
+      {
+        name: "Office of Home Energy Programs (OHEP)",
+        description: "Help with utility bills, energy assistance applications, and local assistance offices.",
+        url: "https://dhs.maryland.gov/office-of-home-energy-programs/",
+      },
+      {
+        name: "Emergency Assistance to Families with Children (EAFC)",
+        description: "Information about emergency assistance with rent, utilities, and other urgent needs for eligible families.",
+        url: "https://dhs.maryland.gov/weathering-tough-times/emergency-assistance/",
+      },
+      {
+        name: "Maryland Health Connection",
+        description: "Compare health coverage, apply for Medicaid, and find help with enrollment.",
+        url: "https://www.marylandhealthconnection.gov/",
+      },
+    ],
+  },
+  {
+    key: "employment-reentry",
+    title: "Employment & Reentry Support",
+    description: "Help with job training, employment, independent living, and returning to the community after incarceration.",
+    items: [
+      {
+        name: "Maryland Division of Rehabilitation Services (DORS)",
+        audience: "Maryland · Job seekers with disabilities",
+        description: "Support for people with disabilities to prepare for work, find a job, and stay employed.",
+        url: "https://dors.maryland.gov/consumers/Pages/default.aspx",
+      },
+      {
+        name: "Goodwill of the Chesapeake",
+        description: "Job training, career services, and employment support.",
+        url: "https://goodwillches.org/programs/",
+      },
+      {
+        name: "Returning Citizens Community Connections",
+        description: "Health Care Access Maryland support for people transitioning back to their community after incarceration.",
+        url: "https://www.healthcareaccessmaryland.org/our-programs/complex-care-social-needs/returning-citizens-community-connections/",
+      },
+    ],
+  },
+  {
+    key: "professional-training",
+    title: "For Professionals",
+    subtitle: "Professional Training & Education",
+    description: "Resources for clinicians, referral partners, and community members.",
+    items: [
+      {
+        name: "Mental Health First Aid — Maryland",
+        description: "Training to recognize mental health concerns and connect people with help.",
+        url: "https://www.mhamd.org/what-we-do/training/mental-health-first-aid-maryland/",
+      },
+      {
+        name: "LivingWorks — ASIST",
+        description: "Suicide intervention skills training and related education.",
+        url: "https://livingworks.net/",
+      },
+      {
+        name: "Training Institute for Suicide Assessment & Clinical Interviewing",
+        description: "Training resources for clinical interviewing and suicide assessment.",
+        url: "https://suicideassessment.com/",
+      },
+      {
+        name: "Suicide Prevention Resource Center",
+        description: "Suicide prevention resources, training, and implementation tools.",
+        url: "https://sprc.org/",
+      },
+      {
+        name: "Harvard — Means Matter",
+        description: "Research and education about reducing access to lethal means.",
+        url: "https://hsph.harvard.edu/research/means-matter/",
+      },
+      {
+        name: "Maryland Behavioral Health Administration",
+        description: "State information about mental health and substance use services.",
+        url: "https://health.maryland.gov/bha/Pages/index.aspx",
+      },
     ],
   },
 ];
