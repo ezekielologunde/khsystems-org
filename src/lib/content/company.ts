@@ -79,8 +79,8 @@ export const managedCareOrganizations = [
   "Maryland Physicians Care",
   "MedStar Family Choice",
   "Priority Partners",
-  "United Healthcare",
-  "Community Plan Wellpoint Maryland",
+  "UnitedHealthcare Community Plan",
+  "Wellpoint Maryland",
 ];
 
 export const medicationDisclaimer =

@@ -1,13 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Badge } from "@/components/ui/badge";
 import { Section } from "@/components/layout/section";
 import { PageHero } from "@/components/sections/page-hero";
 import { FadeIn } from "@/components/sections/fade-in";
 import { ServiceCard } from "@/components/sections/service-card";
-import { Marquee } from "@/components/sections/marquee";
+import { PlanMarquee } from "@/components/sections/plan-marquee";
 import {
-  managedCareOrganizations,
   medicationDisclaimer,
 } from "@/lib/content/company";
 import { programs, getServicesByCategory } from "@/lib/content/services";
@@ -72,17 +70,9 @@ export default function ServicesPage() {
             We accept Maryland Medicaid at no cost to eligible clients through
             the following managed care organizations:
           </p>
-          <Marquee className="mt-6">
-            {managedCareOrganizations.map((mco) => (
-              <Badge
-                key={mco}
-                variant="secondary"
-                className="px-3 py-1.5 text-sm whitespace-nowrap"
-              >
-                {mco}
-              </Badge>
-            ))}
-          </Marquee>
+          <div className="mt-6">
+            <PlanMarquee />
+          </div>
           <Link
             href="/eligibility-and-payment"
             className="mt-6 inline-block text-sm font-medium text-primary hover:underline"
