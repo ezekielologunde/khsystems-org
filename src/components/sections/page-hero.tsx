@@ -7,12 +7,15 @@ export function PageHero({
   description,
   image,
   imageAlt,
+  children,
 }: {
   eyebrow?: string;
   title: string;
   description?: string;
   image?: string;
   imageAlt?: string;
+  /** Shown under the description, e.g. buttons. */
+  children?: React.ReactNode;
 }) {
   return (
     <div className="relative overflow-hidden bg-secondary text-secondary-foreground">
@@ -37,6 +40,7 @@ export function PageHero({
               {description}
             </p>
           ) : null}
+          {children}
         </div>
         {image ? (
           <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[2rem] bg-secondary-foreground/10 shadow-soft-lg lg:aspect-[5/4]">

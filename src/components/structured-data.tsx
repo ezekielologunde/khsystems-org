@@ -96,3 +96,32 @@ export function BreadcrumbStructuredData({ items }: { items: BreadcrumbEntry[] }
     />
   );
 }
+
+export function ServiceStructuredData({
+  name,
+  description,
+  path,
+}: {
+  name: string;
+  description: string;
+  path: string;
+}) {
+  const data = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name,
+    serviceType: name,
+    description,
+    url: `https://www.khsystems.org${path}`,
+    provider: { "@id": "https://www.khsystems.org/#organization" },
+    areaServed: offices.map((o) => ({ "@type": "City", name: `${o.city}, ${o.state}` })),
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      // eslint-disable-next-line react/no-danger
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
+    />
+  );
+}
